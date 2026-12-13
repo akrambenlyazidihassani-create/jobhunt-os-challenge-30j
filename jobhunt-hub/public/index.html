@@ -18,6 +18,7 @@
     <button class="nav-btn" data-tab="companies">🏢 Entreprises (500)</button>
     <button class="nav-btn" data-tab="tools">🛠️ Outils & MailPulse</button>
     <button class="nav-btn" data-tab="autopilot">🤖 Autopilot (30 min)</button>
+    <button class="nav-btn" data-tab="feed">📣 Posts RH (Récents)</button>
     <button class="nav-btn" data-tab="capsules">🎬 Capsules 30J (Beast)</button>
 
     <div class="quick-links">
@@ -468,6 +469,40 @@
         <h2>📜 Journal des Scans 30 minutes</h2>
         <div id="apLogsList" style="max-height:240px;overflow-y:auto;font-family:monospace;font-size:12px;display:flex;flex-direction:column;gap:4px;"></div>
       </div>
+    </section>
+
+    <!-- TAB 6C: LINKEDIN RECENT HIRING POSTS & FEED SCRAPER -->
+    <section id="tab-feed" class="tab">
+      <div class="header-row">
+        <h1>📣 Veille Posts RH & Fil d'Actualité (Trié par Récents)</h1>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button id="feedScanBtn" class="btn primary">🔍 Scraper Posts Récents LinkedIn</button>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi"><div class="kpi-label">Publications Matching CV</div><div id="feedKpiTotal" class="kpi-val">0</div></div>
+        <div class="kpi"><div class="kpi-label">Avec Email RH Direct</div><div id="feedKpiEmails" class="kpi-val">0</div></div>
+        <div class="kpi"><div class="kpi-label">Match Fort (≥ 60 %)</div><div id="feedKpiStrong" class="kpi-val">0</div></div>
+        <div class="kpi"><div class="kpi-label">Dernier Scan</div><div id="feedKpiLast" class="kpi-val" style="font-size:15px;">—</div></div>
+      </div>
+
+      <div class="panel">
+        <div class="form-grid">
+          <input id="feedKeywordsInput" placeholder="Mots-clés personnalisés (optionnel — défaut: Recrutement IT Maroc)" />
+          <input id="feedSearchInput" placeholder="🔍 Filtrer dans les posts (stack, ville, email)..." />
+          <select id="feedMinScore">
+            <option value="30">Match CV ≥ 30 %</option>
+            <option value="50">Match CV ≥ 50 %</option>
+            <option value="70">Match CV ≥ 70 %</option>
+          </select>
+          <label style="display:flex;align-items:center;gap:6px;font-size:12px;color:#cbd5e1;">
+            <input id="feedOnlyEmail" type="checkbox" /> Avec email uniquement
+          </label>
+        </div>
+      </div>
+
+      <div id="feedLeadsList" style="display:flex;flex-direction:column;gap:10px;"></div>
     </section>
 
     <!-- TAB 7: CAPSULES 30J (MRBEAST CREATOR STUDIO) -->

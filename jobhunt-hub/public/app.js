@@ -831,6 +831,120 @@ document.getElementById('apScanNowBtn')?.addEventListener('click', async () => {
   }
 });
 
+// --- TAB 6C: LINKEDIN RECENT HIRING POSTS ---
+let cachedFeedLeads = [];
+
+async function loadFeedLeads() {
+  try {
+    const res = await fetch('/api/feed/leads');
+    const data = await res.json();
+    if (!data.ok) return;
+    cachedFeedLeads = data.leads || [];
+    document.getElementById('feedKpiTotal').textContent = data.total || 0;
+    document.getElementById('feedKpiEmails').textContent = data.withEmail || 0;
+    document.getElementById('feedKpiStrong').textContent = cachedFeedLeads.filter((l) => (l.score || 0) >= 60).length;
+    document.getElementById('feedKpiLast').textContent = data.lastScrapedAt
+      ? new Date(data.lastScrapedAt).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })
+      : '—';
+    renderFeedLeads();
+  } catch {}
+}
+
+function renderFeedLeads() {
+  const listEl = document.getElementById('feedLeadsList');
+  if (!listEl) return;
+  const q = (document.getElementById('feedSearchInput')?.value || '').trim().toLowerCase();
+  const minSc = Number(document.getElementById('feedMinScore')?.value || 30);
+  const onlyEmail = Boolean(document.getElementById('feedOnlyEmail')?.checked);
+
+  const items = cachedFeedLeads.filter((l) => {
+    if ((l.score || 0) < minSc) return false;
+    if (onlyEmail && !(l.emails || []).length) return false;
+    if (q && !`${l.author} ${l.snippet} ${(l.emails || []).join(' ')} ${(l.matchedSkills || []).join(' ')}`.toLowerCase().includes(q)) return false;
+    return true;
+  });
+
+  if (!items.length) {
+    listEl.innerHTML = '<div class="panel" style="text-align:center;color:#94a3b8;">Aucune publication correspondante. Clique sur <strong>🔍 Scraper Posts Récents LinkedIn</strong> pour analyser le fil trié par récents.</div>';
+    return;
+  }
+
+  listEl.innerHTML = items.map((l) => {
+    const email = (l.emails || [])[0] || '';
+    const gmailSubject = `Candidature Ingénieur d'État IT Full-Stack (Java / Angular / React · Ex-OCP) — Akram Benlyazidi Hassani`;
+    const gmailBody = `Bonjour ${l.author},\n\nSuite à votre publication LinkedIn, je vous transmets ma candidature. Ingénieur d'État IT (EMSI, ex-stagiaire OCP Group en Java/Spring Boot, Angular, React, Python, Docker & CI/CD), je suis disponible immédiatement.\n\nBien cordialement,\nAkram Benlyazidi Hassani\n+212 6 79 28 89 93\nLinkedIn : https://www.linkedin.com/in/akram-benlyazidihassani-639820455/\nGitHub : https://github.com/akrambenlyazidihassani-create`;
+    const gmailUrl = email ? `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(email)}&su=${encodeURIComponent(gmailSubject)}&body=${encodeURIComponent(gmailBody)}` : '';
+    return `
+      <div class="panel" style="margin:0;">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:6px;">
+          <div>
+            <strong style="font-size:14px;color:#fff;">${esc(l.author)}</strong>
+            <span class="badge blue" style="margin-left:6px;">${esc(l.source)}</span>
+            <span class="badge" style="margin-left:4px;background:#312e81;color:#c7d2fe;">🕒 ${esc(l.postedAgo)}</span>
+          </div>
+          <span class="badge green">Match CV : ${l.score}%</span>
+        </div>
+        <div style="display:flex;gap:5px;flex-wrap:wrap;margin-bottom:8px;">
+          ${(l.matchedSkills || []).map((sk) => `<span class="badge" style="background:#1e293b;color:#38bdf8;">${esc(sk)}</span>`).join('')}
+          ${(l.emails || []).map((em) => `<span class="badge" style="background:#14532d;color:#86efac;">✉️ ${esc(em)}</span>`).join('')}
+        </div>
+        <p style="font-size:12.5px;color:#cbd5e1;line-height:1.45;margin:0 0 10px;">${esc(l.snippet)}…</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a class="btn" href="${esc(l.url)}" target="_blank" style="text-decoration:none;padding:5px 10px;font-size:12px;">🔗 Voir le post</a>
+          ${gmailUrl ? `<a class="btn primary" href="${gmailUrl}" target="_blank" style="text-decoration:none;padding:5px 10px;font-size:12px;">✉️ Postuler par Email</a>` : ''}
+          <button class="btn feed-add-app" data-id="${esc(l.id)}" style="padding:5px 10px;font-size:12px;">➕ Ajouter au Suivi</button>
+        </div>
+      </div>`;
+  }).join('');
+
+  listEl.querySelectorAll('.feed-add-app').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const lead = cachedFeedLeads.find((x) => x.id === btn.dataset.id);
+      if (!lead) return;
+      await fetch('/api/applications', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          company: lead.author,
+          role: `Post LinkedIn (${(lead.matchedSkills || []).slice(0, 2).join(', ') || 'IT'})`,
+          city: 'Maroc',
+          source: (lead.emails || []).length ? 'Email Direct' : 'LinkedIn',
+          status: 'À postuler',
+          matchScore: lead.score,
+          url: lead.url,
+          notes: `Détecté dans Veille Posts RH (${lead.postedAgo})${(lead.emails || []).length ? ' · Email: ' + lead.emails[0] : ''}`,
+          appliedAt: new Date().toISOString().slice(0, 10),
+        }),
+      });
+      btn.textContent = '✓ Ajouté !';
+      btn.disabled = true;
+      loadApplications();
+    });
+  });
+}
+
+document.getElementById('feedScanBtn')?.addEventListener('click', async () => {
+  const btn = document.getElementById('feedScanBtn');
+  btn.disabled = true;
+  btn.textContent = '⏳ Scraping posts récents...';
+  try {
+    const keywords = (document.getElementById('feedKeywordsInput')?.value || '').trim();
+    await fetch('/api/feed/scan', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ keywords }),
+    });
+    await loadFeedLeads();
+  } finally {
+    btn.disabled = false;
+    btn.textContent = '🔍 Scraper Posts Récents LinkedIn';
+  }
+});
+
+document.getElementById('feedSearchInput')?.addEventListener('input', renderFeedLeads);
+document.getElementById('feedMinScore')?.addEventListener('change', renderFeedLeads);
+document.getElementById('feedOnlyEmail')?.addEventListener('change', renderFeedLeads);
+
 // Init
 renderPsCommands();
 loadApplications();
@@ -840,3 +954,4 @@ loadMasterCv();
 loadCompanies();
 loadToolsStatus();
 loadAutopilot();
+loadFeedLeads();

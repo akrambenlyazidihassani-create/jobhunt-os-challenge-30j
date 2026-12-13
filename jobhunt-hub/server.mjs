@@ -5,6 +5,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { MASTER_CV, tailorCvToOffer } from './cv-tailor.mjs';
 import { initAutopilot, loadState, saveState, scheduleNextScan, runAutopilotScan, getMailPulseDailyBatch } from './autopilot.mjs';
+import { loadFeedLeads, runFeedPostsScan } from './feed-scraper.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_WORKSPACE = path.resolve(__dirname, '..');
@@ -578,6 +579,23 @@ const server = http.createServer(async (req, res) => {
         saveState(st);
       }
       return sendJson(res, 200, { ok: true, state: st, mailPulseBatch: getMailPulseDailyBatch(st.maxMailPulsePerDay || 5) });
+    }
+
+    // LinkedIn Recent Feed & Hiring Posts Scraper API
+    if (req.method === 'GET' && url.pathname === '/api/feed/leads') {
+      const store = loadFeedLeads();
+      return sendJson(res, 200, {
+        ok: true,
+        ...store,
+        total: (store.leads || []).length,
+        withEmail: (store.leads || []).filter((l) => (l.emails || []).length > 0).length,
+      });
+    }
+
+    if (req.method === 'POST' && url.pathname === '/api/feed/scan') {
+      const body = await readBody(req);
+      const result = await runFeedPostsScan({ customKeywords: body.keywords || '' });
+      return sendJson(res, result.ok ? 200 : 500, result);
     }
 
     // Static files
