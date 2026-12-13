@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Antigravity Browser Bridge</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      width: 340px;
+      margin: 0;
+      padding: 14px;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      font-size: 13px;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .title {
+      font-weight: 700;
+      font-size: 14px;
+      color: #f8fafc;
+    }
+    .badge {
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+    .badge.connected { background: #14532d; color: #86efac; }
+    .badge.disconnected { background: #7f1d1d; color: #fca5a5; }
+    .badge.paused { background: #78350f; color: #fde68a; }
+    .controls {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    button {
+      flex: 1;
+      padding: 8px 10px;
+      border: 1px solid #334155;
+      border-radius: 6px;
+      background: #1e293b;
+      color: #f1f5f9;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover { background: #334155; }
+    button.danger { background: #991b1b; border-color: #b91c1c; }
+    button.danger:hover { background: #b91c1c; }
+    button.primary { background: #2563eb; border-color: #3b82f6; }
+    button.primary:hover { background: #1d4ed8; }
+    .section-title {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #94a3b8;
+      margin: 10px 0 6px;
+    }
+    .log-list {
+      max-height: 200px;
+      overflow-y: auto;
+      background: #020617;
+      border: 1px solid #1e293b;
+      border-radius: 6px;
+      padding: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+    }
+    .log-item {
+      padding: 4px 6px;
+      border-bottom: 1px solid #0f172a;
+      display: flex;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .log-item:last-child { border-bottom: none; }
+    .ok { color: #4ade80; }
+    .err { color: #f87171; }
+    .sys { color: #60a5fa; }
+    .muted { color: #64748b; font-size: 10px; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="title">Antigravity Bridge</div>
+    <span id="statusBadge" class="badge disconnected">OFF</span>
+  </div>
+
+  <div class="controls">
+    <button id="pauseBtn" class="danger">Pause AI</button>
+    <button id="reconnectBtn" class="primary">Reconnect</button>
+  </div>
+
+  <div class="section-title">Recent Actions</div>
+  <div id="logList" class="log-list">
+    <div class="muted">No actions yet.</div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+# Secrets & environment variables (NEVER commit)
+.env
+**/.env
+*.key
+*.pem
+
+# Dependencies & caches
+node_modules/
+**/node_modules/
+__pycache__/
+**/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Separate public portfolio repositories (managed in their own GitHub repos)
+projects/
+
+# Large generated audio/temp files
+voiceovers/*.wav
+*.tmp
+~$*.docx

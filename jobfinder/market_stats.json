@@ -1,0 +1,556 @@
+{
+  "generatedAt": "2026-12-11T22:53:57.533Z",
+  "totalAnalyzed": 336,
+  "datedCount": 191,
+  "hourlyCount": 52,
+  "sourceCounts": {
+    "LinkedIn": 138,
+    "ReKrute": 50,
+    "Dreamjob.ma": 98,
+    "MarocEmploi": 50
+  },
+  "dayCounts": {
+    "Lundi": 33,
+    "Mardi": 27,
+    "Mercredi": 23,
+    "Jeudi": 46,
+    "Vendredi": 46,
+    "Samedi": 11,
+    "Dimanche": 5
+  },
+  "hourBuckets": {
+    "00h–07h (Nuit/Tôt)": 0,
+    "08h–10h (Matin pic 1)": 7,
+    "11h–13h (Fin matinée)": 13,
+    "14h–16h (Après-midi pic 2)": 12,
+    "17h–19h (Fin journée)": 19,
+    "20h–23h (Soir)": 1
+  },
+  "hourExact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    5,
+    1,
+    5,
+    4,
+    4,
+    6,
+    3,
+    3,
+    8,
+    2,
+    9,
+    1,
+    0,
+    0,
+    0
+  ],
+  "recency": {
+    "Dernières 24h": 15,
+    "2–7 jours": 75,
+    "8–14 jours": 46,
+    "15–30 jours": 36,
+    "31–60 jours": 19
+  },
+  "bestDay": {
+    "day": "Jeudi",
+    "count": 46
+  },
+  "bestHourBucket": {
+    "bucket": "17h–19h (Fin journée)",
+    "count": 19
+  },
+  "cityCounts": {
+    "Casablanca / Settat": 185,
+    "Rabat / Salé / Kénitra": 60,
+    "Tanger / Tétouan": 6,
+    "Marrakech / Agadir": 5,
+    "Fès / Meknès / Oujda": 8,
+    "Autre / Maroc (général)": 72
+  },
+  "workModes": {
+    "Hybrid": 26,
+    "On-site": 0,
+    "Remote": 88,
+    "Non précisé": 222
+  },
+  "seniority": {
+    "Junior / Débutant / Stage (0-2 ans)": 94,
+    "Confirmé (2-5 ans)": 3,
+    "Senior / Lead / Architecte (5+ ans)": 90,
+    "Non spécifié dans le titre": 149
+  },
+  "skillStats": [
+    {
+      "name": "IA / Data / ML",
+      "inCv": false,
+      "count": 44,
+      "pct": 13
+    },
+    {
+      "name": "Java / JEE",
+      "inCv": true,
+      "count": 39,
+      "pct": 12
+    },
+    {
+      "name": "Full-Stack",
+      "inCv": true,
+      "count": 25,
+      "pct": 7
+    },
+    {
+      "name": "DevOps / CI-CD",
+      "inCv": true,
+      "count": 24,
+      "pct": 7
+    },
+    {
+      "name": "Cloud (AWS / Azure / GCP)",
+      "inCv": true,
+      "count": 23,
+      "pct": 7
+    },
+    {
+      "name": "Angular",
+      "inCv": true,
+      "count": 16,
+      "pct": 5
+    },
+    {
+      "name": "React / React.js",
+      "inCv": true,
+      "count": 12,
+      "pct": 4
+    },
+    {
+      "name": "C# / .NET",
+      "inCv": true,
+      "count": 12,
+      "pct": 4
+    },
+    {
+      "name": "Spring / Spring Boot",
+      "inCv": true,
+      "count": 11,
+      "pct": 3
+    },
+    {
+      "name": "TypeScript / JS",
+      "inCv": true,
+      "count": 11,
+      "pct": 3
+    },
+    {
+      "name": "Kafka / RabbitMQ",
+      "inCv": false,
+      "count": 6,
+      "pct": 2
+    },
+    {
+      "name": "SQL / PostgreSQL / MySQL",
+      "inCv": true,
+      "count": 5,
+      "pct": 1
+    },
+    {
+      "name": "PHP / Symfony / Laravel",
+      "inCv": false,
+      "count": 5,
+      "pct": 1
+    },
+    {
+      "name": "Docker / Kubernetes",
+      "inCv": true,
+      "count": 4,
+      "pct": 1
+    },
+    {
+      "name": "Python",
+      "inCv": false,
+      "count": 4,
+      "pct": 1
+    }
+  ],
+  "topCompanies": [
+    [
+      "Capgemini",
+      7
+    ],
+    [
+      "Sofrecom Maroc",
+      6
+    ],
+    [
+      "Devoteam",
+      6
+    ],
+    [
+      "ALTEN MAROC",
+      6
+    ],
+    [
+      "The Flex",
+      6
+    ],
+    [
+      "ReKrute",
+      6
+    ],
+    [
+      "AFD.Tech",
+      6
+    ],
+    [
+      "Orange Business",
+      5
+    ],
+    [
+      "DXC - CDG",
+      5
+    ],
+    [
+      "CGI",
+      4
+    ],
+    [
+      "ALTEN",
+      4
+    ],
+    [
+      "BROME Consulting & Technology",
+      3
+    ],
+    [
+      "Inetum",
+      3
+    ],
+    [
+      "DXC Technology - Middle East and Africa",
+      3
+    ],
+    [
+      "Societe Generale",
+      3
+    ],
+    [
+      "Theodo",
+      3
+    ],
+    [
+      "Deloitte",
+      3
+    ],
+    [
+      "Boston Consulting Group (BCG)",
+      3
+    ]
+  ],
+  "hrEmails": [
+    {
+      "email": "donnees-personnelles.gsc.morocco@sgcib.com",
+      "company": "Societe Generale",
+      "title": "Senior Software Engineer Java/Tech Lead",
+      "source": "LinkedIn",
+      "postedDate": "2026-12-04",
+      "url": "https://www.linkedin.com/jobs/view/4498568216/"
+    },
+    {
+      "email": "imane.mouhawil@hps-worldwide.com",
+      "company": "Via Dreamjob.ma",
+      "title": "HPS recrute 6 ingénieurs et managers IT confirmés et seniors à Casablanca",
+      "source": "Dreamjob.ma",
+      "postedDate": "2026-12-11T15:30:44+00:00",
+      "url": "https://www.dreamjob.ma/emploi/hps-recrute-6-ingenieurs-et-managers-it-confirmes-et-seniors-a-casablanca/"
+    },
+    {
+      "email": "recrutement@urbagec.com",
+      "company": "Via Dreamjob.ma",
+      "title": "Offres d’emploi chez URBAGEC pour 6 profils BTP, du chef d’équipe au chef de projet",
+      "source": "Dreamjob.ma",
+      "postedDate": "2026-12-09T16:00:21+00:00",
+      "url": "https://www.dreamjob.ma/emploi/offres-demploi-chez-urbagec-pour-6-profils-btp-du-chef-dequipe-au-chef-de-projet/"
+    },
+    {
+      "email": "contact_circet_maroc@circet.com",
+      "company": "Via Dreamjob.ma",
+      "title": "Circet Morocco recrute 5 profils en ingénierie électrique HTA/HTB en CDI à Casablanca",
+      "source": "Dreamjob.ma",
+      "postedDate": "2026-12-09T15:15:52+00:00",
+      "url": "https://www.dreamjob.ma/emploi/circet-morocco-recrute-5-profils-en-ingenierie-electrique-hta-htb-en-cdi-a-casablanca/"
+    },
+    {
+      "email": "recruitment@emascolimited.com",
+      "company": "Via Dreamjob.ma",
+      "title": "2 postes en maintenance industrielle à pourvoir chez Emasco pour son usine de Tiflet",
+      "source": "Dreamjob.ma",
+      "postedDate": "2026-12-07T14:30:50+00:00",
+      "url": "https://www.dreamjob.ma/emploi/2-postes-en-maintenance-industrielle-a-pourvoir-chez-emasco-pour-son-usine-de-tiflet/"
+    },
+    {
+      "email": "recrutement@hellermanntyton.com",
+      "company": "Via Dreamjob.ma",
+      "title": "HellermannTyton embauche 8 profils en qualité, ingénierie, production et vente à Tanger Automotive City",
+      "source": "Dreamjob.ma",
+      "postedDate": "2026-12-07T12:00:50+00:00",
+      "url": "https://www.dreamjob.ma/emploi/hellermanntyton-embauche-8-profils-en-qualite-ingenierie-production-et-vente-a-tanger-automotive-city/"
+    },
+    {
+      "email": "badr.koubbi@gmail.com",
+      "company": "Via Dreamjob.ma",
+      "title": "URBAGEC lance une grande campagne de recrutement de 5 profils BTP dans 3 villes",
+      "source": "Dreamjob.ma",
+      "postedDate": "2026-12-07T10:45:16+00:00",
+      "url": "https://www.dreamjob.ma/emploi/urbagec-lance-une-grande-campagne-de-recrutement-de-5-profils-btp-dans-3-villes/"
+    },
+    {
+      "email": "recrutement@urbagec.com",
+      "company": "Via Dreamjob.ma",
+      "title": "URBAGEC lance une grande campagne de recrutement de 5 profils BTP dans 3 villes",
+      "source": "Dreamjob.ma",
+      "postedDate": "2026-12-07T10:45:16+00:00",
+      "url": "https://www.dreamjob.ma/emploi/urbagec-lance-une-grande-campagne-de-recrutement-de-5-profils-btp-dans-3-villes/"
+    },
+    {
+      "email": "recrutement@jetenergy.ma",
+      "company": "Via Dreamjob.ma",
+      "title": "Jet Energy recrute 7 profils en électricité, photovoltaïque et contrats à Skhirat en CDI",
+      "source": "Dreamjob.ma",
+      "postedDate": "2026-12-07T10:15:32+00:00",
+      "url": "https://www.dreamjob.ma/emploi/jet-energy-recrute-7-profils-en-electricite-photovoltaique-et-contrats-a-skhirat-en-cdi/"
+    },
+    {
+      "email": "rabatcv@sews-e.com",
+      "company": "Via Dreamjob.ma",
+      "title": "SEWS Maroc recrute des ingénieurs qualité en câblage automobile à Aïn Aouda en CDI",
+      "source": "Dreamjob.ma",
+      "postedDate": "2026-12-04T18:00:54+00:00",
+      "url": "https://www.dreamjob.ma/emploi/sews-maroc-recrute-des-ingenieurs-qualite-en-cablage-automobile-a-ain-aouda-en-cdi/"
+    },
+    {
+      "email": "recrutement@em-energie.com",
+      "company": "Via Dreamjob.ma",
+      "title": "EM Énergie recrute 4 chargés d’études en fluides et électricité à Agadir",
+      "source": "Dreamjob.ma",
+      "postedDate": "2026-12-04T11:30:30+00:00",
+      "url": "https://www.dreamjob.ma/emploi/em-energie-recrute-4-charges-detudes-en-fluides-et-electricite-a-agadir/"
+    },
+    {
+      "email": "fatima-zohra.laalou@dxc.com",
+      "company": "Via Dreamjob.ma",
+      "title": "DXC Technology renforce ses équipes cloud et sécurité avec 6 profils IT seniors",
+      "source": "Dreamjob.ma",
+      "postedDate": "2026-12-03T17:00:20+00:00",
+      "url": "https://www.dreamjob.ma/emploi/dxc-technology-renforce-ses-equipes-cloud-et-securite-avec-6-profils-it-seniors/"
+    }
+  ],
+  "top15JobsForAkram": [
+    {
+      "score": 82,
+      "source": "LinkedIn",
+      "title": "DS - Développeur Fullstack Java Angular Confirmé",
+      "company": "Orange Business",
+      "location": "Casablanca-Settat, Morocco",
+      "postedDate": "2026-12-10",
+      "emails": [],
+      "url": "https://www.linkedin.com/jobs/view/4478918353/"
+    },
+    {
+      "score": 82,
+      "source": "LinkedIn",
+      "title": "Développeur FullStack Java Angular | Devoteam Maroc Nearshore",
+      "company": "Devoteam",
+      "location": "Rabat, Rabat-Salé-Kénitra, Morocco",
+      "postedDate": "2026-12-02",
+      "emails": [],
+      "url": "https://www.linkedin.com/jobs/view/4318716710/"
+    },
+    {
+      "score": 82,
+      "source": "LinkedIn",
+      "title": "Internship - Full Stack Developer (Angular / Spring Boot / Node.js) & Application Security (M/F)",
+      "company": "IDEMIA Public Security",
+      "location": "Casablanca, Casablanca-Settat, Morocco",
+      "postedDate": "2026-12-07",
+      "emails": [],
+      "url": "https://www.linkedin.com/jobs/view/4499281830/"
+    },
+    {
+      "score": 82,
+      "source": "LinkedIn",
+      "title": "Développeur Java, spring, Angular",
+      "company": "ALTEN MAROC",
+      "location": "Rabat, Rabat-Salé-Kénitra, Morocco",
+      "postedDate": "2026-11-18",
+      "emails": [],
+      "url": "https://www.linkedin.com/jobs/view/4490865953/"
+    },
+    {
+      "score": 76,
+      "source": "ReKrute",
+      "title": "Developpeur Java fullstack | Casablanca (Maroc)",
+      "company": "DXC - CDG",
+      "location": "Maroc",
+      "postedDate": null,
+      "emails": [],
+      "url": "https://www.rekrute.com/offre-emploi-developpeur-java-fullstack-recrutement-dxc---cdg-casablanca-189430.html"
+    },
+    {
+      "score": 74,
+      "source": "LinkedIn",
+      "title": "Développeur Java ReactJS",
+      "company": "Smile",
+      "location": "Casablanca, Casablanca-Settat, Morocco",
+      "postedDate": "2026-11-27",
+      "emails": [],
+      "url": "https://www.linkedin.com/jobs/view/4478858798/"
+    },
+    {
+      "score": 74,
+      "source": "LinkedIn",
+      "title": "Ingénieur Full Stack / Ingénieure Full Stack Angular / NestJS",
+      "company": "DM Geosoftware",
+      "location": "Casablanca Metropolitan Area",
+      "postedDate": "2026-11-23",
+      "emails": [],
+      "url": "https://www.linkedin.com/jobs/view/4467973626/"
+    },
+    {
+      "score": 74,
+      "source": "LinkedIn",
+      "title": "ICD Fullstack ReactJs/NodeJs (Rabat/Casablanca)",
+      "company": "SQLI",
+      "location": "Rabat, Rabat-Salé-Kénitra, Morocco",
+      "postedDate": "2026-12-04",
+      "emails": [],
+      "url": "https://www.linkedin.com/jobs/view/4314993223/"
+    },
+    {
+      "score": 74,
+      "source": "LinkedIn",
+      "title": "Concepteur Développeur Java Angular (F/H)",
+      "company": "Sofrecom Maroc",
+      "location": "Casablanca-Settat, Morocco",
+      "postedDate": "2026-11-12",
+      "emails": [],
+      "url": "https://www.linkedin.com/jobs/view/4467053818/"
+    },
+    {
+      "score": 74,
+      "source": "LinkedIn",
+      "title": "TECHNICAL CONSULTANT FULL STACK PHP/SYMFONY– REACT TYPE SCRIPT",
+      "company": "ChapsVision",
+      "location": "Casablanca, Casablanca-Settat, Morocco",
+      "postedDate": "2026-11-21",
+      "emails": [],
+      "url": "https://www.linkedin.com/jobs/view/4476826687/"
+    },
+    {
+      "score": 74,
+      "source": "LinkedIn",
+      "title": "DS - Développeur Fullstack PHP/SYMFONY-ANGULAR Confirmé",
+      "company": "Orange Business",
+      "location": "Casablanca-Settat, Morocco",
+      "postedDate": "2026-10-22",
+      "emails": [],
+      "url": "https://www.linkedin.com/jobs/view/4479450919/"
+    },
+    {
+      "score": 74,
+      "source": "LinkedIn",
+      "title": "Ingénieur développeur Fullstack Node JS / React (H-F)",
+      "company": "SQLI",
+      "location": "Rabat, Rabat-Salé-Kénitra, Morocco",
+      "postedDate": "2026-12-02",
+      "emails": [],
+      "url": "https://www.linkedin.com/jobs/view/4387817465/"
+    },
+    {
+      "score": 74,
+      "source": "LinkedIn",
+      "title": "Développeur Full Stack Java Vue JS",
+      "company": "Devoteam",
+      "location": "Rabat, Rabat-Salé-Kénitra, Morocco",
+      "postedDate": "2026-11-27",
+      "emails": [],
+      "url": "https://www.linkedin.com/jobs/view/4479356955/"
+    },
+    {
+      "score": 74,
+      "source": "LinkedIn",
+      "title": "Full-Stack Application Developer (C# / React.js / SQL)",
+      "company": "NQX Philippines",
+      "location": "Rabat, Rabat-Salé-Kénitra, Morocco",
+      "postedDate": "2026-12-10",
+      "emails": [],
+      "url": "https://www.linkedin.com/jobs/view/4498356086/"
+    },
+    {
+      "score": 66,
+      "source": "LinkedIn",
+      "title": "Développeur Front-End Angular",
+      "company": "Inetum",
+      "location": "Mechouar, Casablanca-Settat, Morocco",
+      "postedDate": "2026-12-10",
+      "emails": [],
+      "url": "https://www.linkedin.com/jobs/view/4492064038/"
+    },
+    {
+      "score": 66,
+      "source": "LinkedIn",
+      "title": ".NET Full-Stack Engineer (Angular)",
+      "company": "EPAM Systems",
+      "location": "Morocco",
+      "postedDate": "2026-12-08",
+      "emails": [],
+      "url": "https://www.linkedin.com/jobs/view/4499024186/"
+    },
+    {
+      "score": 66,
+      "source": "LinkedIn",
+      "title": "Développement Back-End Java / Kafka Expérimenté",
+      "company": "ALTEN MAROC",
+      "location": "Rabat, Rabat-Salé-Kénitra, Morocco",
+      "postedDate": "2026-11-13",
+      "emails": [],
+      "url": "https://www.linkedin.com/jobs/view/4488940550/"
+    },
+    {
+      "score": 66,
+      "source": "LinkedIn",
+      "title": "Software Engineer Java",
+      "company": "Societe Generale",
+      "location": "Mechouar, Casablanca-Settat, Morocco",
+      "postedDate": "2026-12-04",
+      "emails": [],
+      "url": "https://www.linkedin.com/jobs/view/4498552725/"
+    },
+    {
+      "score": 66,
+      "source": "LinkedIn",
+      "title": "Software Engineer Java",
+      "company": "Societe Generale",
+      "location": "Casablanca, Casablanca-Settat, Morocco",
+      "postedDate": "2026-11-03",
+      "emails": [],
+      "url": "https://www.linkedin.com/jobs/view/4484628135/"
+    },
+    {
+      "score": 66,
+      "source": "LinkedIn",
+      "title": "Full-Stack Developper",
+      "company": "NQX Philippines",
+      "location": "Rabat, Rabat-Salé-Kénitra, Morocco",
+      "postedDate": "2026-12-10",
+      "emails": [],
+      "url": "https://www.linkedin.com/jobs/view/4498351289/"
+    }
+  ]
+}

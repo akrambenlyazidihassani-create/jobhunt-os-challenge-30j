@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>MailPulse – Read Tracker</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      width: 380px;
+      margin: 0;
+      padding: 14px;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      font-size: 13px;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+    .title { font-weight: 700; font-size: 15px; color: #f8fafc; }
+    .url-row {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    input[type="text"] {
+      flex: 1;
+      padding: 6px 8px;
+      border-radius: 6px;
+      border: 1px solid #334155;
+      background: #1e293b;
+      color: #f8fafc;
+      font-size: 12px;
+    }
+    button {
+      padding: 6px 10px;
+      border: 1px solid #334155;
+      border-radius: 6px;
+      background: #1e293b;
+      color: #f1f5f9;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button.primary { background: #2563eb; border-color: #3b82f6; }
+    button:hover { opacity: 0.9; }
+    .list {
+      max-height: 300px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 8px;
+      padding: 8px 10px;
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 4px;
+    }
+    .subject {
+      font-weight: 600;
+      color: #f8fafc;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 230px;
+    }
+    .badge {
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .badge.read { background: #14532d; color: #86efac; }
+    .badge.unread { background: #334155; color: #cbd5e1; }
+    .meta {
+      font-size: 11px;
+      color: #94a3b8;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .del {
+      background: transparent;
+      border: none;
+      color: #94a3b8;
+      cursor: pointer;
+      padding: 0 4px;
+      font-size: 13px;
+    }
+    .del:hover { color: #f87171; }
+    .empty { color: #64748b; text-align: center; padding: 20px 0; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="title">MailPulse Read Tracker</div>
+    <button id="refreshBtn" class="primary">Refresh</button>
+  </div>
+
+  <div class="url-row">
+    <input id="serverUrlInput" type="text" placeholder="http://127.0.0.1:3849 or https://tunnel-url" />
+    <button id="saveUrlBtn">Save</button>
+  </div>
+
+  <div id="emailList" class="list">
+    <div class="empty">Loading tracked emails…</div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

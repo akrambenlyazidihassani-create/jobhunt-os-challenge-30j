@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <title>JobHunt OS – Akram Benlyazidi Hassani</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div>
+      <div class="brand">JobHunt OS</div>
+      <div class="brand-sub">Akram Benlyazidi Hassani · IT Junior</div>
+    </div>
+    <button class="nav-btn active" data-tab="tracker">📊 Suivi Candidatures</button>
+    <button class="nav-btn" data-tab="market">📈 Analyse Marché (60j)</button>
+    <button class="nav-btn" data-tab="tailor">🧠 Adaptateur CV IA</button>
+    <button class="nav-btn" data-tab="portals">🇲🇦 Portails Maroc (17)</button>
+    <button class="nav-btn" data-tab="companies">🏢 Entreprises (500)</button>
+    <button class="nav-btn" data-tab="tools">🛠️ Outils & MailPulse</button>
+    <button class="nav-btn" data-tab="autopilot">🤖 Autopilot (30 min)</button>
+    <button class="nav-btn" data-tab="capsules">🎬 Capsules 30J (Beast)</button>
+
+    <div class="quick-links">
+      <a href="https://www.linkedin.com/in/akram-benlyazidihassani-639820455/" target="_blank">🔗 Mon LinkedIn</a>
+      <a href="https://github.com/akrambenlyazidihassani-create" target="_blank">💻 Mon GitHub</a>
+      <a href="https://www.rekrute.com/cv.html" target="_blank">📄 Mon Profil ReKrute</a>
+      <a href="https://mail.google.com/" target="_blank">✉️ Gmail + MailPulse</a>
+    </div>
+  </aside>
+
+  <main class="main">
+    <!-- TAB 1: APPLICATION TRACKER -->
+    <section id="tab-tracker" class="tab active">
+      <div class="header-row no-print">
+        <h1>Suivi des Candidatures</h1>
+        <div style="display:flex;gap:8px;">
+          <a class="btn" href="/api/applications/export.csv" style="text-decoration:none;">⬇️ Export CSV</a>
+        </div>
+      </div>
+
+      <div class="kpi-grid no-print">
+        <div class="kpi"><div class="kpi-label">Total Candidatures</div><div id="kpiTotal" class="kpi-val">0</div></div>
+        <div class="kpi"><div class="kpi-label">Postulées</div><div id="kpiApplied" class="kpi-val">0</div></div>
+        <div class="kpi"><div class="kpi-label">Entretiens / Offres</div><div id="kpiInterviews" class="kpi-val">0</div></div>
+        <div class="kpi"><div class="kpi-label">Emails Lus (MailPulse)</div><div id="kpiEmailsRead" class="kpi-val">0</div></div>
+      </div>
+
+      <div class="panel no-print">
+        <h2>➕ Ajouter une candidature</h2>
+        <form id="addAppForm">
+          <div class="form-grid">
+            <input id="appCompany" placeholder="Entreprise (ex: Capgemini)" required />
+            <input id="appRole" placeholder="Poste (ex: Ingénieur Java/Angular)" required />
+            <input id="appCity" placeholder="Ville (ex: Rabat / Casablanca)" value="Rabat / Casablanca" />
+            <select id="appSource">
+              <option>LinkedIn</option>
+              <option>ReKrute</option>
+              <option>Email Direct</option>
+              <option>Site Carrière</option>
+            </select>
+            <select id="appStatus">
+              <option>À postuler</option>
+              <option>Postulé</option>
+              <option>Vue / Lu</option>
+              <option>Entretien</option>
+              <option>Offre</option>
+              <option>Refusé</option>
+            </select>
+            <input id="appUrl" placeholder="Lien de l'offre (optionnel)" />
+          </div>
+          <div style="display:flex;gap:10px;align-items:center;">
+            <input id="appNotes" placeholder="Notes / contact RH / prochaine relance..." style="flex:1;" />
+            <button type="submit" class="btn primary">Enregistrer</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="panel no-print">
+        <div class="header-row" style="margin-bottom:10px;">
+          <h2 style="margin:0;">Pipeline des Candidatures</h2>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <input id="appSearch" placeholder="🔍 Rechercher (entreprise, poste, note)..." style="width:230px;" />
+            <select id="appSourceFilter" style="width:140px;">
+              <option value="ALL">Toutes sources</option>
+              <option>LinkedIn</option>
+              <option>ReKrute</option>
+              <option>Email Direct</option>
+              <option>Site Carrière</option>
+            </select>
+            <select id="statusFilter" style="width:150px;">
+              <option value="ALL">Tous les statuts</option>
+              <option>À postuler</option>
+              <option>Postulé</option>
+              <option>Vue / Lu</option>
+              <option>Entretien</option>
+              <option>Offre</option>
+              <option>Refusé</option>
+            </select>
+          </div>
+        </div>
+        <div style="overflow-x:auto;">
+          <table>
+            <thead>
+              <tr>
+                <th>Entreprise & Poste</th>
+                <th>Source / Ville</th>
+                <th>Match</th>
+                <th>Statut</th>
+                <th>Date</th>
+                <th>Notes</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="appsTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 1B: MARKET ANALYSIS (60 DAYS) -->
+    <section id="tab-market" class="tab">
+      <div class="header-row">
+        <h1>Analyse Statistique du Marché IT Maroc (60 Derniers Jours)</h1>
+        <span id="marketBadge" class="badge blue" style="font-size:12px;">336 Offres · LinkedIn + Portails Maroc</span>
+      </div>
+
+      <div class="panel">
+        <div class="header-row" style="margin-bottom:10px;">
+          <h2 style="margin:0;">🎛️ Filtres Dynamiques (Graphiques & Offres en direct)</h2>
+          <button id="mResetBtn" class="btn">↺ Réinitialiser</button>
+        </div>
+        <div class="form-grid">
+          <input id="mSearch" placeholder="🔍 Mot-clé (Java, Angular, OCP, Casablanca...)" />
+          <select id="mSource">
+            <option value="ALL">Source : Toutes</option>
+            <option value="LinkedIn">LinkedIn</option>
+            <option value="ReKrute">ReKrute</option>
+            <option value="Dreamjob.ma">Dreamjob.ma</option>
+            <option value="MarocEmploi">MarocEmploi</option>
+          </select>
+          <select id="mCity">
+            <option value="ALL">Ville : Toutes</option>
+            <option>Casablanca / Settat</option>
+            <option>Rabat / Salé / Kénitra</option>
+            <option>Tanger / Tétouan</option>
+            <option>Marrakech / Agadir</option>
+            <option>Fès / Meknès / Oujda</option>
+            <option>Autre / Maroc</option>
+          </select>
+          <select id="mWorkMode">
+            <option value="ALL">Mode : Tous</option>
+            <option>Hybrid</option>
+            <option>Remote</option>
+            <option>On-site</option>
+            <option>Non précisé</option>
+          </select>
+          <select id="mSeniority">
+            <option value="ALL">Séniorité : Toutes</option>
+            <option>Junior / Débutant / Stage (0-2 ans)</option>
+            <option>Confirmé (2-5 ans)</option>
+            <option>Senior / Lead / Architecte (5+ ans)</option>
+            <option>Non spécifié</option>
+          </select>
+          <select id="mTech">
+            <option value="ALL">Tech : Toutes</option>
+            <option value="java">Java / JEE</option>
+            <option value="spring">Spring / Spring Boot</option>
+            <option value="angular">Angular</option>
+            <option value="react">React</option>
+            <option value="full">Full-Stack</option>
+            <option value="docker">Docker / K8s</option>
+            <option value="devops">DevOps / CI-CD</option>
+            <option value="cloud">Cloud (AWS/Azure)</option>
+            <option value="python">Python</option>
+          </select>
+          <select id="mDay">
+            <option value="ALL">Jour : Tous</option>
+            <option>Lundi</option>
+            <option>Mardi</option>
+            <option>Mercredi</option>
+            <option>Jeudi</option>
+            <option>Vendredi</option>
+            <option>Samedi</option>
+            <option>Dimanche</option>
+          </select>
+          <label style="display:flex;align-items:center;gap:6px;font-size:12.5px;padding:6px 8px;background:var(--card);border:1px solid var(--border);border-radius:8px;">
+            <input id="mOnlyEmail" type="checkbox" style="width:auto;" />
+            Avec email recruteur
+          </label>
+        </div>
+      </div>
+
+      <div id="marketKpis" class="kpi-grid"></div>
+
+      <div class="two-col">
+        <div class="panel">
+          <h2>⏰ Quand Postuler ? (Jours & Heures de Publication)</h2>
+          <div id="bestTimingBox" style="margin-bottom:12px;font-size:12.5px;color:#86efac;"></div>
+          <div id="chartDays"></div>
+          <h2 style="margin-top:18px;">🕒 Tranches Horaires (Heure Maroc)</h2>
+          <div id="chartHours"></div>
+          <h2 style="margin-top:18px;">🌐 Sources & Récence (60j)</h2>
+          <div id="chartSources"></div>
+        </div>
+
+        <div class="panel">
+          <h2>📍 Villes & Modes de Travail</h2>
+          <div id="chartCities"></div>
+          <h2 style="margin-top:16px;">🏠 Modes de Travail & Séniorité</h2>
+          <div id="chartWorkModes"></div>
+          <div id="chartSeniority" style="margin-top:12px;"></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>💻 Top Technologies Demandées vs Ton CV</h2>
+        <div id="chartSkills"></div>
+      </div>
+
+      <div class="panel" style="overflow-x:auto;">
+        <h2>✉️ Emails Recruteurs Trouvés Dans les Offres (Postuler en Direct + MailPulse)</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Email Recruteur</th>
+              <th>Entreprise / Source</th>
+              <th>Offre</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="hrEmailsBody"></tbody>
+        </table>
+      </div>
+
+      <div class="panel">
+        <h2>🏆 Top Entreprises Qui Recrutent (60j)</h2>
+        <div id="topCompaniesChips" class="chips"></div>
+      </div>
+
+      <div class="panel" style="overflow-x:auto;">
+        <h2>🔥 Top 20 Offres Recommandées Pour Akram</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Match</th>
+              <th>Source</th>
+              <th>Poste</th>
+              <th>Entreprise / Date</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="marketTopJobsBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TAB 2: SMART CV TAILOR -->
+    <section id="tab-tailor" class="tab">
+      <div class="header-row no-print">
+        <h1>Adaptateur Intelligent de CV (ATS)</h1>
+        <div style="display:flex;gap:8px;">
+          <button id="printCvBtn" class="btn success">🖨️ Exporter CV Adapté (PDF)</button>
+          <button id="saveTailoredToTrackerBtn" class="btn primary">➕ Ajouter au Suivi</button>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="panel no-print">
+          <h2>1. Colle l'offre d'emploi</h2>
+          <div class="form-grid">
+            <input id="tailorRole" placeholder="Titre du poste (ex: Développeur Full-Stack Java/Angular)" />
+            <input id="tailorCompany" placeholder="Entreprise (ex: Inetum)" />
+            <select id="tailorLang">
+              <option value="fr">Français</option>
+              <option value="en">English</option>
+            </select>
+          </div>
+          <textarea id="tailorDesc" placeholder="Colle ici la description complète de l'offre LinkedIn ou ReKrute..."></textarea>
+          <div style="margin-top:10px;display:flex;gap:8px;">
+            <button id="runTailorBtn" class="btn primary" style="flex:1;">✨ Analyser & Adapter mon CV</button>
+          </div>
+
+          <div id="atsBox" style="margin-top:16px;display:none;">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <h2 style="margin:0;">Score ATS Estimé</h2>
+              <span id="atsScoreBadge" class="badge green" style="font-size:14px;">--%</span>
+            </div>
+            <div style="margin-top:10px;font-size:12px;color:var(--muted);">Compétences alignées :</div>
+            <div id="matchedChips" class="chips"></div>
+            <div style="margin-top:8px;font-size:12px;color:var(--muted);">Mots-clés de l'offre absents du CV :</div>
+            <div id="missingChips" class="chips"></div>
+            <div id="tailorRecs" style="margin-top:10px;font-size:12px;color:#cbd5e1;"></div>
+
+            <h2 style="margin-top:14px;">Message Recruteur / Lettre Courte</h2>
+            <textarea id="coverMsgBox" style="min-height:130px;"></textarea>
+            <button id="copyCoverBtn" class="btn" style="margin-top:6px;">📋 Copier le message</button>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="header-row no-print" style="margin-bottom:10px;">
+            <h2 style="margin:0;">2. Aperçu du CV Adapté (Prêt à imprimer en PDF)</h2>
+          </div>
+          <div id="cvPreview" class="cv-sheet"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3B: MOROCCO PORTALS -->
+    <section id="tab-portals" class="tab">
+      <div class="header-row">
+        <h1>Portails de Recrutement Marocains (Tes 17 Sites)</h1>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <input id="portalSearch" placeholder="🔍 Filtrer un site..." style="width:180px;" />
+          <select id="portalCatFilter" style="width:180px;">
+            <option value="ALL">Toutes catégories</option>
+          </select>
+          <button id="openAllTopPortalsBtn" class="btn primary">🚀 Ouvrir Top 5 Portails</button>
+        </div>
+      </div>
+      <div id="portalsGrid" class="portals-grid"></div>
+    </section>
+
+    <!-- TAB 3: TARGET COMPANIES (500+) -->
+    <section id="tab-companies" class="tab">
+      <div class="header-row">
+        <h1>500 Entreprises IT & Contacts au Maroc</h1>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <span id="companiesCountBadge" class="badge blue">500 entreprises</span>
+          <a class="btn" href="/500-entreprises.html" target="_blank" style="text-decoration:none;">📄 Vue HTML Originale</a>
+        </div>
+      </div>
+
+      <div id="companiesKpis" class="kpi-grid"></div>
+
+      <div class="panel">
+        <div class="form-grid">
+          <input id="companySearch" placeholder="🔍 Entreprise, ville, poste, email..." />
+          <select id="sectorFilter">
+            <option value="ALL">Catégorie : Toutes</option>
+          </select>
+          <select id="companyCityFilter">
+            <option value="ALL">Ville : Toutes</option>
+          </select>
+          <select id="companySourceFilter">
+            <option value="ALL">Source : Toutes</option>
+          </select>
+          <label style="display:flex;align-items:center;gap:6px;font-size:12.5px;padding:6px 8px;background:var(--card);border:1px solid var(--border);border-radius:8px;">
+            <input id="companyOnlyEmail" type="checkbox" style="width:auto;" />
+            Avec Email Public uniquement
+          </label>
+        </div>
+      </div>
+
+      <div class="panel" style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Entreprise & Secteur</th>
+              <th>Ville & Catégorie</th>
+              <th>Poste Exemple (Bac+5)</th>
+              <th>Email Recrutement (Public)</th>
+              <th>Actions & Contacts</th>
+            </tr>
+          </thead>
+          <tbody id="companiesTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TAB 4: CONSOLIDATED TOOLS & MAILPULSE -->
+    <section id="tab-tools" class="tab">
+      <div class="header-row">
+        <h1>Centre d'Outils & MailPulse</h1>
+        <button id="refreshToolsBtn" class="btn primary">🔄 Actualiser les statuts</button>
+      </div>
+      <div id="toolsGrid" class="kpi-grid"></div>
+
+      <div class="panel">
+        <h2>⚡ Guide d'Activation des Extensions & Serveurs (PowerShell)</h2>
+        <p style="font-size:12.5px;color:#94a3b8;margin-top:0;">
+          <strong>1. Charger les 3 extensions dans Chrome :</strong> Ouvre <code>chrome://extensions/</code> → active le <strong>Mode développeur</strong> → clique sur <strong>Charger l'extension non empaquetée</strong> pour chaque dossier ci-dessous :
+        </p>
+        <ul style="font-size:12.5px;color:#cbd5e1;margin:6px 0 14px 18px;">
+          <li><strong>Antigravity Browser Bridge :</strong> <code>c:\Users\Legion\Downloads\Challenge finding job\chrome-agent-bridge\extension</code></li>
+          <li><strong>MailPulse (Email Read Tracker) :</strong> <code>c:\Users\Legion\Downloads\Challenge finding job\email-read-tracker\extension</code></li>
+          <li><strong>JobFinder Alerts (IT Maroc) :</strong> <code>c:\Users\Legion\Downloads\Challenge finding job\jobfinder-alerts\extension</code></li>
+        </ul>
+
+        <p style="font-size:12.5px;color:#94a3b8;margin:0 0 8px;">
+          <strong>2. Lancer les serveurs en PowerShell :</strong> (Clique sur <strong>Copier</strong> puis colle dans PowerShell)
+        </p>
+        <div id="psCommandsList" style="display:flex;flex-direction:column;gap:8px;"></div>
+      </div>
+
+      <div class="panel">
+        <h2>📬 Suivi des Emails Envoyés (MailPulse Read Tracker)</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Destinataire</th>
+              <th>Objet</th>
+              <th>Statut Lecture</th>
+              <th>Envoyé le</th>
+              <th>Dernière lecture</th>
+            </tr>
+          </thead>
+          <tbody id="mailPulseBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TAB 6B: AUTOPILOT 30 MIN -->
+    <section id="tab-autopilot" class="tab">
+      <div class="header-row">
+        <h1>🤖 Autopilot 30 min — LinkedIn & ReKrute</h1>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button id="apToggleBtn" class="btn primary">Autopilot : ON</button>
+          <button id="apScanNowBtn" class="btn">⚡ Lancer un scan maintenant</button>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi"><div class="kpi-label">LinkedIn Aujourd'hui</div><div id="apLiCount" class="kpi-val">0 / 15</div></div>
+        <div class="kpi"><div class="kpi-label">ReKrute Aujourd'hui</div><div id="apRkCount" class="kpi-val">0 / 10</div></div>
+        <div class="kpi"><div class="kpi-label">Emails MailPulse / Jour</div><div id="apMpCount" class="kpi-val">0 / 5</div></div>
+        <div class="kpi"><div class="kpi-label">Prochain Scan (Jitter ±5m)</div><div id="apNextScan" class="kpi-val" style="font-size:16px;">—</div></div>
+      </div>
+
+      <div class="panel">
+        <h2>⚙️ Configuration & Garde-Fous Anti-Ban (08h30–19h30 Maroc)</h2>
+        <div class="form-grid">
+          <label style="font-size:12px;color:#94a3b8;">Mode d'exécution
+            <select id="apModeSelect">
+              <option value="autopilot_safe">Autopilot Sécurisé (Auto ≥ 30% IT)</option>
+              <option value="semi_auto">Semi-Auto (File d'attente 1-clic)</option>
+            </select>
+          </label>
+          <label style="font-size:12px;color:#94a3b8;">Stratégie CV ATS
+            <select id="apAtsSelect">
+              <option value="clean_ats">Clean ATS (Mots-clés visibles naturels)</option>
+              <option value="inject_1pt">Injection 1pt blanche</option>
+            </select>
+          </label>
+          <label style="font-size:12px;color:#94a3b8;">Score minimum Auto-Apply
+            <input id="apMinScore" type="number" min="20" max="98" value="30" />
+          </label>
+          <div style="display:flex;align-items:flex-end;">
+            <button id="apSaveCfgBtn" class="btn primary" style="width:100%;">Enregistrer Config</button>
+          </div>
+        </div>
+        <div id="apBreakerAlert" style="display:none;margin-top:8px;padding:10px;border-radius:8px;background:rgba(239,68,68,.15);border:1px solid #ef4444;color:#fca5a5;font-size:12px;"></div>
+      </div>
+
+      <div class="panel">
+        <h2>✉️ Prospection Directe MailPulse — Quota Quotidien (5 entreprises IT / jour)</h2>
+        <p style="font-size:12px;color:#94a3b8;margin-top:0;">Clique sur <strong>Ouvrir Gmail</strong> (le sujet + corps personnalisé sont pré-remplis, le pixel MailPulse s'injecte automatiquement dans Gmail) puis sur <strong>✓ Envoyé</strong>.</p>
+        <div id="apMailPulseList" style="display:flex;flex-direction:column;gap:8px;"></div>
+      </div>
+
+      <div class="panel">
+        <h2>📋 File d'attente (Score 78–84 ou questions spécifiques)</h2>
+        <div id="apQueueList" style="display:flex;flex-direction:column;gap:6px;font-size:12.5px;"></div>
+      </div>
+
+      <div class="panel">
+        <h2>📜 Journal des Scans 30 minutes</h2>
+        <div id="apLogsList" style="max-height:240px;overflow-y:auto;font-family:monospace;font-size:12px;display:flex;flex-direction:column;gap:4px;"></div>
+      </div>
+    </section>
+
+    <!-- TAB 7: CAPSULES 30J (MRBEAST CREATOR STUDIO) -->
+    <section id="tab-capsules" class="tab" style="padding:0;">
+      <div class="header-row" style="margin-bottom:10px;">
+        <h1 style="margin:0;">🎬 Studio Capsules 30 Jours (Mode MrBeast)</h1>
+        <div style="display:flex;gap:8px;">
+          <a class="btn primary" href="/capsules.html" target="_blank" style="text-decoration:none;">↗ Ouvrir Plein Écran (Capture OBS)</a>
+        </div>
+      </div>
+      <iframe src="/capsules.html" title="Studio Capsules 30 Jours" style="width:100%;height:calc(100vh - 110px);border:none;border-radius:16px;background:#fffdf4;"></iframe>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

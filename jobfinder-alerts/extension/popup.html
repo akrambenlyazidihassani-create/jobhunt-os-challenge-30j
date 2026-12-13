@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>JobFinder Alerts – IT Morocco</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      width: 400px;
+      margin: 0;
+      padding: 14px;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      font-size: 13px;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .title { font-weight: 700; font-size: 15px; color: #f8fafc; }
+    .sub { font-size: 11px; color: #94a3b8; }
+    .controls {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .config-row {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 10px;
+      align-items: center;
+    }
+    input[type="text"], input[type="date"], select {
+      padding: 6px 8px;
+      border-radius: 6px;
+      border: 1px solid #334155;
+      background: #1e293b;
+      color: #f8fafc;
+      font-size: 12px;
+    }
+    input[type="text"] { flex: 1; }
+    button {
+      padding: 6px 10px;
+      border-radius: 6px;
+      border: 1px solid #334155;
+      background: #1e293b;
+      color: #f1f5f9;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button.primary { background: #2563eb; border-color: #3b82f6; }
+    button.apply { background: #16a34a; border-color: #22c55e; }
+    button:disabled { opacity: 0.5; cursor: wait; }
+    .jobs {
+      max-height: 320px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 8px;
+      padding: 9px 10px;
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .job-title { font-weight: 600; color: #f8fafc; font-size: 13px; }
+    .badges { display: flex; gap: 4px; flex-shrink: 0; }
+    .badge {
+      padding: 2px 6px;
+      border-radius: 999px;
+      font-size: 10px;
+      font-weight: 700;
+    }
+    .badge.score { background: #14532d; color: #86efac; }
+    .badge.li { background: #1e3a8a; color: #93c5fd; }
+    .badge.rk { background: #7c2d12; color: #fdba74; }
+    .badge.dt { background: #312e81; color: #c7d2fe; }
+    .meta { font-size: 11px; color: #94a3b8; margin-bottom: 7px; }
+    .actions { display: flex; gap: 6px; }
+    .empty { text-align: center; color: #64748b; padding: 24px 0; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div>
+      <div class="title">JobFinder Alerts – IT Morocco</div>
+      <div id="lastScan" class="sub">LinkedIn + ReKrute</div>
+    </div>
+    <button id="scanBtn" class="primary">Scan Now</button>
+  </div>
+
+  <div class="config-row">
+    <input id="keywordsInput" type="text" placeholder="IT keywords..." />
+    <select id="timeRangeSelect" title="Posted time window">
+      <option value="r3600">1 Hour</option>
+      <option value="r86400">Today (24h)</option>
+      <option value="r604800">This Week</option>
+    </select>
+    <select id="intervalSelect" title="Auto-scan interval">
+      <option value="5">5m</option>
+      <option value="10">10m</option>
+      <option value="15">15m</option>
+      <option value="30">30m</option>
+    </select>
+    <button id="saveCfgBtn">Save</button>
+  </div>
+
+  <div class="controls">
+    <label style="display:flex;align-items:center;gap:6px;font-size:12px;flex:1;">
+      <input id="autoToggle" type="checkbox" checked />
+      Auto-alerts
+    </label>
+    <button id="filterAll" class="primary">All</button>
+    <button id="filterLi">LinkedIn</button>
+    <button id="filterRk">ReKrute</button>
+    <button id="clearBtn">Clear</button>
+  </div>
+
+  <div class="config-row" title="Filtrer par date de publication de l'offre">
+    <select id="datePreset" style="flex:1;">
+      <option value="all">📅 Toutes dates</option>
+      <option value="today">Aujourd'hui</option>
+      <option value="yesterday">Hier</option>
+      <option value="3d">3 derniers jours</option>
+      <option value="7d">7 derniers jours</option>
+    </select>
+    <input id="dateFilter" type="date" title="Date exacte de publication" />
+    <select id="sortSelect" title="Trier les offres">
+      <option value="date">Récentes</option>
+      <option value="score">Score</option>
+    </select>
+  </div>
+
+  <div id="jobList" class="jobs">
+    <div class="empty">Click "Scan Now" to fetch IT Morocco jobs posted in the last hour.</div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

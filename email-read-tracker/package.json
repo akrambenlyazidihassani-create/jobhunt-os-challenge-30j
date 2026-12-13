@@ -1,0 +1,9 @@
+{
+  "name": "email-read-tracker",
+  "version": "1.0.0",
+  "description": "Gmail Chrome Extension + Local Tracking Pixel Server to know if your sent emails were read.",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.mjs"
+  }
+}

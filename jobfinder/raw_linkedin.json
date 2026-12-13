@@ -1,0 +1,471 @@
+{
+  "queries": [
+    {
+      "name": "Java / Spring Boot",
+      "totalResultsReported": "unknown",
+      "extracted": 25
+    },
+    {
+      "name": "Angular / React / Full-Stack",
+      "totalResultsReported": "unknown",
+      "extracted": 25
+    },
+    {
+      "name": "Junior IT / Développeur",
+      "totalResultsReported": "unknown",
+      "extracted": 25
+    }
+  ],
+  "jobs": [
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Ingénieur Etudes & Développement JAVA/J2EE",
+      "rawCard": "Akram BenlyazidiHassani Me"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Software Engineer Java",
+      "rawCard": "Activate Premium for MAD 0"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Concepteur Développeur Java (F/H)",
+      "rawCard": "Ingénieur Etudes & Développement JAVA/J2EE Wafa Assurance Casablanca Metropolitan Area (On-site) Actively reviewing appl"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Développeur Java ReactJS",
+      "rawCard": "Software Engineer Java Societe Generale Casablanca (On-site) 27 company alumni work here Posted 1 month ago 1 month ago"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Software Engineer Java",
+      "rawCard": "Concepteur Développeur Java (F/H) Sofrecom Maroc Casablanca-Settat, Morocco (Hybrid) Actively reviewing applicants Poste"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Concepteur Développeur Java Angular (F/H)",
+      "rawCard": "Développeur Java ReactJS Smile Casablanca (Hybrid) Actively reviewing applicants Posted 2 weeks ago 2 weeks ago · Easy A"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Développeur Java / Angular H/F",
+      "rawCard": "Software Engineer Java Societe Generale Mechouar (Hybrid) 27 company alumni work here Viewed"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Développeur Java, spring, Angular",
+      "rawCard": "Concepteur Développeur Java Angular (F/H) Sofrecom Maroc Casablanca-Settat, Morocco (Hybrid) Actively reviewing applican"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Software Developer",
+      "rawCard": "Développeur Java / Angular H/F SQLI Mechouar (Hybrid) Actively reviewing applicants Posted 2 weeks ago 2 weeks ago · Eas"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Full-Stack Developper",
+      "rawCard": "Développeur Java, spring, Angular ALTEN MAROC Rabat (Hybrid) Actively reviewing applicants Posted 3 weeks ago 3 weeks ag"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Développeur FullStack Java Angular | Devoteam Maroc Nearshore",
+      "rawCard": "Software Developer NQX Philippines Rabat (Remote) Viewed · Easy Apply"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Développeur Java / Spring Boot Senior",
+      "rawCard": "Full-Stack Developper NQX Philippines Rabat (Remote) Posted 1 day ago 1 day ago · Easy Apply"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Backend Engineer - Marketplace",
+      "rawCard": "Développeur FullStack Java Angular | Devoteam Maroc Nearshore Devoteam Rabat (On-site) Actively reviewing applicants Pos"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Technical lead Java",
+      "rawCard": "Développeur Java / Spring Boot Senior BROME Consulting & Technology Casablanca 2 school alumni work here Posted 3 weeks "
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Développeur Java - Angular (H/F)",
+      "rawCard": "Backend Engineer - Marketplace Yakeey Casablanca (Hybrid) 1 company alumni works here Posted 1 week ago 1 week ago"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Développeur Full Stack Senior Java / React",
+      "rawCard": "Technical lead Java SQLI Rabat (Hybrid) 28 company alumni work here Posted 1 day ago 1 day ago · Be an early applicant"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Technical Lead Java / Spring Boot",
+      "rawCard": "Développeur Java - Angular (H/F) Inetum Mechouar (On-site) Actively reviewing applicants Posted 1 day ago 1 day ago · Ea"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Candidatures spontanées - Forum Geni Entreprises",
+      "rawCard": "Développeur Full Stack Senior Java / React Attijariwafa bank Mechouar (On-site) Actively reviewing applicants Posted 3 w"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Développeur Full Stack Java Vue JS",
+      "rawCard": "Technical Lead Java / Spring Boot Xpertize Africa Casablanca Metropolitan Area (Hybrid) 1 company alumni works here Post"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Consultant Java / Angular Casablanca F/H",
+      "rawCard": "Candidatures spontanées - Forum Geni Entreprises Inetum Mechouar Actively reviewing applicants Posted 1 week ago 1 week "
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Architecte Technique",
+      "rawCard": "Développeur Full Stack Java Vue JS Devoteam Rabat (On-site) Actively reviewing applicants Posted 2 weeks ago 2 weeks ago"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "DS - Développeur Fullstack Java Angular Confirmé",
+      "rawCard": "Consultant Java / Angular Casablanca F/H Zenika Casablanca (Hybrid) 2 school alumni work here Posted 2 weeks ago 2 weeks"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Technical Lead Full Stack Java/Angular Senior (F/H)",
+      "rawCard": "Architecte Technique Wafa Assurance Casablanca Metropolitan Area (On-site) Actively reviewing applicants Posted 1 week a"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Software Engineer - Casablanca CDI - Theodo Maroc",
+      "rawCard": "DS - Développeur Fullstack Java Angular Confirmé Orange Business Casablanca-Settat, Morocco (Hybrid) 29 company alumni w"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Java / Spring Boot",
+      "title": "Senior JAVA/Angular (CDI)",
+      "rawCard": "Technical Lead Full Stack Java/Angular Senior (F/H) CGI Rabat 66 company alumni work here Posted 2 weeks ago 2 weeks ago"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "Software Engineer",
+      "rawCard": "Akram BenlyazidiHassani Me"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "Développeur Java / Angular H/F",
+      "rawCard": "Activate Premium for MAD 0"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "Concepteur Développeur Java Angular (F/H)",
+      "rawCard": "Software Engineer Royal Air Maroc Casablanca-Settat, Morocco (On-site) Actively reviewing applicants Posted 1 week ago 1"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "Full-Stack Developper",
+      "rawCard": "Développeur Java / Angular H/F SQLI Mechouar (Hybrid) Actively reviewing applicants Posted 2 weeks ago 2 weeks ago · Eas"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "Ingénieur Full Stack / Ingénieure Full Stack Angular / NestJS",
+      "rawCard": "Concepteur Développeur Java Angular (F/H) Sofrecom Maroc Casablanca-Settat, Morocco (Hybrid) Actively reviewing applican"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "Développeur Full Stack (H/F)",
+      "rawCard": "Full-Stack Developper NQX Philippines Rabat (Remote) Posted 1 day ago 1 day ago · Easy Apply"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "Développeur Java ReactJS",
+      "rawCard": "Ingénieur Full Stack / Ingénieure Full Stack Angular / NestJS DM Geosoftware Casablanca Metropolitan Area (On-site) Post"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "Développeur Front-End Angular",
+      "rawCard": "Développeur Full Stack (H/F) LabelVie Casablanca (Hybrid) 23 school alumni work here Posted 1 week ago 1 week ago"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "Développeur FullStack Java Angular | Devoteam Maroc Nearshore",
+      "rawCard": "Développeur Java ReactJS Smile Casablanca (Hybrid) Actively reviewing applicants Posted 2 weeks ago 2 weeks ago · Easy A"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "Développeur & Intégrateur de Plateformes Web",
+      "rawCard": "Développeur Front-End Angular Inetum Mechouar (On-site) Actively reviewing applicants Posted 1 day ago 1 day ago · Easy "
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "Software Engineer : Full Stack",
+      "rawCard": "Développeur FullStack Java Angular | Devoteam Maroc Nearshore Devoteam Rabat (On-site) Actively reviewing applicants Pos"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "Front-End Engineer",
+      "rawCard": "Développeur & Intégrateur de Plateformes Web BROME Consulting & Technology Rabat 1 company alumni works here Posted 3 we"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "Ingénieur Full Stack & DevOps",
+      "rawCard": "Software Engineer : Full Stack Capgemini Casablanca 182 company alumni work here Posted 1 week ago 1 week ago"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "Développeur Java, spring, Angular",
+      "rawCard": "Front-End Engineer EPAM Systems Morocco (Remote) Posted 3 days ago 3 days ago"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "Développeur Java - Angular (H/F)",
+      "rawCard": "Ingénieur Full Stack & DevOps Bertrandt Group Rabat (Hybrid) 28 company alumni work here Posted 1 month ago 1 month ago"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "Software Engineer",
+      "rawCard": "Développeur Java, spring, Angular ALTEN MAROC Rabat (Hybrid) Actively reviewing applicants Posted 3 weeks ago 3 weeks ag"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "Fullstack Engineer",
+      "rawCard": "Développeur Java - Angular (H/F) Inetum Mechouar (On-site) Actively reviewing applicants Posted 1 day ago 1 day ago · Ea"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "Ingénieur Etudes & Développement JAVA/J2EE",
+      "rawCard": "Software Engineer Capgemini Casablanca 182 company alumni work here Posted 1 week ago 1 week ago"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "Consultant Java / Angular Casablanca F/H",
+      "rawCard": "Fullstack Engineer A2MAC1 - Decode the future Casablanca Metropolitan Area (Hybrid) Posted 1 month ago 1 month ago"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "برنامه نویس Front End",
+      "rawCard": "Ingénieur Etudes & Développement JAVA/J2EE Wafa Assurance Casablanca Metropolitan Area (On-site) Actively reviewing appl"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "Développeur Full Stack Java Vue JS",
+      "rawCard": "Consultant Java / Angular Casablanca F/H Zenika Casablanca (Hybrid) 2 school alumni work here Posted 2 weeks ago 2 weeks"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "Ingénieur développeur Fullstack Node JS / React (H-F)",
+      "rawCard": "برنامه نویس Front End DadeKavan Karia Ba Mohamed Posted 1 month ago 1 month ago"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "Développeur Full Stack Senior Java / React",
+      "rawCard": "Développeur Full Stack Java Vue JS Devoteam Rabat (On-site) Actively reviewing applicants Posted 2 weeks ago 2 weeks ago"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "Software Engineer - Casablanca CDI - Theodo Maroc",
+      "rawCard": "Ingénieur développeur Fullstack Node JS / React (H-F) SQLI Rabat (Hybrid) Actively reviewing applicants Posted 1 week ag"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Angular / React / Full-Stack",
+      "title": "DS - Développeur Fullstack Java Angular Confirmé",
+      "rawCard": "Développeur Full Stack Senior Java / React Attijariwafa bank Mechouar (On-site) Actively reviewing applicants Posted 3 w"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "DS - DevOps junior",
+      "rawCard": "Akram BenlyazidiHassani Me"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "DS - DevOps junior",
+      "rawCard": "Activate Premium for MAD 0"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "Software Engineer Java",
+      "rawCard": "DS - DevOps junior Orange Business Salé El Jadida (Hybrid) 29 company alumni work here Posted 2 weeks ago 2 weeks ago"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "Software Engineer Java",
+      "rawCard": "DS - DevOps junior Orange Business Casablanca-Settat, Morocco (Hybrid) 54 school alumni work here Posted 1 day ago 1 day"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "CONCEPTEUR/TRICE DEVELOPPEUR/SE H/F",
+      "rawCard": "Software Engineer Java Societe Generale Casablanca (On-site) 24 school alumni work here Posted 1 month ago 1 month ago"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "Application Software Engineer 1",
+      "rawCard": "Software Engineer Java Societe Generale Mechouar (Hybrid) 27 company alumni work here Viewed"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "Software Engineer",
+      "rawCard": "CONCEPTEUR/TRICE DEVELOPPEUR/SE H/F Bontaz El Jadida (On-site) 25 company alumni work here Posted 2 weeks ago 2 weeks ag"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "Développeur Low Code",
+      "rawCard": "Application Software Engineer 1 Oracle Morocco (Remote) 30 company alumni work here Posted 4 days ago 4 days ago"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "Application Software Engineer 1",
+      "rawCard": "Software Engineer Royal Air Maroc Casablanca-Settat, Morocco (On-site) Actively reviewing applicants Posted 1 week ago 1"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "Ingénieur DevOps – Azure / Kubernetes / CI-CD – Junior à Senior",
+      "rawCard": "Développeur Low Code Inetum Mechouar (On-site) Actively reviewing applicants Posted 1 day ago 1 day ago · Easy Apply"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "AD Software Engineer - Junior H/F",
+      "rawCard": "Application Software Engineer 1 Oracle Mechouar 30 company alumni work here Posted 4 days ago 4 days ago"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "Développeur PHP Junior",
+      "rawCard": "Ingénieur DevOps – Azure / Kubernetes / CI-CD – Junior à Senior Inetum Mechouar (Hybrid) Actively reviewing applicants P"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "AD Reprocessing DevOps Engineer – Junior H/F",
+      "rawCard": "AD Software Engineer - Junior H/F Stellantis Casablanca 43 school alumni work here Posted 2 weeks ago 2 weeks ago"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "Junior Software Engineer (.net)",
+      "rawCard": "Développeur PHP Junior Capgemini Casablanca 585 school alumni work here Posted 2 weeks ago 2 weeks ago"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "Intégrateur(trice) Système Odoo (H/F)",
+      "rawCard": "AD Reprocessing DevOps Engineer – Junior H/F Stellantis Casablanca 43 school alumni work here Posted 1 week ago 1 week a"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "GEN AI Engineer Junior",
+      "rawCard": "Junior Software Engineer (.net) Forterro Casablanca (Hybrid) 7 school alumni work here Posted 2 days ago 2 days ago"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "Junior Test Automation Engineer",
+      "rawCard": "Intégrateur(trice) Système Odoo (H/F) Parthenon Holding Casablanca (On-site) Actively reviewing applicants Posted 1 mont"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "Concepteur Développeur Java (F/H) - CDD",
+      "rawCard": "GEN AI Engineer Junior Capgemini Engineering Casablanca 526 company alumni work here Posted 2 weeks ago 2 weeks ago"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "Développeur Wonderware",
+      "rawCard": "Junior Test Automation Engineer Bertrandt Group Rabat (Hybrid) 9 school alumni work here Posted 1 month ago 1 month ago"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "Delivery AI ​Engineer​",
+      "rawCard": "Concepteur Développeur Java (F/H) - CDD Sofrecom Maroc Casablanca Metropolitan Area (Hybrid) Actively reviewing applican"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "Développeur informatique décisionnelle (H/F)",
+      "rawCard": "Développeur Wonderware Capgemini Engineering Casablanca 526 company alumni work here Posted 2 months ago 2 months ago"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "Technicien développeur VBA",
+      "rawCard": "Delivery AI ​Engineer​ Boston Consulting Group (BCG) Casablanca 17 company alumni work here Posted 3 weeks ago 3 weeks a"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "Consultant Junior – IT Risk & Cyber F/H",
+      "rawCard": "Développeur informatique décisionnelle (H/F) Neosoft Casablanca Metropolitan Area (Hybrid) Actively reviewing applicants"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "VA Programmer",
+      "rawCard": "Technicien développeur VBA SEGULA Technologies Agadir 91 company alumni work here Posted 4 days ago 4 days ago"
+    },
+    {
+      "source": "LinkedIn",
+      "queryGroup": "Junior IT / Développeur",
+      "title": "Quantitative Developer (Graduates & Early Career Professionals)",
+      "rawCard": "Consultant Junior – IT Risk & Cyber F/H KPMG au Maroc Mechouar 2 company alumni work here Posted 2 weeks ago 2 weeks ago"
+    }
+  ]
+}

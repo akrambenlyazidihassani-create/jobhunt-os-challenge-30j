@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "JobFinder Alerts – IT Morocco (Last Hour)",
+  "version": "1.0.0",
+  "description": "Real-time Chrome alerts for IT jobs posted in the last hour in Morocco on LinkedIn & ReKrute, with CV match scoring and 1-click assisted apply.",
+  "permissions": [
+    "alarms",
+    "notifications",
+    "storage",
+    "tabs",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://*.linkedin.com/*",
+    "https://www.rekrute.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "JobFinder Alerts – IT Morocco"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.linkedin.com/*",
+        "https://www.rekrute.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

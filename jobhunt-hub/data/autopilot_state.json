@@ -1,0 +1,171 @@
+{
+  "enabled": true,
+  "mode": "autopilot_safe",
+  "atsMode": "inject_1pt",
+  "minAutoScore": 30,
+  "minQueueScore": 78,
+  "windowStartHour": 8.5,
+  "windowEndHour": 19.5,
+  "intervalMin": 30,
+  "maxLinkedInPerDay": 15,
+  "maxReKrutePerDay": 10,
+  "maxMailPulsePerDay": 5,
+  "today": "2026-12-13",
+  "countsToday": {
+    "linkedin": 0,
+    "rekrute": 1,
+    "mailpulse": 0,
+    "scans": 5
+  },
+  "circuitBreaker": {
+    "tripped": false,
+    "reason": ""
+  },
+  "running": false,
+  "lastScanAt": "2026-12-13T18:02:35.035Z",
+  "nextScanAt": "2026-12-13T22:35:26.815Z",
+  "logs": [
+    {
+      "at": "2026-12-13T22:04:26.812Z",
+      "level": "info",
+      "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
+    },
+    {
+      "at": "2026-12-13T21:34:26.804Z",
+      "level": "info",
+      "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
+    },
+    {
+      "at": "2026-12-13T21:03:26.794Z",
+      "level": "info",
+      "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
+    },
+    {
+      "at": "2026-12-13T20:35:26.780Z",
+      "level": "info",
+      "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
+    },
+    {
+      "at": "2026-12-13T19:37:04.047Z",
+      "level": "info",
+      "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
+    },
+    {
+      "at": "2026-12-13T19:06:04.038Z",
+      "level": "info",
+      "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
+    },
+    {
+      "at": "2026-12-13T18:37:04.031Z",
+      "level": "info",
+      "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
+    },
+    {
+      "at": "2026-12-13T18:03:04.023Z",
+      "level": "info",
+      "message": "Fin scan : 0 auto-postulée(s), 0 ajoutée(s) en file d’attente."
+    },
+    {
+      "at": "2026-12-13T18:02:59.451Z",
+      "level": "info",
+      "message": "ReKrute IT : 29 offres analysées."
+    },
+    {
+      "at": "2026-12-13T18:02:44.626Z",
+      "level": "info",
+      "message": "LinkedIn (1h Easy Apply) : 1 offres trouvées."
+    },
+    {
+      "at": "2026-12-13T18:02:35.035Z",
+      "level": "info",
+      "message": "Démarrage scan #5 (Auto 30 min) — Mode autopilot_safe"
+    },
+    {
+      "at": "2026-12-13T17:34:35.026Z",
+      "level": "info",
+      "message": "Fin scan : 1 auto-postulée(s), 0 ajoutée(s) en file d’attente."
+    },
+    {
+      "at": "2026-12-13T17:34:35.026Z",
+      "level": "success",
+      "message": "[AUTO] ReKrute Postulé : Développeur Full Stack Senior React / Java / Kafka | Rabat, Rabat-Salé-Kénitra, Maroc (Maroc) (score 87)"
+    },
+    {
+      "at": "2026-12-13T17:34:22.372Z",
+      "level": "info",
+      "message": "ReKrute IT : 29 offres analysées."
+    },
+    {
+      "at": "2026-12-13T17:34:06.008Z",
+      "level": "info",
+      "message": "LinkedIn (1h Easy Apply) : 1 offres trouvées."
+    },
+    {
+      "at": "2026-12-13T17:33:58.083Z",
+      "level": "info",
+      "message": "Démarrage scan #4 (Manuel) — Mode autopilot_safe"
+    },
+    {
+      "at": "2026-12-13T17:30:40.160Z",
+      "level": "info",
+      "message": "Fin scan : 0 auto-postulée(s), 0 ajoutée(s) en file d’attente."
+    },
+    {
+      "at": "2026-12-13T17:30:35.580Z",
+      "level": "info",
+      "message": "ReKrute IT : 10 offres analysées."
+    },
+    {
+      "at": "2026-12-13T17:30:29.751Z",
+      "level": "info",
+      "message": "LinkedIn (1h Easy Apply) : 1 offres trouvées."
+    },
+    {
+      "at": "2026-12-13T17:30:21.184Z",
+      "level": "info",
+      "message": "Démarrage scan #3 (Manuel) — Mode autopilot_safe"
+    },
+    {
+      "at": "2026-12-13T17:29:15.933Z",
+      "level": "info",
+      "message": "Fin scan : 0 auto-postulée(s), 0 ajoutée(s) en file d’attente."
+    },
+    {
+      "at": "2026-12-13T17:29:15.931Z",
+      "level": "info",
+      "message": "ReKrute IT : 0 offres analysées."
+    },
+    {
+      "at": "2026-12-13T17:29:09.395Z",
+      "level": "info",
+      "message": "LinkedIn (1h Easy Apply) : 0 offres trouvées."
+    },
+    {
+      "at": "2026-12-13T17:28:42.733Z",
+      "level": "info",
+      "message": "Démarrage scan #2 (Manuel) — Mode autopilot_safe"
+    },
+    {
+      "at": "2026-12-13T17:27:56.577Z",
+      "level": "info",
+      "message": "Fin scan : 0 auto-postulée(s), 0 ajoutée(s) en file d’attente."
+    },
+    {
+      "at": "2026-12-13T17:27:56.576Z",
+      "level": "info",
+      "message": "ReKrute IT : 0 offres analysées."
+    },
+    {
+      "at": "2026-12-13T17:27:50.999Z",
+      "level": "info",
+      "message": "LinkedIn (1h Easy Apply) : 0 offres trouvées."
+    },
+    {
+      "at": "2026-12-13T17:27:42.757Z",
+      "level": "info",
+      "message": "Démarrage scan #1 (Manuel) — Mode autopilot_safe"
+    }
+  ],
+  "queue": [],
+  "mailPulseSentEmails": []
+}

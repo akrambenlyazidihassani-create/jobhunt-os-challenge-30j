@@ -1,0 +1,9 @@
+{
+  "name": "jobhunt-hub",
+  "version": "1.0.0",
+  "description": "Complete Job Search Command Center for Akram Benlyazidi Hassani: Application Tracker, Smart CV Tailor, Target Companies, and MailPulse/Extension Hub.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}

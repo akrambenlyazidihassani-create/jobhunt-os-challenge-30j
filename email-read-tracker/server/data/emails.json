@@ -1,0 +1,44 @@
+{
+  "emails": [
+    {
+      "id": "e2a11cf2-0cc8-4ffe-b3d7-d403b441b5ef",
+      "to": "elhamam.akram@gmail.com",
+      "subject": "test 3",
+      "createdAt": "2026-12-11T00:07:45.895Z",
+      "readCount": 0,
+      "firstReadAt": null,
+      "lastReadAt": null,
+      "opens": []
+    },
+    {
+      "id": "5c782a72-d522-4535-a533-33f6304464e4",
+      "to": "elhamam.akram@gmail.com",
+      "subject": "test 3",
+      "createdAt": "2026-12-11T00:07:45.892Z",
+      "readCount": 0,
+      "firstReadAt": null,
+      "lastReadAt": null,
+      "opens": []
+    },
+    {
+      "id": "a05853bb-89cf-46e7-bc66-df1776f170db",
+      "to": "elhamam.akram@gmail.com",
+      "subject": "test",
+      "createdAt": "2026-12-11T00:04:24.975Z",
+      "readCount": 0,
+      "firstReadAt": null,
+      "lastReadAt": null,
+      "opens": []
+    },
+    {
+      "id": "aa519537-322e-46e1-975e-d8b2aa4f147c",
+      "to": "elhamam.akram@gmail.com",
+      "subject": "test",
+      "createdAt": "2026-12-11T00:04:24.970Z",
+      "readCount": 0,
+      "firstReadAt": null,
+      "lastReadAt": null,
+      "opens": []
+    }
+  ]
+}

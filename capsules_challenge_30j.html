@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BEAST STUDIO — Challenge 30 Jours Emploi IT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=JetBrains+Mono:wght@600;800&family=Space+Grotesk:wght@500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #0b0b10;
+      --paper: #fffdf4;
+      --cyan: #00e5ff;
+      --pink: #ff1e8e;
+      --yellow: #ffe600;
+      --lime: #c8ff00;
+      --violet: #7c3aed;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+      color: var(--ink);
+      background-color: var(--paper);
+      background-image: radial-gradient(rgba(11, 11, 16, 0.14) 1.25px, transparent 1.25px);
+      background-size: 18px 18px;
+      min-height: 100vh;
+    }
+    .font-beast { font-family: 'Bangers', Impact, 'Arial Black', sans-serif; letter-spacing: 0.04em; }
+    .font-syne { font-family: 'Syne', 'Arial Black', sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+
+    .brutal {
+      border: 3px solid var(--ink);
+      box-shadow: 6px 6px 0 var(--ink);
+      border-radius: 16px;
+      background: var(--white);
+    }
+    .brutal-sm {
+      border: 2.5px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      border-radius: 12px;
+    }
+    .brutal-btn {
+      border: 2.5px solid var(--ink);
+      box-shadow: 3px 3px 0 var(--ink);
+      border-radius: 10px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+      font-family: 'Space Grotesk', sans-serif;
+    }
+    .brutal-btn:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--ink); }
+    .brutal-btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+
+    .sticker {
+      display: inline-block;
+      border: 2.5px solid var(--ink);
+      box-shadow: 3px 3px 0 var(--ink);
+      padding: 3px 10px;
+      font-weight: 800;
+      font-size: 12px;
+      text-transform: uppercase;
+      transform: rotate(-2deg);
+    }
+
+    .wrap { max-width: 1360px; margin: 0 auto; padding: 18px; display: flex; flex-direction: column; gap: 16px; }
+
+    /* Header */
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 16px 20px;
+      background: var(--yellow);
+    }
+    .top-title {
+      font-size: clamp(26px, 3vw, 38px);
+      line-height: 1;
+      margin: 4px 0 0;
+      color: var(--ink);
+      text-shadow: 2px 2px 0 var(--white);
+    }
+    .controls-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+    /* Episode strip */
+    .ep-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .ep-card {
+      padding: 12px 14px;
+      text-align: left;
+      background: var(--white);
+      position: relative;
+      overflow: hidden;
+    }
+    .ep-card.active { background: var(--cyan); }
+    .ep-card .ep-day { font-size: 11px; font-weight: 800; background: var(--ink); color: var(--yellow); padding: 2px 8px; border-radius: 6px; display: inline-block; }
+    .ep-card .ep-name { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 14px; margin-top: 6px; line-height: 1.25; }
+    .ep-card .ep-meta { font-size: 11px; margin-top: 6px; font-weight: 700; opacity: 0.85; }
+
+    /* Main Grid */
+    .studio-grid { display: grid; grid-template-columns: 390px minmax(0, 1fr); gap: 18px; align-items: start; }
+    @media (max-width: 980px) { .studio-grid { grid-template-columns: 1fr; } }
+    .studio-grid.record-only { grid-template-columns: 1fr; }
+    .studio-grid.record-only .right-col { display: none; }
+
+    /* 9:16 Phone Stage */
+    .phone-wrap { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+    .phone-stage {
+      width: 100%;
+      max-width: 370px;
+      aspect-ratio: 9 / 16;
+      background: #0b0b12;
+      border: 4px solid var(--ink);
+      border-radius: 30px;
+      box-shadow: 10px 10px 0 var(--ink);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      color: var(--white);
+      user-select: none;
+    }
+    .phone-bg-rays {
+      position: absolute;
+      inset: -40%;
+      background: repeating-conic-gradient(from 0deg, rgba(0,229,255,0.09) 0deg 12deg, transparent 12deg 24deg);
+      animation: spinSlow 28s linear infinite;
+      pointer-events: none;
+    }
+    @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes popIn { 0% { opacity: 0; transform: scale(0.84) rotate(-2deg); } 70% { transform: scale(1.04) rotate(0.5deg); } 100% { opacity: 1; transform: scale(1) rotate(0); } }
+    @keyframes wordPop { 0% { transform: scale(0.85); } 60% { transform: scale(1.08); } 100% { transform: scale(1); } }
+    @keyframes shake { 0%, 90%, 100% { transform: translate(0); } 92% { transform: translate(-3px, 2px); } 95% { transform: translate(3px, -2px); } 98% { transform: translate(-2px, 0); } }
+    .anim-pop { animation: popIn 0.36s cubic-bezier(.16,1,.3,1) both; }
+    .anim-shake { animation: shake 2.2s infinite; }
+
+    .story-bars { position: relative; z-index: 20; display: flex; gap: 5px; padding: 12px 14px 0; }
+    .story-bar { flex: 1; height: 5px; background: rgba(255,255,255,0.25); border-radius: 99px; overflow: hidden; }
+    .story-fill { height: 100%; background: var(--yellow); transition: width 0.1s linear; }
+
+    /* Permanent Beast HUD */
+    .beast-hud {
+      position: relative;
+      z-index: 20;
+      margin: 10px 14px 0;
+      padding: 8px 12px;
+      background: var(--yellow);
+      color: var(--ink);
+      border: 2.5px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--pink);
+      border-radius: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .hud-pill { background: var(--ink); color: var(--cyan); padding: 2px 7px; border-radius: 6px; }
+
+    /* Visual Center */
+    .visual-stage {
+      position: relative;
+      z-index: 15;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 12px 16px;
+      overflow: hidden;
+    }
+
+    /* Beast Kinetic Caption Box */
+    .caption-zone { position: relative; z-index: 20; padding: 0 14px 16px; }
+    .caption-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+      font-size: 11px;
+      font-weight: 800;
+    }
+    .caption-tag { background: var(--pink); color: var(--white); padding: 2px 8px; border-radius: 6px; border: 2px solid var(--ink); }
+    .caption-sfx { background: var(--lime); color: var(--ink); padding: 2px 8px; border-radius: 6px; border: 2px solid var(--ink); }
+    .beast-caption {
+      background: rgba(11, 11, 16, 0.92);
+      border: 3px solid var(--cyan);
+      box-shadow: 4px 4px 0 var(--pink);
+      border-radius: 16px;
+      padding: 12px 14px;
+      font-size: 17px;
+      font-weight: 800;
+      line-height: 1.28;
+      text-align: center;
+      color: var(--white);
+      text-shadow: 0 2px 0 #000;
+      animation: wordPop 0.28s ease-out;
+    }
+    .beast-caption .hl-y { color: var(--yellow); text-transform: uppercase; }
+    .beast-caption .hl-c { color: var(--cyan); text-transform: uppercase; }
+    .beast-caption .hl-p { color: var(--pink); text-transform: uppercase; }
+
+    /* Safe Zone Overlay */
+    .safe-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 30;
+      pointer-events: none;
+      display: none;
+      background: linear-gradient(to bottom, rgba(255,30,142,0.22) 0% 11%, transparent 11% 74%, rgba(255,30,142,0.24) 74% 100%);
+    }
+    .safe-overlay.show { display: block; }
+
+    /* Playback bar */
+    .play-bar {
+      width: 100%;
+      max-width: 370px;
+      padding: 10px;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      background: var(--white);
+    }
+
+    /* Right column */
+    .right-col { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+
+    /* Soundboard + Retention Strip */
+    .creator-tools { display: grid; grid-template-columns: 1.2fr 1fr; gap: 14px; }
+    @media (max-width: 720px) { .creator-tools { grid-template-columns: 1fr; } }
+
+    .tool-box { padding: 14px; }
+    .tool-title { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 13px; text-transform: uppercase; margin: 0 0 10px; display: flex; justify-content: space-between; align-items: center; }
+
+    .sfx-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .sfx-pad { padding: 8px 10px; font-size: 12px; text-align: left; }
+
+    /* Subtabs */
+    .sub-bar { padding: 10px 12px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; background: var(--white); }
+    .sub-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .sub-tab { padding: 7px 12px; font-size: 12px; background: var(--paper); }
+    .sub-tab.active { background: var(--pink); color: var(--white); }
+
+    /* Scene list */
+    .scene-card {
+      padding: 14px;
+      cursor: pointer;
+      background: var(--white);
+      transition: transform 0.1s ease, background 0.12s ease;
+    }
+    .scene-card:hover { transform: translate(-2px, -2px); }
+    .scene-card.active { background: #fff9cc; border-color: var(--ink); box-shadow: 6px 6px 0 var(--pink); }
+
+    /* Table */
+    table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    th, td { padding: 10px; border-bottom: 2px solid var(--ink); text-align: left; vertical-align: top; }
+    th { background: var(--yellow); font-weight: 800; text-transform: uppercase; font-size: 11px; }
+    tr.active-row { background: #e0fcff; }
+
+    /* KPI Footer */
+    .kpi-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    @media (max-width: 720px) { .kpi-strip { grid-template-columns: repeat(2, 1fr); } }
+    .kpi-pop { padding: 14px; text-align: center; }
+    .kpi-pop .num { font-family: 'Bangers', sans-serif; font-size: 36px; line-height: 1; color: var(--ink); }
+    .kpi-pop .lbl { font-size: 12px; font-weight: 700; margin-top: 4px; }
+
+    /* Visual cards inside phone */
+    .v-big { font-family: 'Bangers', sans-serif; font-size: 52px; line-height: 0.95; letter-spacing: 0.03em; text-shadow: 4px 4px 0 var(--pink); }
+    .v-card {
+      background: #141625;
+      border: 2.5px solid var(--cyan);
+      box-shadow: 4px 4px 0 var(--ink);
+      border-radius: 14px;
+      padding: 10px 12px;
+      text-align: left;
+    }
+    .v-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 7px 10px;
+      border-radius: 10px;
+      background: #151829;
+      border: 2px solid rgba(255,255,255,0.16);
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .v-badge { background: var(--lime); color: var(--ink); padding: 2px 7px; border-radius: 6px; font-size: 11px; font-weight: 800; }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- Top Explosive Header -->
+    <header class="brutal top-bar">
+      <div>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <span class="sticker" style="background:var(--pink);color:#fff;">BEAST CREATOR MODE</span>
+          <span class="sticker" style="background:var(--cyan);color:var(--ink);transform:rotate(1.5deg);">LIVE SYNC JOBHUNT OS</span>
+        </div>
+        <h1 class="font-beast top-title">CHALLENGE 30 JOURS — STUDIO CAPSULES VIRALES 9:16</h1>
+      </div>
+      <div class="controls-row">
+        <button id="btnFr" class="brutal-btn" style="padding:7px 12px;font-size:12px;background:var(--ink);color:var(--yellow);">FR PUNCHY</button>
+        <button id="btnMix" class="brutal-btn" style="padding:7px 12px;font-size:12px;background:var(--white);color:var(--ink);">FR / DARIJA</button>
+        <button id="btnSfxAuto" class="brutal-btn" style="padding:7px 12px;font-size:12px;background:var(--lime);color:var(--ink);">🔊 SFX AUTO: ON</button>
+        <button id="btnSafe" class="brutal-btn" style="padding:7px 12px;font-size:12px;background:var(--white);color:var(--ink);">SAFE ZONES: OFF</button>
+        <button id="btnRecord" class="brutal-btn" style="padding:7px 14px;font-size:12px;background:var(--pink);color:var(--white);">🎥 MODE CAPTURE 9:16</button>
+      </div>
+    </header>
+
+    <!-- Episode Selector Strip -->
+    <nav id="epStrip" class="ep-strip"></nav>
+
+    <!-- Main Studio Grid -->
+    <div id="studioGrid" class="studio-grid">
+      <!-- Left: 9:16 Vertical Viral Player -->
+      <section class="phone-wrap">
+        <div class="phone-stage">
+          <div class="phone-bg-rays"></div>
+          <div id="storyBars" class="story-bars"></div>
+
+          <!-- Permanent Retention HUD -->
+          <div class="beast-hud font-mono">
+            <span id="hudDay">JOUR 1/30</span>
+            <span class="hud-pill">POSTULÉ: <span id="hudApps">25</span></span>
+            <span>CV: <strong id="hudCvs">31</strong></span>
+          </div>
+
+          <!-- Center Animated Visual -->
+          <div id="visualStage" class="visual-stage"></div>
+
+          <!-- Kinetic Beast Captions -->
+          <div class="caption-zone">
+            <div class="caption-meta font-mono">
+              <span id="capTag" class="caption-tag">HOOK · 0:00</span>
+              <span id="capSfx" class="caption-sfx">💥 BASS DROP</span>
+            </div>
+            <div id="beastCaption" class="beast-caption"></div>
+          </div>
+
+          <!-- Safe Zone Overlay -->
+          <div id="safeOverlay" class="safe-overlay">
+            <div class="font-mono" style="position:absolute;top:10px;left:12px;background:#ff1e8e;color:#fff;padding:2px 6px;border-radius:4px;font-size:10px;font-weight:800;">UI HAUT TIKTOK/REELS</div>
+            <div class="font-mono" style="position:absolute;right:8px;bottom:130px;width:44px;height:180px;border:2px dashed #ff1e8e;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#ff1e8e;font-size:10px;font-weight:800;writing-mode:vertical-rl;">BOUTONS LIKE/SHARE</div>
+            <div class="font-mono" style="position:absolute;bottom:10px;left:12px;background:#ff1e8e;color:#fff;padding:2px 6px;border-radius:4px;font-size:10px;font-weight:800;">ZONE DESCRIPTION & AUDIO</div>
+          </div>
+        </div>
+
+        <!-- Playback Controls -->
+        <div class="brutal-sm play-bar">
+          <button id="prevBtn" class="brutal-btn" style="padding:8px 12px;font-size:12px;background:var(--paper);">◀</button>
+          <button id="playBtn" class="brutal-btn" style="flex:1;padding:9px 14px;font-size:13px;background:var(--cyan);color:var(--ink);">▶ LANCER LA CAPSULE</button>
+          <button id="nextBtn" class="brutal-btn" style="padding:8px 12px;font-size:12px;background:var(--paper);">▶</button>
+        </div>
+        <div class="font-mono" style="font-size:11px;font-weight:700;text-align:center;">
+          [ESPACE] Play/Pause · [← / →] Changer de scène
+        </div>
+      </section>
+
+      <!-- Right: Creator War-Room -->
+      <section class="right-col">
+        <!-- MrBeast Retention Curve + Live SFX Soundboard -->
+        <div class="creator-tools">
+          <div class="brutal tool-box" style="background:var(--white);">
+            <div class="tool-title">
+              <span>📈 Courbe de Rétention (Style MrBeast)</span>
+              <span class="font-mono" style="background:var(--lime);padding:2px 7px;border:2px solid var(--ink);border-radius:6px;font-size:11px;">SCORE VIRAL 94/100</span>
+            </div>
+            <svg id="retSvg" viewBox="0 0 360 88" style="width:100%;height:88px;display:block;">
+              <rect x="0" y="0" width="360" height="88" rx="10" fill="#0b0b12" />
+              <line x1="0" y1="22" x2="360" y2="22" stroke="#1e293b" stroke-dasharray="4 4" />
+              <line x1="0" y1="55" x2="360" y2="55" stroke="#1e293b" stroke-dasharray="4 4" />
+              <path d="M 10 14 Q 55 18, 95 28 T 185 20 T 275 30 T 350 18" fill="none" stroke="#00e5ff" stroke-width="4" stroke-linecap="round" />
+              <circle id="retDot" cx="35" cy="18" r="7" fill="#ffe600" stroke="#ff1e8e" stroke-width="3" />
+              <text x="12" y="80" fill="#ffe600" font-size="10" font-family="JetBrains Mono" font-weight="700">0s HOOK</text>
+              <text x="112" y="80" fill="#00e5ff" font-size="10" font-family="JetBrains Mono" font-weight="700">PATTERN INTERRUPT</text>
+              <text x="275" y="80" fill="#c8ff00" font-size="10" font-family="JetBrains Mono" font-weight="700">PAYOFF + CTA</text>
+            </svg>
+          </div>
+
+          <div class="brutal tool-box" style="background:var(--white);">
+            <div class="tool-title">
+              <span>🎛️ Soundboard SFX (Web Audio)</span>
+              <span class="font-mono" style="font-size:10px;opacity:0.75;">CLIQUE POUR TESTER</span>
+            </div>
+            <div class="sfx-grid">
+              <button class="brutal-btn sfx-pad" style="background:var(--pink);color:#fff;" onclick="playSfx('boom')">💥 BASS DROP</button>
+              <button class="brutal-btn sfx-pad" style="background:var(--lime);color:var(--ink);" onclick="playSfx('ding')">💰 DING VALIDÉ</button>
+              <button class="brutal-btn sfx-pad" style="background:var(--cyan);color:var(--ink);" onclick="playSfx('whoosh')">⚡ WHOOSH CUT</button>
+              <button class="brutal-btn sfx-pad" style="background:var(--yellow);color:var(--ink);" onclick="playSfx('glitch')">🚨 GLITCH BUG</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sub-view Switcher -->
+        <div class="brutal-sm sub-bar">
+          <div class="sub-tabs">
+            <button data-v="script" class="brutal-btn sub-tab active">🎙️ Téléprompter & Scènes</button>
+            <button data-v="shots" class="brutal-btn sub-tab">🎬 Plan Shot-Director</button>
+            <button data-v="why" class="brutal-btn sub-tab">🧠 Détail & Pourquoi</button>
+          </div>
+          <button id="copyBtn" class="brutal-btn" style="padding:7px 12px;font-size:12px;background:var(--yellow);">📋 Copier Script</button>
+        </div>
+
+        <!-- View: Script -->
+        <div id="view-script" style="display:flex;flex-direction:column;gap:10px;"></div>
+
+        <!-- View: Shot Director -->
+        <div id="view-shots" class="brutal hidden" style="overflow:hidden;">
+          <div style="overflow-x:auto;">
+            <table>
+              <thead>
+                <tr>
+                  <th>In</th>
+                  <th>Beat / But</th>
+                  <th>Cadrage</th>
+                  <th>Mouvement</th>
+                  <th>Cue SFX</th>
+                  <th>Dur.</th>
+                </tr>
+              </thead>
+              <tbody id="shotBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- View: Why -->
+        <div id="view-why" class="hidden" style="display:flex;flex-direction:column;gap:10px;"></div>
+      </section>
+    </div>
+
+    <!-- Live Synced KPI Footer -->
+    <footer class="kpi-strip">
+      <div class="brutal kpi-pop" style="background:var(--lime);">
+        <div id="kpiLivePostule" class="num">25</div>
+        <div class="lbl">CANDIDATURES POSTULÉ (LIVE)</div>
+      </div>
+      <div class="brutal kpi-pop" style="background:var(--cyan);">
+        <div class="num">31</div>
+        <div class="lbl">CV PDF 1 PAGE VÉRIFIÉS</div>
+      </div>
+      <div class="brutal kpi-pop" style="background:var(--yellow);">
+        <div class="num">336</div>
+        <div class="lbl">OFFRES IT ANALYSÉES (60J)</div>
+      </div>
+      <div class="brutal kpi-pop" style="background:var(--pink);color:#fff;">
+        <div class="num" style="color:#fff;">500</div>
+        <div class="lbl">ENTREPRISES IT MAROC</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // --- Pure Web Audio Viral SFX Engine ---
+    let audioCtx = null;
+    function getCtx() {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      return audioCtx;
+    }
+    function playSfx(type) {
+      try {
+        const ctx = getCtx();
+        const now = ctx.currentTime;
+        if (type === 'boom') {
+          const osc = ctx.createOscillator(), g = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(140, now);
+          osc.frequency.exponentialRampToValueAtTime(32, now + 0.32);
+          g.gain.setValueAtTime(0.45, now);
+          g.gain.exponentialRampToValueAtTime(0.001, now + 0.36);
+          osc.connect(g); g.connect(ctx.destination);
+          osc.start(now); osc.stop(now + 0.37);
+        } else if (type === 'ding') {
+          [880, 1318].forEach((freq, i) => {
+            const osc = ctx.createOscillator(), g = ctx.createGain();
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(freq, now + i * 0.07);
+            g.gain.setValueAtTime(0.22, now + i * 0.07);
+            g.gain.exponentialRampToValueAtTime(0.001, now + i * 0.07 + 0.25);
+            osc.connect(g); g.connect(ctx.destination);
+            osc.start(now + i * 0.07); osc.stop(now + i * 0.07 + 0.26);
+          });
+        } else if (type === 'whoosh') {
+          const buf = ctx.createBuffer(1, ctx.sampleRate * 0.22, ctx.sampleRate);
+          const data = buf.getChannelData(0);
+          for (let i = 0; i < data.length; i++) data[i] = (Math.random() * 2 - 1) * (1 - i / data.length);
+          const src = ctx.createBufferSource(); src.buffer = buf;
+          const filter = ctx.createBiquadFilter(); filter.type = 'bandpass';
+          filter.frequency.setValueAtTime(400, now);
+          filter.frequency.exponentialRampToValueAtTime(2400, now + 0.2);
+          const g = ctx.createGain(); g.gain.setValueAtTime(0.28, now); g.gain.exponentialRampToValueAtTime(0.01, now + 0.22);
+          src.connect(filter); filter.connect(g); g.connect(ctx.destination);
+          src.start(now);
+        } else if (type === 'glitch') {
+          const osc = ctx.createOscillator(), g = ctx.createGain();
+          osc.type = 'sawtooth';
+          osc.frequency.setValueAtTime(220, now);
+          osc.frequency.setValueAtTime(95, now + 0.07);
+          osc.frequency.setValueAtTime(310, now + 0.14);
+          g.gain.setValueAtTime(0.2, now);
+          g.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+          osc.connect(g); g.connect(ctx.destination);
+          osc.start(now); osc.stop(now + 0.25);
+        }
+      } catch {}
+    }
+
+    // Highlight power words MrBeast-style
+    function beastify(txt) {
+      return txt
+        .replace(/(30 JOURS|25 CANDIDATURES|336 OFFRES|31 CV PDF|12 CANDIDATURES|70 %|500 ENTREPRISES|133 EMAILS|90 %|1 PAGE)/gi, '<span class="hl-y">$1</span>')
+        .replace(/(CHROME|JOBHUNT OS|MAILPULSE|LINKEDIN|REKRUTE|GITHUB|STELLANTIS|ROYAL AIR MAROC|WAFA ASSURANCE|SAHAM BANK)/gi, '<span class="hl-c">$1</span>')
+        .replace(/(CRASH|PLANTÉ|CDBEXCEPTION|SECRET|PILOTE AUTO|IA)/gi, '<span class="hl-p">$1</span>');
+    }
+
+    const EPISODES = [
+      {
+        day: "JOUR 1/30", date: "10 déc. 2026", title: "Brancher une IA dans Chrome & Refaire son Identité Pro",
+        apps: 0, cvs: 1,
+        why: [
+          { t: "Antigravity Chrome Bridge (:3847)", what: "Extension Chrome MV3 + serveur Node.js local sans dépendance (HTTP/WS) qui lit le DOM et agit à vitesse humaine.", why: "Garde ta vraie session authentifiée sans jamais confier tes cookies à un SaaS externe." },
+          { t: "LinkedIn 3 langues + GitHub + ReKrute (90 %)", what: "Audit consultant senior, stages PFE/PFA OCP alignés, 2 repos GitHub propres + Profile README, profil ReKrute N° 2329316 à 90 %.", why: "Un recruteur vérifie LinkedIn et GitHub en 30 secondes. Postuler avant d'optimiser brûle tes meilleures cartouches." },
+          { t: "Agent @jobfinder & Cartographie Maroc", what: "Listage des ESN, banques, assurances et startups IT au Maroc + suivi ciblé RH.", why: "Te rend visible dans le fil des recruteurs avant même d'envoyer ton CV." }
+        ],
+        scenes: [
+          { tc: "0:00–0:04", dur: 4, tag: "HOOK · FRAME 0", sfx: "boom", sfxLbl: "💥 BASS DROP", shot: "Gros plan face cam · 35mm", move: "Push-in 100%→108%", purpose: "Accroche choc < 3s",
+            fr: "Jour 1 pour décrocher un CDI IT au Maroc en 30 JOURS : avant d'envoyer un seul CV, j'ai branché une IA directement dans mon CHROME !",
+            mix: "Jour 1 bach nlqa CDI IT f Maroc f 30 JOURS : qbel ma nsift 7ta CV, rbet IA directement m3a CHROME dyali !",
+            visual: () => `<div class="anim-pop" style="text-align:center;">
+              <div class="v-big" style="color:var(--yellow);">30 JOURS<br/>1 CDI IT</div>
+              <div class="v-card font-mono" style="margin-top:12px;font-size:11px;color:var(--cyan);">
+                <div>&gt; node bridge/server.mjs</div>
+                <div style="color:var(--lime);">✓ CHROME MV3 CONNECTED :3847</div>
+              </div>
+            </div>` },
+          { tc: "0:04–0:14", dur: 10, tag: "PATTERN INTERRUPT", sfx: "whoosh", sfxLbl: "⚡ WHOOSH", shot: "Split Avant / Après", move: "Cut rapide sur le beat", purpose: "Casser la méthode classique",
+            fr: "90 % des candidats spamment le même CV à l'aveugle. Moi je transforme ma recherche d'emploi en vraie machine d'ingénierie IA.",
+            mix: "90 % kay-spamiw nefs l'CV bla plan. Ana rjje3t recherche d'emploi b7al makina d'ingénierie IA.",
+            visual: () => `<div class="anim-pop" style="display:flex;flex-direction:column;gap:8px;">
+              <div class="v-card" style="border-color:var(--pink);"><strong style="color:var(--pink);">✕ MÉTHODE CLASSIQUE</strong><div style="font-size:12px;margin-top:4px;">1 CV générique · 0 data · 0 suivi</div></div>
+              <div class="v-card" style="border-color:var(--lime);"><strong style="color:var(--lime);">✓ MACHINE IA</strong><div style="font-size:12px;margin-top:4px;">Bridge Chrome + Profils 3 langues + CV ATS + OS</div></div>
+            </div>` },
+          { tc: "0:14–0:28", dur: 14, tag: "PREUVE LINKEDIN + GITHUB", sfx: "ding", sfxLbl: "💰 DING", shot: "Screencast zoom 130%", move: "Scroll vertical fluide", purpose: "Prouver le niveau pro",
+            fr: "Étape 1 : LINKEDIN optimisé en 3 langues avec mes stages PFE & PFA OCP, et GITHUB avec 2 repos propres + README recruteur.",
+            mix: "Étape 1 : LINKEDIN b 3 loghat m3a stages PFE & PFA OCP, w GITHUB fih 2 projets nqiyin w README wa3er.",
+            visual: () => `<div class="anim-pop" style="display:flex;flex-direction:column;gap:8px;">
+              <div class="v-row"><span>LINKEDIN · FR/EN/AR</span><span class="v-badge">AUDIT PRO ✓</span></div>
+              <div class="v-row"><span>GITHUB · 2 REPOS OCP/EMSI</span><span class="v-badge">README ✓</span></div>
+              <div class="v-row"><span>REKRUTE · N° 2329316</span><span class="v-badge" style="background:var(--cyan);">90 % ✓</span></div>
+            </div>` },
+          { tc: "0:28–0:44", dur: 16, tag: "PAYOFF + TEASER J2", sfx: "whoosh", sfxLbl: "⚡ WHOOSH", shot: "Face cam regard caméra", move: "Hold fixe + CTA", purpose: "Rétention vers Jour 2",
+            fr: "Profils béton + REKRUTE à 90 %. Demain Jour 2 : je code MAILPULSE pour savoir qui ouvre mes emails et j'analyse 336 OFFRES IT au Maroc !",
+            mix: "Profils nadyin + REKRUTE 90 %. Ghedda Jour 2 : n-codi MAILPULSE bach n3ref chkon 7ell emails w n-analyser 336 OFFRES IT !",
+            visual: () => `<div class="anim-pop v-card" style="border-color:var(--yellow);text-align:center;padding:16px;">
+              <div class="font-mono" style="font-size:11px;color:var(--yellow);">PROCHAIN ÉPISODE · JOUR 2</div>
+              <div class="font-beast" style="font-size:32px;color:var(--cyan);margin-top:4px;">MAILPULSE + 336 OFFRES</div>
+            </div>` }
+        ]
+      },
+      {
+        day: "JOUR 2/30", date: "11 déc. 2026", title: "JobHunt OS, MailPulse, 336 Offres & 6 Candidatures",
+        apps: 6, cvs: 7,
+        why: [
+          { t: "Analyse Marché 60 jours (336 offres)", what: "Scraping de 336 offres IT Maroc (LinkedIn + 17 portails marocains), heures de publication, filtres multi-critères.", why: "Savoir exactement quelles stacks et quelles heures convertissent le mieux avant de postuler." },
+          { t: "MailPulse (:3849) + JobFinder Alerts", what: "Pixel de lecture Gmail 1×1 + alertes emploi fraîches 1h / 24h / 7j.", why: "Arriver dans les 10 premiers CV et savoir en temps réel quand un recruteur ouvre ton mail." },
+          { t: "CV Master 1 PAGE + Stratégie ATS", what: "Times New Roman 1 page exacte vérifiée Word + adaptation par poste + export PDF obligatoire.", why: "Lisible en 6 secondes par un humain et optimisé pour les filtres ATS." }
+        ],
+        scenes: [
+          { tc: "0:00–0:04", dur: 4, tag: "HOOK · FRAME 0", sfx: "boom", sfxLbl: "💥 BASS DROP", shot: "Dashboard + Face cam", move: "Zoom rapide sur 336", purpose: "Preuve data choc",
+            fr: "Jour 2 : j'ai codé JOBHUNT OS et analysé 336 OFFRES IT au Maroc sur 60 jours avant même de lancer les candidatures !",
+            mix: "Jour 2 : bnit JOBHUNT OS w analysit 336 OFFRES IT f Maroc 3la 60 jours qbel ma nbda n-postuler !",
+            visual: () => `<div class="anim-pop" style="text-align:center;">
+              <div class="v-big" style="color:var(--cyan);">336 OFFRES</div>
+              <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:10px;">
+                <div class="v-card" style="text-align:center;padding:8px;"><div class="font-beast" style="font-size:24px;color:var(--yellow);">17</div><div style="font-size:10px;">PORTAILS</div></div>
+                <div class="v-card" style="text-align:center;padding:8px;"><div class="font-beast" style="font-size:24px;color:var(--lime);">500</div><div style="font-size:10px;">BOÎTES IT</div></div>
+                <div class="v-card" style="text-align:center;padding:8px;"><div class="font-beast" style="font-size:24px;color:var(--pink);">133</div><div style="font-size:10px;">EMAILS RH</div></div>
+              </div>
+            </div>` },
+          { tc: "0:04–0:18", dur: 14, tag: "ARMEMENT LOGICIEL", sfx: "ding", sfxLbl: "💰 DING", shot: "Split MailPulse + Alerts", move: "Pan rapide sur badges", purpose: "Montrer les 2 extensions",
+            fr: "J'ai codé MAILPULSE pour savoir dès qu'un recruteur ouvre mon email, et JobFinder Alerts pour détecter les offres publiées dans la dernière heure.",
+            mix: "Codit MAILPULSE bach n3ref imta recruteur 7ell email, w JobFinder Alerts bach nchdd les offres jdad f sa3a lakhra.",
+            visual: () => `<div class="anim-pop" style="display:flex;flex-direction:column;gap:8px;">
+              <div class="v-row" style="border-color:var(--lime);"><span>MAILPULSE · PIXEL GMAIL</span><span class="v-badge">LU · 200 OK</span></div>
+              <div class="v-row" style="border-color:var(--cyan);"><span>JOBFINDER · 1H / 24H / 7J</span><span class="v-badge" style="background:var(--yellow);">LIVE ✓</span></div>
+            </div>` },
+          { tc: "0:18–0:34", dur: 16, tag: "CV 1 PAGE + ATS PDF", sfx: "whoosh", sfxLbl: "⚡ WHOOSH", shot: "Gros plan PDF A4", move: "Hold 1s puis zoom titre", purpose: "Expliquer l'astuce CV 1 page",
+            fr: "Pour chaque offre, mon pipeline adapte le CV Master Times New Roman, intègre les mots-clés ATS, vérifie 1 PAGE exacte dans Word et exporte en PDF.",
+            mix: "L-kolla offre, pipeline kay-adapti l'CV Master, kay-zid mots-clés ATS, kay-vérifier 1 PAGE f Word w kay-exporti PDF.",
+            visual: () => `<div class="anim-pop" style="background:#fff;color:#0b0b10;border:3px solid var(--yellow);border-radius:14px;padding:12px;text-align:left;">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <strong style="font-size:12px;">AKRAM BENLYAZIDI HASSANI</strong>
+                <span class="v-badge">1 PAGE PDF ✓</span>
+              </div>
+              <div style="font-size:11px;color:#0284c7;font-weight:700;margin-top:4px;">Développeur Full-Stack Java / Spring Boot & Angular</div>
+              <div style="font-size:10px;color:#475569;margin-top:4px;">Times New Roman · Photo · +212 6 79 28 89 93 · ATS Ready</div>
+            </div>` },
+          { tc: "0:34–0:52", dur: 18, tag: "6 PREMIÈRES CANDIDATURES", sfx: "ding", sfxLbl: "💰 6× DING", shot: "Liste animée + Face cam", move: "Cut rapide 0.5s", purpose: "Résultat concret J2",
+            fr: "Résultat du Jour 2 : 6 premières candidatures LINKEDIN envoyées — Inetum, Devoteam, Smile, Theodo, Sofrecom Maroc. Demain on passe en mode industriel !",
+            mix: "Natija Jour 2 : 6 candidatures LINKEDIN mchaw — Inetum, Devoteam, Smile, Theodo, Sofrecom. Ghedda mode industriel !",
+            visual: () => `<div class="anim-pop" style="display:flex;flex-direction:column;gap:5px;">
+              ${["Inetum · Java Angular","Devoteam · FullStack","Smile · Java ReactJS","Theodo · Software Eng","Sofrecom · Java Angular"].map(x => `<div class="v-row"><span>${x}</span><span class="v-badge">POSTULÉ</span></div>`).join("")}
+            </div>` }
+        ]
+      },
+      {
+        day: "JOUR 3/30", date: "12 déc. 2026", title: "12 Candidatures en 24h + Crash ReKrute résolu",
+        apps: 18, cvs: 17,
+        why: [
+          { t: "Pilotage par agentId sur LinkedIn", what: "Correction des cases « J'accepte » en opacity: 0 et des radios/selects de langues.", why: "Complète 7 étapes Easy Apply sans aucune intervention manuelle." },
+          { t: "Crash ReKrute (CDbException) → Pivot instantané", what: "Panne DB côté ReKrute à minuit, pivot immédiat vers LinkedIn puis reprise dès le retour en ligne.", why: "Zéro temps perdu et un plot twist ultra authentique pour la rétention vidéo." },
+          { t: "Double Canal (14 LinkedIn + 4 ReKrute)", what: "SQLI ×2, ALTEN Maroc, DM Geosoftware, Devoteam, Cover Edge + DXC-CDG, Sofrecom, Sorec, Capgemini Engineering.", why: "Maximise la surface de contact sur les deux portails n°1 au Maroc." }
+        ],
+        scenes: [
+          { tc: "0:00–0:04", dur: 4, tag: "HOOK · PLOT TWIST", sfx: "glitch", sfxLbl: "🚨 GLITCH", shot: "Face cam + Compteur", move: "Push-in rapide", purpose: "Tension immédiate",
+            fr: "Jour 3 : 12 CANDIDATURES envoyées en 24h… même quand REKRUTE a PLANTÉ en plein milieu du run !",
+            mix: "Jour 3 : 12 CANDIDATURES f 24h… wakha REKRUTE ta7 f nos l'run !",
+            visual: () => `<div class="anim-pop" style="text-align:center;">
+              <div class="v-big" style="color:var(--lime);">+12 JOBS</div>
+              <div class="anim-shake font-mono" style="display:inline-block;margin-top:10px;background:var(--pink);color:#fff;padding:6px 10px;border-radius:8px;border:2px solid #fff;font-size:11px;font-weight:800;">🚨 CDbException: DB FAILED</div>
+            </div>` },
+          { tc: "0:04–0:20", dur: 16, tag: "PILOTE AUTO LINKEDIN", sfx: "whoosh", sfxLbl: "⚡ WHOOSH", shot: "Timelapse modale 7/7", move: "Fixe accéléré ×4", purpose: "Montrer le fix technique",
+            fr: "Les cases « J'accepte » cachées bloquaient le script. J'ai verrouillé le ciblage par agentId : ALTEN Maroc, SQLI, Devoteam, DM Geosoftware et Cover Edge sont toutes passées en PILOTE AUTO !",
+            mix: "Les cases « J'accepte » kano kay-blokiw. Qaddit ciblage b agentId : ALTEN, SQLI, Devoteam, DM Geosoftware w Cover Edge dazo kamlin PILOTE AUTO !",
+            visual: () => `<div class="anim-pop" style="display:flex;flex-direction:column;gap:6px;">
+              <div class="v-row" style="border-color:var(--cyan);"><span>EASY APPLY 7/7</span><span class="v-badge" style="background:var(--cyan);">CONFIRMED ✓</span></div>
+              <div class="v-row"><span>ALTEN MAROC · Java Angular</span><span class="v-badge">95 %</span></div>
+              <div class="v-row"><span>SQLI · Node.js / React</span><span class="v-badge">92 %</span></div>
+              <div class="v-row"><span>Cover Edge · Junior Eng</span><span class="v-badge">91 %</span></div>
+            </div>` },
+          { tc: "0:20–0:36", dur: 16, tag: "REPRISE REKRUTE 4/4", sfx: "ding", sfxLbl: "💰 DING", shot: "Capture Mes Candidatures", move: "Cut erreur → succès", purpose: "Résolution du plot twist",
+            fr: "Dès que REKRUTE est revenu après le CRASH CDBEXCEPTION, j'ai enchaîné 4 candidatures vérifiées : DXC-CDG, Sofrecom, Sorec et Capgemini Engineering !",
+            mix: "Ghir rje3 REKRUTE ba3d CRASH CDBEXCEPTION, tsifto 4 candidatures vérifiées : DXC-CDG, Sofrecom, Sorec w Capgemini Engineering !",
+            visual: () => `<div class="anim-pop" style="display:flex;flex-direction:column;gap:6px;">
+              <div class="v-row" style="border-color:var(--lime);"><span>DXC - CDG · Java Fullstack</span><span class="v-badge">ENVOYÉ ✓</span></div>
+              <div class="v-row" style="border-color:var(--lime);"><span>Sofrecom · Java (F/H)</span><span class="v-badge">ENVOYÉ ✓</span></div>
+              <div class="v-row" style="border-color:var(--lime);"><span>Sorec · Software Engineer</span><span class="v-badge">ENVOYÉ ✓</span></div>
+              <div class="v-row" style="border-color:var(--lime);"><span>Capgemini Eng · Python</span><span class="v-badge">ENVOYÉ ✓</span></div>
+            </div>` },
+          { tc: "0:36–0:50", dur: 14, tag: "BILAN 18 POSTULÉ", sfx: "boom", sfxLbl: "💥 BOOM", shot: "Face cam + Dashboard", move: "Zoom léger sur 18", purpose: "Teaser Jour 4",
+            fr: "Total Jour 3 : 18 candidatures uniques dans JOBHUNT OS. Demain Jour 4 : on attaque les banques, l'aérien et les portails externes !",
+            mix: "Total Jour 3 : 18 candidatures f JOBHUNT OS. Ghedda Jour 4 : les banques, Royal Air Maroc w les sites externes !",
+            visual: () => `<div class="anim-pop v-card" style="border-color:var(--lime);text-align:center;padding:16px;">
+              <div class="v-big" style="color:var(--yellow);">18 POSTULÉ</div>
+              <div class="font-mono" style="font-size:11px;color:var(--cyan);margin-top:6px;">14 LINKEDIN · 4 REKRUTE</div>
+            </div>` }
+        ]
+      },
+      {
+        day: "JOUR 4/30", date: "13 déc. 2026", title: "25 Candidatures : Grands Comptes, DevOps & Portails Externes",
+        apps: 25, cvs: 31,
+        why: [
+          { t: "Le Secret des Portails Externes (« Apply »)", what: "Pré-remplissage Workable (A2MAC1), PinpointHQ (Forterro), création compte STELLANTIS, préparation Orange Business.", why: "70 % des candidats abandonnent devant un formulaire externe : moins de concurrence = meilleur taux d'entretien." },
+          { t: "Grands Comptes & Diversification Cloud/DevOps", what: "Royal Air Maroc, Wafa Assurance, Saham Bank, Devoteam Azure, Docaposte + 4 ReKrute (Python/Multicloud/Infra).", why: "Exploite tout le spectre Ingénieur EMSI + OCP (Full-Stack, Python, Docker, CI/CD, Cloud)." },
+          { t: "Archivage Rigoureux (31 CV PDF 1 page)", what: "Chaque candidature est liée à son CV PDF exact et dédoublonnée dans JobHunt OS.", why: "Prêt à répondre en 2 secondes si un recruteur appelle dans 10 jours." }
+        ],
+        scenes: [
+          { tc: "0:00–0:04", dur: 4, tag: "HOOK · 25 CANDIDATURES", sfx: "boom", sfxLbl: "💥 BASS DROP", shot: "Face cam + Logos", move: "Push-in dynamique", purpose: "Preuve sociale forte",
+            fr: "Jour 4 : on franchit 25 CANDIDATURES avec ROYAL AIR MAROC, WAFA ASSURANCE et SAHAM BANK… et je révèle mon SECRET sur les portails externes !",
+            mix: "Jour 4 : fatna 25 CANDIDATURES m3a ROYAL AIR MAROC, WAFA ASSURANCE w SAHAM BANK… w nwerrik SECRET dyal les portails externes !",
+            visual: () => `<div class="anim-pop" style="text-align:center;">
+              <div class="v-big" style="color:var(--cyan);">25 JOBS</div>
+              <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:10px;">
+                <span class="v-badge" style="background:var(--yellow);">ROYAL AIR MAROC</span>
+                <span class="v-badge" style="background:var(--cyan);">WAFA ASSURANCE</span>
+                <span class="v-badge" style="background:var(--pink);color:#fff;">SAHAM BANK</span>
+              </div>
+            </div>` },
+          { tc: "0:04–0:18", dur: 14, tag: "VAGUE DEVOPS + REKRUTE", sfx: "ding", sfxLbl: "💰 DING", shot: "Split LinkedIn + ReKrute", move: "Cut rythmé 120 BPM", purpose: "Montrer l'accélération",
+            fr: "En élargissant au Cloud, DevOps et Python : 5 nouvelles soumissions LINKEDIN et 4 sur REKRUTE validées dans la journée.",
+            mix: "Zedt Cloud, DevOps w Python : 5 candidatures jdad f LINKEDIN w 4 f REKRUTE t-validaw lyoum.",
+            visual: () => `<div class="anim-pop" style="display:flex;flex-direction:column;gap:7px;">
+              <div class="v-card" style="border-color:var(--cyan);"><strong style="color:var(--cyan);">LINKEDIN (+5)</strong><div style="font-size:11px;margin-top:3px;">RAM · Wafa · Saham Bank · Devoteam Azure · Docaposte</div></div>
+              <div class="v-card" style="border-color:var(--pink);"><strong style="color:var(--pink);">REKRUTE (+4)</strong><div style="font-size:11px;margin-top:3px;">Sofrecom Python · Confidentiel · DXC Cloud · CID Infra</div></div>
+            </div>` },
+          { tc: "0:18–0:36", dur: 18, tag: "LE SECRET : PORTAILS EXTERNES", sfx: "whoosh", sfxLbl: "⚡ WHOOSH", shot: "Screencast Workable/Stellantis", move: "Hold 1s avant reveal", purpose: "Valeur actionnable",
+            fr: "Le SECRET : sur les boutons « Apply » externes, 70 % des candidats abandonnent. Mon agent crée le compte STELLANTIS et pré-remplit Workable et PinpointHQ automatiquement !",
+            mix: "SECRET : f les sites externes, 70 % dyal nass kay-3egzo. L'agent créa compte STELLANTIS w 3emmer Workable w PinpointHQ automatique !",
+            visual: () => `<div class="anim-pop" style="display:flex;flex-direction:column;gap:6px;">
+              <div class="v-card" style="border-color:var(--yellow);text-align:center;"><strong style="color:var(--yellow);">-70 % DE CONCURRENCE</strong></div>
+              <div class="v-row"><span>A2MAC1 · Workable</span><span class="v-badge">PRÉ-REMPLI</span></div>
+              <div class="v-row"><span>Forterro · PinpointHQ</span><span class="v-badge">PRÉ-REMPLI</span></div>
+              <div class="v-row"><span>STELLANTIS · Compte</span><span class="v-badge" style="background:var(--cyan);">CRÉÉ ✓</span></div>
+            </div>` },
+          { tc: "0:36–0:54", dur: 18, tag: "CTA + JOUR 5 MAILPULSE", sfx: "boom", sfxLbl: "💥 BOOM", shot: "Face cam + 31 PDF", move: "Fixe + CTA clair", purpose: "Abonnement & commentaires",
+            fr: "Bilan J4 : 25 CANDIDATURES soumises et 31 CV PDF 1 PAGE prêts. Demain Jour 5 : on attaque les 133 EMAILS RH avec MAILPULSE. Abonne-toi pour voir qui ouvre en premier !",
+            mix: "Bilan J4 : 25 CANDIDATURES w 31 CV PDF 1 PAGE. Ghedda Jour 5 : 133 EMAILS RH m3a MAILPULSE. Abonné bach tchouf chkon ghadi y-7ell lewel !",
+            visual: () => `<div class="anim-pop v-card" style="border-color:var(--lime);text-align:center;padding:16px;">
+              <div class="font-mono" style="font-size:11px;color:var(--lime);">BILAN JOURS 1 → 4</div>
+              <div class="v-big" style="color:var(--yellow);font-size:40px;">25 JOBS · 31 PDF</div>
+              <div style="font-size:11px;color:var(--cyan);margin-top:4px;font-weight:700;">DEMAIN : 133 EMAILS TRACKÉS MAILPULSE</div>
+            </div>` }
+        ]
+      }
+    ];
+
+    let curEp = 0, curScene = 0, lang = "fr", view = "script", playing = false, sfxAuto = true, safeOn = false, recMode = false;
+    let timer = null, tick = null, livePostule = 25;
+    const $ = id => document.getElementById(id);
+
+    async function syncLiveJobHunt() {
+      try {
+        const res = await fetch('/api/applications');
+        if (!res.ok) return;
+        const data = await res.json();
+        const postules = (data.applications || []).filter(a => a.status === 'Postulé').length;
+        if (postules > 0) {
+          livePostule = postules;
+          EPISODES[3].apps = postules;
+          $('kpiLivePostule').textContent = postules;
+          renderPhone();
+        }
+      } catch {}
+    }
+
+    function renderStrip() {
+      $('epStrip').innerHTML = EPISODES.map((e, i) => `
+        <button onclick="pickEp(${i})" class="brutal-sm ep-card ${i === curEp ? 'active' : ''}" style="cursor:pointer;">
+          <span class="ep-day font-mono">${e.day}</span>
+          <div class="ep-name">${e.title}</div>
+          <div class="ep-meta font-mono">${e.date} · ${e.apps} Postulé · ${e.cvs} PDF</div>
+        </button>
+      `).join('');
+    }
+
+    function renderPhone() {
+      const ep = EPISODES[curEp], sc = ep.scenes[curScene];
+      $('hudDay').textContent = ep.day;
+      $('hudApps').textContent = ep.apps;
+      $('hudCvs').textContent = ep.cvs;
+      $('capTag').textContent = `${sc.tag} · ${sc.tc}`;
+      $('capSfx').textContent = sc.sfxLbl;
+      $('beastCaption').innerHTML = beastify(lang === 'fr' ? sc.fr : sc.mix);
+      $('visualStage').innerHTML = sc.visual();
+      $('storyBars').innerHTML = ep.scenes.map((_, idx) => `
+        <div class="story-bar"><div id="bar-${idx}" class="story-fill" style="width:${idx < curScene ? 100 : (idx === curScene && !playing ? 100 : 0)}%"></div></div>
+      `).join('');
+      // Move retention playhead dot
+      const pct = ep.scenes.length > 1 ? curScene / (ep.scenes.length - 1) : 0;
+      $('retDot').setAttribute('cx', String(24 + pct * 320));
+    }
+
+    function renderRight() {
+      const ep = EPISODES[curEp];
+      $('view-script').innerHTML = ep.scenes.map((s, idx) => `
+        <div onclick="pickScene(${idx})" class="brutal-sm scene-card ${idx === curScene ? 'active' : ''}">
+          <div class="font-mono" style="display:flex;justify-content:space-between;font-size:11px;font-weight:800;margin-bottom:6px;">
+            <span style="background:var(--ink);color:var(--yellow);padding:2px 7px;border-radius:6px;">SCÈNE ${idx + 1} · ${s.tag}</span>
+            <span>${s.tc} (${s.dur}s) · ${s.sfxLbl}</span>
+          </div>
+          <div style="font-size:15px;font-weight:700;line-height:1.4;">${lang === 'fr' ? s.fr : s.mix}</div>
+          <div style="margin-top:8px;padding-top:8px;border-top:2px dashed rgba(11,11,16,0.2);font-size:12px;display:flex;flex-wrap:wrap;gap:14px;">
+            <span><strong>🎥 Plan :</strong> ${s.shot}</span>
+            <span><strong>🎞️ Mouvement :</strong> ${s.move}</span>
+          </div>
+        </div>
+      `).join('');
+
+      $('shotBody').innerHTML = ep.scenes.map((s, idx) => `
+        <tr onclick="pickScene(${idx})" class="${idx === curScene ? 'active-row' : ''}" style="cursor:pointer;">
+          <td class="font-mono" style="white-space:nowrap;font-weight:700;">${s.tc}</td>
+          <td><strong>${s.tag}</strong><br/><span style="opacity:0.8;">${s.purpose}</span></td>
+          <td>${s.shot}</td>
+          <td>${s.move}</td>
+          <td class="font-mono">${s.sfxLbl}</td>
+          <td class="font-mono" style="font-weight:800;">${s.dur}s</td>
+        </tr>
+      `).join('');
+
+      $('view-why').innerHTML = ep.why.map(w => `
+        <div class="brutal-sm" style="padding:14px;background:var(--white);">
+          <div class="font-syne" style="font-weight:800;font-size:15px;color:var(--ink);background:var(--cyan);display:inline-block;padding:2px 8px;border:2px solid var(--ink);border-radius:6px;">${w.t}</div>
+          <p style="font-size:13px;margin:8px 0 4px;"><strong>Ce qui a été fait :</strong> ${w.what}</p>
+          <p style="font-size:13px;margin:0;"><strong>Le Pourquoi :</strong> ${w.why}</p>
+        </div>
+      `).join('');
+    }
+
+    function stopPlay() {
+      playing = false;
+      clearTimeout(timer); clearInterval(tick);
+      $('playBtn').textContent = '▶ LANCER LA CAPSULE';
+    }
+
+    function runStep() {
+      const ep = EPISODES[curEp], sc = ep.scenes[curScene];
+      if (sfxAuto) playSfx(sc.sfx);
+      const ms = sc.dur * 1000, t0 = Date.now();
+      clearInterval(tick);
+      tick = setInterval(() => {
+        const b = $('bar-' + curScene);
+        if (b) b.style.width = Math.min(100, ((Date.now() - t0) / ms) * 100) + '%';
+      }, 60);
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        if (curScene < ep.scenes.length - 1) {
+          curScene++; renderPhone(); renderRight(); runStep();
+        } else {
+          stopPlay();
+        }
+      }, ms);
+    }
+
+    function togglePlay() {
+      if (playing) { stopPlay(); renderPhone(); }
+      else { playing = true; $('playBtn').textContent = '⏸ PAUSE'; renderPhone(); runStep(); }
+    }
+
+    window.pickEp = i => { stopPlay(); curEp = i; curScene = 0; renderStrip(); renderPhone(); renderRight(); };
+    window.pickScene = i => { stopPlay(); curScene = i; if (sfxAuto) playSfx(EPISODES[curEp].scenes[i].sfx); renderPhone(); renderRight(); };
+
+    $('prevBtn').onclick = () => { if (curScene > 0) pickScene(curScene - 1); };
+    $('nextBtn').onclick = () => { if (curScene < EPISODES[curEp].scenes.length - 1) pickScene(curScene + 1); };
+    $('playBtn').onclick = togglePlay;
+
+    $('btnFr').onclick = () => { lang = 'fr'; $('btnFr').style.background = 'var(--ink)'; $('btnFr').style.color = 'var(--yellow)'; $('btnMix').style.background = 'var(--white)'; $('btnMix').style.color = 'var(--ink)'; renderPhone(); renderRight(); };
+    $('btnMix').onclick = () => { lang = 'mix'; $('btnMix').style.background = 'var(--ink)'; $('btnMix').style.color = 'var(--yellow)'; $('btnFr').style.background = 'var(--white)'; $('btnFr').style.color = 'var(--ink)'; renderPhone(); renderRight(); };
+    $('btnSfxAuto').onclick = () => { sfxAuto = !sfxAuto; $('btnSfxAuto').textContent = `🔊 SFX AUTO: ${sfxAuto ? 'ON' : 'OFF'}`; $('btnSfxAuto').style.background = sfxAuto ? 'var(--lime)' : 'var(--white)'; };
+    $('btnSafe').onclick = () => { safeOn = !safeOn; $('safeOverlay').classList.toggle('show', safeOn); $('btnSafe').textContent = `SAFE ZONES: ${safeOn ? 'ON' : 'OFF'}`; $('btnSafe').style.background = safeOn ? 'var(--pink)' : 'var(--white)'; $('btnSafe').style.color = safeOn ? '#fff' : 'var(--ink)'; };
+    $('btnRecord').onclick = () => { recMode = !recMode; $('studioGrid').classList.toggle('record-only', recMode); $('btnRecord').textContent = recMode ? '✕ QUITTER CAPTURE' : '🎥 MODE CAPTURE 9:16'; };
+
+    document.querySelectorAll('.sub-tab').forEach(b => {
+      b.onclick = () => {
+        view = b.dataset.v;
+        document.querySelectorAll('.sub-tab').forEach(x => x.classList.toggle('active', x.dataset.v === view));
+        ['script', 'shots', 'why'].forEach(v => $('view-' + v).classList.toggle('hidden', v !== view));
+      };
+    });
+
+    $('copyBtn').onclick = async () => {
+      const ep = EPISODES[curEp];
+      const txt = `${ep.day} — ${ep.title}\n\n` + ep.scenes.map(s => `[${s.tc} | ${s.tag}]\n${lang === 'fr' ? s.fr : s.mix}\n(Plan: ${s.shot} · ${s.sfxLbl})`).join('\n\n');
+      try { await navigator.clipboard.writeText(txt); $('copyBtn').textContent = '✓ COPIÉ !'; setTimeout(() => $('copyBtn').textContent = '📋 Copier Script', 1600); } catch {}
+    };
+
+    window.addEventListener('keydown', e => {
+      if (e.code === 'Space' && e.target.tagName !== 'BUTTON') { e.preventDefault(); togglePlay(); }
+      if (e.code === 'ArrowRight') $('nextBtn').click();
+      if (e.code === 'ArrowLeft') $('prevBtn').click();
+    });
+
+    renderStrip();
+    renderPhone();
+    renderRight();
+    syncLiveJobHunt();
+  </script>
+</body>
+</html>
