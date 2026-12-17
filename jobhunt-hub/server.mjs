@@ -594,7 +594,7 @@ const server = http.createServer(async (req, res) => {
 
     if (req.method === 'POST' && url.pathname === '/api/feed/scan') {
       const body = await readBody(req);
-      const result = await runFeedPostsScan({ customKeywords: body.keywords || '' });
+      const result = await runFeedPostsScan({ customKeywords: body.keywords || '', maxAgeMinutes: body.maxAgeMinutes || 60 });
       return sendJson(res, result.ok ? 200 : 500, result);
     }
 

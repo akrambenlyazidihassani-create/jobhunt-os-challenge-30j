@@ -69,11 +69,18 @@
     }
     if (text) {
       const needle = text.trim().toLowerCase();
-      const candidates = queryAllDeep('a, button, [role="button"], input[type="submit"], input[type="button"], summary, label').filter(isVisible);
+      const candidates = queryAllDeep('a, button, [role="button"], [role="menuitem"], [role="menuitemradio"], [role="option"], [role="tab"], input[type="submit"], input[type="button"], summary, label').filter(isVisible);
       const exact = candidates.find((c) => (c.innerText || c.value || '').trim().toLowerCase() === needle);
       if (exact) return exact;
       const partial = candidates.find((c) => (c.innerText || c.value || '').trim().toLowerCase().includes(needle));
       if (partial) return partial;
+      // Fallback for custom React dropdown items (div/li/span/p)
+      const fallback = queryAllDeep('li, div, span, p, a, button').filter((c) => {
+        if (!isVisible(c)) return false;
+        const t = (c.innerText || c.textContent || '').replace(/\s+/g, ' ').trim().toLowerCase();
+        return t === needle || (t.includes(needle) && t.length <= needle.length + 20);
+      });
+      if (fallback.length > 0) return fallback[fallback.length - 1];
     }
     throw new Error(`Element not found (agentId=${agentId}, selector=${selector}, text=${text})`);
   }
@@ -99,7 +106,7 @@
     let nextId = 1;
     for (const el of queryAllDeep(interactiveSelectors)) {
       if (!isVisible(el)) continue;
-      if (elements.length >= 200) break;
+      if (elements.length >= 350) break;
 
       const id = nextId++;
       el.setAttribute('data-ag-id', String(id));

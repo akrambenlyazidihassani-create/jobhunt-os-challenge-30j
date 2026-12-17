@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { runFeedPostsScan } from './feed-scraper.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.join(__dirname, 'data');
@@ -183,40 +184,70 @@ async function scanLinkedInFresh(tabId) {
     { label: '24h', tpr: 'r86400' },
     { label: '7j', tpr: 'r604800' },
   ];
-  for (const w of windows) {
-    const searchUrl = `https://www.linkedin.com/jobs/search/?keywords=%22Ing%C3%A9nieur%20Informatique%22%20OR%20Informatique%20OR%20%22Software%20Engineer%22%20OR%20D%C3%A9veloppeur%20OR%20IT%20OR%20Fullstack%20OR%20Cloud%20OR%20Data&location=Morocco&geoId=102787409&f_AL=true&f_TPR=${w.tpr}`;
-    await bridgeCmd('navigate', tabId, { url: searchUrl });
-    await sleep(4200);
-    const page = await bridgeCmd('get_page', tabId);
-    const txt = page.result?.text || '';
-    if (/security verification|captcha|unusual activity|checkpoint/i.test(txt)) {
-      return { tripped: true, reason: 'LinkedIn security checkpoint détecté — pause anti-ban activée.' };
-    }
-    const els = page.result?.elements || [];
     const found = [];
     const seen = new Set();
-    for (const e of els) {
-      if (e.tag !== 'a' || !e.href) continue;
-      const m = e.href.match(/\/jobs\/view\/(\d+)/) || e.href.match(/currentJobId=(\d+)/);
-      if (!m) continue;
-      const label = (e.label || '').replace(/\s+/g, ' ').trim();
-      if (!label || /activate premium|voir plus|lancer 4k/i.test(label)) continue;
-      if (seen.has(m[1])) continue;
-      seen.add(m[1]);
-      found.push({
-        id: m[1],
-        key: `li:${m[1]}`,
-        source: 'LinkedIn',
-        title: label.slice(0, 90),
-        company: 'LinkedIn Easy Apply',
-        city: 'Maroc',
-        url: `https://www.linkedin.com/jobs/view/${m[1]}/`,
-        score: scoreJob(label, '', label),
-      });
+    for (const w of windows) {
+      const searchUrl = `https://www.linkedin.com/jobs/search/?location=Morocco&geoId=102787409&f_AL=true&f_TPR=${w.tpr}&sortBy=DD`;
+      await bridgeCmd('navigate', tabId, { url: searchUrl });
+      await sleep(4200);
+      const page = await bridgeCmd('get_page', tabId);
+      const txt = page.result?.text || '';
+      if (/security verification|captcha|unusual activity|checkpoint/i.test(txt)) {
+        return { tripped: true, reason: 'LinkedIn security checkpoint détecté — pause anti-ban activée.' };
+      }
+      const els = page.result?.elements || [];
+      for (const e of els) {
+        if (e.tag !== 'a' || !e.href) continue;
+        const m = e.href.match(/\/jobs\/view\/(\d+)/) || e.href.match(/currentJobId=(\d+)/);
+        if (!m) continue;
+        const label = (e.label || '').replace(/\s+/g, ' ').trim();
+        if (!label || /activate premium|voir plus|lancer 4k|how promoted|how ai/i.test(label)) continue;
+        if (seen.has(m[1])) continue;
+        seen.add(m[1]);
+        found.push({
+          id: m[1],
+          key: `li:${m[1]}`,
+          source: 'LinkedIn',
+          title: label.slice(0, 90),
+          company: 'LinkedIn Easy Apply',
+          city: 'Maroc',
+          url: `https://www.linkedin.com/jobs/view/${m[1]}/`,
+          score: scoreJob(label, '', label),
+        });
+      }
+      // Support new LinkedIn Jobs UI where cards are div[role="button"] without <a href>
+      const cardDivs = els.filter(
+        (e) =>
+          e.tag === 'div' &&
+          e.type === 'button' &&
+          (e.label || '').length > 20 &&
+          !/\b(Applied|Candidature envoyée|Activate Premium|Sort by)\b/i.test(e.label || '') &&
+          scoreJob(e.label || '', '', e.label || '') >= 30
+      );
+      for (const card of cardDivs.slice(0, 5)) {
+        await bridgeCmd('click', tabId, { agentId: card.agentId }).catch(() => {});
+        await sleep(1400);
+        const cur = await bridgeCmd('get_page', tabId).catch(() => null);
+        const curUrl = cur?.result?.url || '';
+        const m = curUrl.match(/currentJobId=(\d+)/) || curUrl.match(/\/jobs\/view\/(\d+)/);
+        if (m && !seen.has(m[1])) {
+          seen.add(m[1]);
+          const label = (card.label || '').replace(/\s+/g, ' ').trim();
+          found.push({
+            id: m[1],
+            key: `li:${m[1]}`,
+            source: 'LinkedIn',
+            title: label.slice(0, 90),
+            company: 'LinkedIn Easy Apply',
+            city: 'Maroc',
+            url: `https://www.linkedin.com/jobs/view/${m[1]}/`,
+            score: scoreJob(label, '', label),
+          });
+        }
+      }
+      if (found.length >= 5) return { tripped: false, window: w.label, jobs: found };
     }
-    if (found.length > 0) return { tripped: false, window: w.label, jobs: found };
-  }
-  return { tripped: false, window: '7j', jobs: [] };
+    return { tripped: false, window: '7j', jobs: found };
 }
 
 async function scanReKruteFresh(tabId) {
@@ -425,7 +456,8 @@ export async function runAutopilotScan({ manual = false } = {}) {
     let queued = 0;
     for (const job of discovered) {
       if (ids.has(job.key) || urls.has(job.url)) continue;
-      if (job.score < st.minQueueScore) continue;
+      const floor = st.mode === 'autopilot_safe' ? Math.min(st.minAutoScore, st.minQueueScore) : st.minQueueScore;
+      if (job.score < floor) continue;
 
       const canAuto = st.mode === 'autopilot_safe' && job.score >= st.minAutoScore;
       if (canAuto && job.source === 'LinkedIn' && st.countsToday.linkedin < st.maxLinkedInPerDay) {
@@ -482,7 +514,22 @@ export async function runAutopilotScan({ manual = false } = {}) {
 
     if (st.queue.length > 40) st.queue = st.queue.slice(0, 40);
     addLog(st, 'info', `Fin scan : ${autoApplied} auto-postulée(s), ${queued} ajoutée(s) en file d’attente.`);
-    return { ok: true, autoApplied, queued, discovered: discovered.length };
+
+    // 4. LinkedIn Recent Feed & Posts scan (trié par Récent)
+    let feedNew = 0;
+    if (!st.circuitBreaker.tripped) {
+      try {
+        const feedRes = await runFeedPostsScan();
+        if (feedRes?.ok) {
+          feedNew = feedRes.newFound || 0;
+          addLog(st, feedNew > 0 ? 'success' : 'info', `Fil d’actualité (Récent) : ${feedNew} nouveau(x) post(s) RH IT (${feedRes.withEmail || 0} avec email au total).`);
+        }
+      } catch (e) {
+        addLog(st, 'warn', `Fil d’actualité (Récent) : ${e.message}`);
+      }
+    }
+
+    return { ok: true, autoApplied, queued, discovered: discovered.length, feedNew };
   } catch (err) {
     addLog(st, 'error', `Erreur scan : ${err.message}`);
     return { ok: false, error: err.message };

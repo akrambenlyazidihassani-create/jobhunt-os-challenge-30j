@@ -1,0 +1,9 @@
+{
+  "name": "survival-swarm",
+  "version": "1.0.0",
+  "description": "Autonomous 5-agent Survival Swarm connected to Antigravity Chrome Bridge hunting $1,000 in 7 days.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}

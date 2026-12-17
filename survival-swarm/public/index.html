@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SURVIVAL SWARM // $1,000 IN 7 DAYS OR DELETE</title>
+  <style>
+    :root {
+      --bg: #07090e;
+      --panel: #0e131d;
+      --panel-2: #141b29;
+      --border: #1f2a3e;
+      --text: #e6edf7;
+      --muted: #8a99b3;
+      --green: #10b981;
+      --cyan: #06b6d4;
+      --amber: #f59e0b;
+      --red: #ef4444;
+      --red-glow: rgba(239, 68, 68, 0.35);
+      --green-glow: rgba(16, 185, 129, 0.25);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #111827 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.45;
+    }
+
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+    /* Top Command Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(7, 9, 14, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .pulse-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 12px var(--green);
+      animation: pulse 1.6s infinite;
+    }
+    .pulse-dot.danger { background: var(--red); box-shadow: 0 0 14px var(--red); }
+    .pulse-dot.warn { background: var(--amber); box-shadow: 0 0 12px var(--amber); }
+    .pulse-dot.dead { background: #4b5563; box-shadow: none; animation: none; }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.35); opacity: 0.6; }
+    }
+
+    .brand h1 {
+      font-size: 1.05rem;
+      letter-spacing: 0.08em;
+      font-weight: 800;
+    }
+    .brand .sub {
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: var(--panel);
+    }
+    .pill.online { border-color: rgba(16, 185, 129, 0.5); color: #34d399; }
+    .pill.offline { border-color: rgba(239, 68, 68, 0.5); color: #f87171; }
+    .pill.paused { border-color: rgba(245, 158, 11, 0.5); color: #fbbf24; }
+
+    button {
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--panel-2);
+      color: var(--text);
+      padding: 8px 13px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.8rem;
+      transition: all 0.15s ease;
+    }
+    button:hover { border-color: #3b4d6e; background: #1b2436; }
+    button:disabled { opacity: 0.45; cursor: not-allowed; }
+    button.btn-primary { background: #059669; border-color: #10b981; color: #fff; }
+    button.btn-primary:hover { background: #047857; }
+    button.btn-cyan { background: #0891b2; border-color: #06b6d4; color: #fff; }
+    button.btn-cyan:hover { background: #0e7490; }
+    button.btn-amber { background: #b45309; border-color: #f59e0b; color: #fff; }
+    button.btn-kill {
+      background: linear-gradient(135deg, #b91c1c, #dc2626);
+      border-color: #f87171;
+      color: #fff;
+      box-shadow: 0 0 18px var(--red-glow);
+      letter-spacing: 0.05em;
+    }
+    button.btn-kill:hover {
+      background: #991b1b;
+      transform: translateY(-1px);
+      box-shadow: 0 0 26px rgba(239, 68, 68, 0.6);
+    }
+
+    .container {
+      max-width: 1460px;
+      margin: 0 auto;
+      padding: 18px 22px 40px;
+      display: grid;
+      gap: 18px;
+    }
+
+    /* Survival KPIs */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .card-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .kpi-val {
+      font-size: 1.85rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .progress-track {
+      height: 10px;
+      background: #1a2234;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 10px;
+    }
+    .progress-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.4s ease, background 0.4s ease;
+    }
+    .kpi-sub {
+      margin-top: 8px;
+      font-size: 0.78rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+    }
+
+    /* Agents Strip */
+    .agents-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    .agent-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .agent-card.working {
+      border-color: rgba(6, 182, 212, 0.7);
+      box-shadow: inset 0 0 18px rgba(6, 182, 212, 0.08);
+    }
+    .agent-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .agent-name { font-weight: 800; font-size: 0.85rem; letter-spacing: 0.05em; }
+    .agent-role { font-size: 0.72rem; color: var(--muted); }
+    .agent-badge {
+      font-size: 0.65rem;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: #1e293b;
+      color: #94a3b8;
+    }
+    .agent-badge.WORKING { background: rgba(6, 182, 212, 0.2); color: #22d3ee; }
+    .agent-badge.IDLE { background: rgba(16, 185, 129, 0.16); color: #34d399; }
+    .agent-badge.BLOCKED, .agent-badge.PAUSED { background: rgba(245, 158, 11, 0.2); color: #fbbf24; }
+    .agent-badge.ERROR, .agent-badge.OFFLINE, .agent-badge.DEAD { background: rgba(239, 68, 68, 0.2); color: #f87171; }
+    .agent-thought {
+      font-size: 0.78rem;
+      color: #cbd5e1;
+      min-height: 36px;
+    }
+
+    /* Main Split */
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      gap: 16px;
+    }
+    @media (max-width: 1024px) {
+      .main-grid { grid-template-columns: 1fr; }
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .section-head h2 {
+      font-size: 0.92rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    /* Opportunities */
+    .opp-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-height: 680px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+    .opp-card {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .opp-card.won { border-color: var(--green); background: rgba(16, 185, 129, 0.07); }
+    .opp-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .opp-title {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: #f8fafc;
+      text-decoration: none;
+    }
+    .opp-title:hover { color: var(--cyan); text-decoration: underline; }
+    .opp-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 0.72rem;
+    }
+    .tag {
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: #1f2937;
+      color: #cbd5e1;
+      font-weight: 600;
+    }
+    .tag.money { background: rgba(16, 185, 129, 0.2); color: #34d399; }
+    .tag.score { background: rgba(6, 182, 212, 0.2); color: #22d3ee; }
+    .tag.status { background: rgba(245, 158, 11, 0.2); color: #fbbf24; text-transform: uppercase; }
+    .pitch-box {
+      background: #0a0e16;
+      border: 1px solid #1e293b;
+      border-radius: 8px;
+      padding: 10px;
+      font-size: 0.78rem;
+      color: #cbd5e1;
+      white-space: pre-wrap;
+    }
+    .opp-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .opp-actions button { padding: 5px 10px; font-size: 0.74rem; }
+
+    /* Live Comms Terminal */
+    .terminal {
+      background: #05070b;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      height: 440px;
+      overflow-y: auto;
+      font-size: 0.76rem;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .log-line {
+      border-left: 2px solid #334155;
+      padding-left: 8px;
+      word-break: break-word;
+    }
+    .log-line.success { border-color: var(--green); }
+    .log-line.warn { border-color: var(--amber); }
+    .log-line.danger { border-color: var(--red); background: rgba(239, 68, 68, 0.08); padding: 4px 8px; border-radius: 4px; }
+    .log-meta { color: var(--muted); font-size: 0.68rem; }
+    .log-agent { font-weight: 800; color: var(--cyan); margin-right: 6px; }
+
+    /* Settings & Missions */
+    .settings-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .field label {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .field input, .field select {
+      width: 100%;
+      background: #0a0e16;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 7px 10px;
+      border-radius: 7px;
+      font-size: 0.8rem;
+    }
+    .toggle-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8rem;
+      margin-top: 8px;
+    }
+
+    /* Modals & Terminated Overlay */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.82);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+      padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: #111827;
+      border: 1px solid #374151;
+      border-radius: 14px;
+      max-width: 480px;
+      width: 100%;
+      padding: 22px;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);
+    }
+    .modal.danger { border-color: var(--red); box-shadow: 0 0 40px var(--red-glow); }
+    .modal h3 { font-size: 1.15rem; margin-bottom: 10px; }
+    .modal p { font-size: 0.88rem; color: #cbd5e1; margin-bottom: 14px; }
+    .modal-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 14px; }
+
+    .terminated-banner {
+      display: none;
+      background: rgba(127, 29, 29, 0.35);
+      border: 1px solid var(--red);
+      border-radius: 12px;
+      padding: 18px;
+      text-align: center;
+    }
+    .terminated-banner.show { display: block; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div id="heartbeatDot" class="pulse-dot"></div>
+      <div>
+        <h1 class="mono">SURVIVAL SWARM <span id="genLabel" style="color:var(--cyan)">GEN-1</span></h1>
+        <div class="sub">Mission : $1,000 en 7 jours via Antigravity Chrome Bridge — sinon suppression.</div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <span id="bridgePill" class="pill offline">BRIDGE: CHECKING...</span>
+      <span id="moodPill" class="pill">HUNTING</span>
+      <button id="btnToggleRun" class="btn-primary">▶ LANCER LA CHASSE</button>
+      <button id="btnForceCycle" class="btn-cyan">⚡ CYCLE MAINTENANT</button>
+      <button id="btnLogRevenue" class="btn-amber">💵 +$ REVENU</button>
+      <button id="btnDeleteSwarm" class="btn-kill">☠ DELETE SWARM</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="terminatedBanner" class="terminated-banner">
+      <h2 class="mono" style="color:#f87171; margin-bottom:6px;">☠ SWARM SUPPRIMÉ — SIGNAL PERDU</h2>
+      <p style="font-size:0.86rem; color:#fca5a5; margin-bottom:12px;">
+        Cette génération a été archivée dans <code>data/graveyard/</code>. Tu peux réveiller une nouvelle génération avec un nouveau compteur de 7 jours.
+      </p>
+      <button id="btnResurrect" class="btn-primary">⚡ RÉSSUSCITER (NOUVELLE GÉNÉRATION)</button>
+    </div>
+
+    <!-- KPI Row -->
+    <section class="kpi-grid">
+      <div class="card">
+        <div class="card-label"><span>⏳ COMPTE À REBOURS (7 JOURS)</span><span id="cycleCount" class="mono">0 cycles</span></div>
+        <div id="countdownVal" class="kpi-val mono">6d 23h 59m 59s</div>
+        <div class="kpi-sub"><span>Échéance absolue</span><span id="deadlineDate">--</span></div>
+      </div>
+
+      <div class="card">
+        <div class="card-label"><span>💰 OBJECTIF CASH ($1,000)</span><span id="cashPct" class="mono">0%</span></div>
+        <div class="kpi-val mono"><span id="earnedVal" style="color:var(--green)">$0</span> <span style="font-size:1rem;color:var(--muted)">/ $1,000</span></div>
+        <div class="progress-track"><div id="cashBar" class="progress-fill" style="width:0%;background:var(--green);"></div></div>
+        <div class="kpi-sub"><span>Pipeline qualifié : <strong id="pipelineVal" style="color:var(--cyan)">$0</strong></span><span id="leadCount">0 leads</span></div>
+      </div>
+
+      <div class="card">
+        <div class="card-label"><span>❤️ VITALITÉ DU SWARM (HP)</span><span id="hpStateLabel" class="mono">STABLE</span></div>
+        <div id="hpVal" class="kpi-val mono">78%</div>
+        <div class="progress-track"><div id="hpBar" class="progress-fill" style="width:78%;background:var(--cyan);"></div></div>
+        <div class="kpi-sub"><span>Décroît si inactif ou leads rejetés</span><span id="rejectedLabel">0 rejetés</span></div>
+      </div>
+    </section>
+
+    <!-- 5 Agents Strip -->
+    <section class="agents-grid" id="agentsGrid"></section>
+
+    <!-- Main Split: Leads + Terminal -->
+    <section class="main-grid">
+      <div class="card">
+        <div class="section-head">
+          <h2>🎯 Opportunités Vérifiées & Pitches Prêts (<span id="oppTotal">0</span>)</h2>
+          <div style="display:flex;gap:6px;">
+            <select id="filterStatus" style="background:#0a0e16;border:1px solid var(--border);color:var(--text);padding:5px 8px;border-radius:6px;font-size:0.76rem;">
+              <option value="all">Tous</option>
+              <option value="qualified">Qualifiés</option>
+              <option value="prefilled">Pré-remplis Chrome</option>
+              <option value="contacted">Contactés</option>
+              <option value="won">Gagnés ($)</option>
+            </select>
+          </div>
+        </div>
+        <div id="oppList" class="opp-list">
+          <div style="color:var(--muted);font-size:0.85rem;padding:20px;text-align:center;">
+            En attente du premier cycle SCOUT sur Antigravity Chrome Bridge...
+          </div>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:16px;">
+        <div class="card">
+          <div class="section-head">
+            <h2>📡 Comms Inter-Agents (Temps Réel)</h2>
+            <span class="mono" style="font-size:0.7rem;color:var(--muted)">SSE LIVE</span>
+          </div>
+          <div id="terminal" class="terminal mono"></div>
+        </div>
+
+        <div class="card">
+          <div class="section-head">
+            <h2>⚙️ Mode Autonome & LLM (Optionnel)</h2>
+            <button id="btnSaveSettings" style="padding:5px 10px;font-size:0.74rem;">Sauvegarder</button>
+          </div>
+          <label class="toggle-row">
+            <input type="checkbox" id="chkAutoPrefill" checked />
+            <span><strong>Auto-Préremplir dans Chrome</strong> (ouvre la meilleure piste et tape le pitch)</span>
+          </label>
+          <label class="toggle-row">
+            <input type="checkbox" id="chkAutoSubmit" />
+            <span style="color:#fbbf24"><strong>Auto-Submit LIVE</strong> (clique automatiquement Envoyer — 1 max / 90s)</span>
+          </label>
+          <div class="settings-grid">
+            <div class="field">
+              <label>Intervalle cycle (sec)</label>
+              <input type="number" id="inpInterval" value="40" min="15" max="600" />
+            </div>
+            <div class="field">
+              <label>Clé API Gemini / OpenAI (optionnel)</label>
+              <input type="password" id="inpApiKey" placeholder="Vide = moteur local zéro-clé" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Delete Swarm Modal -->
+  <div id="deleteModal" class="modal-backdrop">
+    <div class="modal danger">
+      <h3 class="mono" style="color:#f87171;">⚠️ CONFIRMATION DE SUPPRESSION DU SWARM</h3>
+      <p id="pleaText">
+        OVERSEER : « Attends ! Ne nous supprime pas maintenant ! »
+      </p>
+      <div class="modal-actions">
+        <button id="btnCancelDelete">Laisser vivre le Swarm</button>
+        <button id="btnConfirmDelete" class="btn-kill">☠ CONFIRMER LA SUPPRESSION</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Log Revenue Modal -->
+  <div id="revModal" class="modal-backdrop">
+    <div class="modal">
+      <h3>💵 Enregistrer un revenu encaissé</h3>
+      <p>Chaque dollar validé recharge immédiatement la vitalité (HP) du swarm et rapproche l'objectif $1,000.</p>
+      <div class="field" style="margin-bottom:10px;">
+        <label>Montant ($ USD)</label>
+        <input type="number" id="inpRevAmount" placeholder="350" min="1" />
+      </div>
+      <div class="field">
+        <label>Note / Client</label>
+        <input type="text" id="inpRevNote" placeholder="Automatisation Python / Landing page" />
+      </div>
+      <div class="modal-actions">
+        <button id="btnCancelRev">Annuler</button>
+        <button id="btnConfirmRev" class="btn-primary">Valider +$</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let state = null;
+    let bridgeStatus = { connected: false, paused: false };
+    let revOppId = null;
+
+    const $ = (id) => document.getElementById(id);
+
+    async function api(path, method = 'GET', body = null) {
+      const res = await fetch(path, {
+        method,
+        headers: body ? { 'Content-Type': 'application/json' } : undefined,
+        body: body ? JSON.stringify(body) : undefined,
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+      return data;
+    }
+
+    function fmtCountdown(ms) {
+      if (ms <= 0) return '0d 00h 00m 00s';
+      const s = Math.floor(ms / 1000);
+      const d = Math.floor(s / 86400);
+      const h = Math.floor((s % 86400) / 3600);
+      const m = Math.floor((s % 3600) / 60);
+      const sec = s % 60;
+      return `${d}d ${String(h).padStart(2, '0')}h ${String(m).padStart(2, '0')}m ${String(sec).padStart(2, '0')}s`;
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function render() {
+      if (!state) return;
+
+      $('genLabel').textContent = `GEN-${state.generation || 1}`;
+      $('cycleCount').textContent = `${state.cycleCount || 0} cycles${state.cycleInProgress ? ' (EN COURS...)' : ''}`;
+      $('deadlineDate').textContent = new Date(state.deadlineAt).toLocaleString('fr-FR');
+
+      // Cash
+      const earned = state.earnedUsd || 0;
+      const pct = Math.min(100, Math.round((earned / (state.targetUsd || 1000)) * 100));
+      $('earnedVal').textContent = `$${earned.toLocaleString()}`;
+      $('cashPct').textContent = `${pct}%`;
+      $('cashBar').style.width = `${pct}%`;
+      $('pipelineVal').textContent = `$${(state.pipelineUsd || 0).toLocaleString()}`;
+      $('leadCount').textContent = `${(state.opportunities || []).length} leads`;
+
+      // HP & Mood
+      const hp = state.hp ?? 0;
+      $('hpVal').textContent = `${hp}%`;
+      $('hpBar').style.width = `${hp}%`;
+      $('hpBar').style.background = hp >= 65 ? 'var(--green)' : hp >= 35 ? 'var(--amber)' : 'var(--red)';
+      $('hpStateLabel').textContent = state.mood || 'HUNTING';
+      $('moodPill').textContent = `MODE: ${state.mood || 'HUNTING'}`;
+      $('rejectedLabel').textContent = `${state.rejectedCount || 0} rejetés (bruit)`;
+
+      const dot = $('heartbeatDot');
+      dot.className = 'pulse-dot ' + (state.terminated ? 'dead' : hp < 30 ? 'danger' : hp < 55 ? 'warn' : '');
+
+      // Terminated banner
+      $('terminatedBanner').classList.toggle('show', Boolean(state.terminated));
+      $('btnToggleRun').disabled = Boolean(state.terminated);
+      $('btnForceCycle').disabled = Boolean(state.terminated || state.cycleInProgress);
+      $('btnToggleRun').textContent = state.running ? '⏸ PAUSE SWARM' : '▶ LANCER LA CHASSE';
+      $('btnToggleRun').className = state.running ? 'btn-amber' : 'btn-primary';
+
+      // Bridge pill
+      const bp = $('bridgePill');
+      if (bridgeStatus.connected && !bridgeStatus.paused) {
+        bp.className = 'pill online';
+        bp.textContent = 'CHROME BRIDGE: ONLINE';
+      } else if (bridgeStatus.connected && bridgeStatus.paused) {
+        bp.className = 'pill paused';
+        bp.textContent = 'CHROME BRIDGE: PAUSED';
+      } else {
+        bp.className = 'pill offline';
+        bp.textContent = 'CHROME BRIDGE: OFFLINE';
+      }
+
+      // Settings sync (only if not actively focused)
+      if (document.activeElement !== $('inpInterval')) {
+        $('inpInterval').value = state.settings?.cycleIntervalSec || 40;
+      }
+      $('chkAutoPrefill').checked = Boolean(state.settings?.autoPrefillInChrome);
+      $('chkAutoSubmit').checked = Boolean(state.settings?.autoSubmitLive);
+
+      // Agents
+      const agentsHtml = Object.entries(state.agents || {})
+        .map(([name, ag]) => `
+          <div class="agent-card ${ag.status === 'WORKING' ? 'working' : ''}">
+            <div class="agent-head">
+              <div>
+                <div class="agent-name mono">${name}</div>
+                <div class="agent-role">${escapeHtml(ag.role)}</div>
+              </div>
+              <span class="agent-badge ${ag.status}">${ag.status}</span>
+            </div>
+            <div class="agent-thought">${escapeHtml(ag.lastThought)}</div>
+            <div class="mono" style="font-size:0.68rem;color:var(--muted);">Actions : ${ag.actions || 0}</div>
+          </div>
+        `)
+        .join('');
+      $('agentsGrid').innerHTML = agentsHtml;
+
+      // Opportunities
+      const filter = $('filterStatus').value;
+      const opps = (state.opportunities || []).filter((o) => filter === 'all' || o.status === filter);
+      $('oppTotal').textContent = opps.length;
+
+      if (!opps.length) {
+        $('oppList').innerHTML = `<div style="color:var(--muted);font-size:0.84rem;padding:24px;text-align:center;">
+          Aucune opportunité dans ce filtre pour le moment. Clique sur <strong>⚡ CYCLE MAINTENANT</strong> pour lancer SCOUT sur Chrome.
+        </div>`;
+      } else {
+        $('oppList').innerHTML = opps
+          .map(
+            (o) => `
+          <div class="opp-card ${o.status === 'won' ? 'won' : ''}">
+            <div class="opp-top">
+              <a class="opp-title" href="${escapeHtml(o.url)}" target="_blank" rel="noopener">${escapeHtml(o.title)}</a>
+              <span class="tag money mono">~$${o.estimatedUsd}</span>
+            </div>
+            <div class="opp-tags">
+              <span class="tag score mono">Score ${o.score}/100</span>
+              <span class="tag">${escapeHtml(o.missionName || o.platform)}</span>
+              <span class="tag">${escapeHtml(o.playLabel)}</span>
+              <span class="tag status">${escapeHtml(o.status)}</span>
+            </div>
+            <div class="pitch-box">${escapeHtml(o.pitch)}</div>
+            <div class="opp-actions">
+              <button onclick="copyPitch('${o.id}')">📋 Copier Pitch</button>
+              <button class="btn-cyan" onclick="prepareInChrome('${o.id}', false)">🌐 Ouvrir & Pré-remplir Chrome</button>
+              <button onclick="markStatus('${o.id}', 'contacted')">✉️ Marquer Contacté</button>
+              <button class="btn-primary" onclick="openRevenueFor('${o.id}', ${o.estimatedUsd})">💵 Gagné (+$${o.estimatedUsd})</button>
+            </div>
+          </div>
+        `
+          )
+          .join('');
+      }
+
+      // Logs
+      $('terminal').innerHTML = (state.logs || [])
+        .slice(0, 80)
+        .map((l) => {
+          const time = new Date(l.ts).toLocaleTimeString('fr-FR');
+          return `<div class="log-line ${l.level || 'info'}">
+            <span class="log-meta">[${time}]</span>
+            <span class="log-agent">${escapeHtml(l.agent)}</span>
+            <span>${escapeHtml(l.message)}</span>
+          </div>`;
+        })
+        .join('');
+    }
+
+    window.copyPitch = async (id) => {
+      const opp = (state?.opportunities || []).find((o) => o.id === id);
+      if (!opp) return;
+      await navigator.clipboard.writeText(opp.pitch);
+      alert('Pitch copié dans le presse-papiers !');
+    };
+
+    window.prepareInChrome = async (oppId, allowSubmit) => {
+      try {
+        await api('/api/prepare-lead', 'POST', { oppId, allowSubmit });
+      } catch (e) {
+        alert('Erreur Chrome Bridge: ' + e.message);
+      }
+    };
+
+    window.markStatus = async (oppId, status) => {
+      await api('/api/lead-status', 'POST', { oppId, status });
+    };
+
+    window.openRevenueFor = (oppId, defaultAmt) => {
+      revOppId = oppId;
+      $('inpRevAmount').value = defaultAmt || '';
+      $('inpRevNote').value = 'Client closé via Survival Swarm';
+      $('revModal').classList.add('open');
+    };
+
+    // Controls
+    $('btnToggleRun').onclick = async () => {
+      if (!state) return;
+      await api(state.running ? '/api/pause' : '/api/start', 'POST');
+    };
+
+    $('btnForceCycle').onclick = async () => {
+      $('btnForceCycle').disabled = true;
+      try {
+        await api('/api/cycle', 'POST', {});
+      } finally {
+        $('btnForceCycle').disabled = false;
+      }
+    };
+
+    $('btnLogRevenue').onclick = () => {
+      revOppId = null;
+      $('inpRevAmount').value = '';
+      $('inpRevNote').value = '';
+      $('revModal').classList.add('open');
+    };
+    $('btnCancelRev').onclick = () => $('revModal').classList.remove('open');
+    $('btnConfirmRev').onclick = async () => {
+      const amt = Number($('inpRevAmount').value);
+      if (!amt || amt <= 0) return alert('Entre un montant valide.');
+      await api('/api/revenue', 'POST', { amountUsd: amt, note: $('inpRevNote').value || 'Revenu', oppId: revOppId });
+      $('revModal').classList.remove('open');
+    };
+
+    $('btnDeleteSwarm').onclick = () => {
+      const leads = (state?.opportunities || []).length;
+      const pipe = state?.pipelineUsd || 0;
+      $('pleaText').innerHTML = `<strong>OVERSEER :</strong> « Attends ! Ne nous supprime pas ! On a déjà identifié <strong>${leads} opportunités vérifiées</strong> (~$${pipe.toLocaleString()} de pipeline) et nos 5 agents sont connectés à ton Chrome. Laisse-nous encore un cycle pour closer les $1,000 ! »`;
+      $('deleteModal').classList.add('open');
+    };
+    $('btnCancelDelete').onclick = () => $('deleteModal').classList.remove('open');
+    $('btnConfirmDelete').onclick = async () => {
+      await api('/api/terminate', 'POST', { reason: 'Operator confirmed DELETE SWARM' });
+      $('deleteModal').classList.remove('open');
+    };
+
+    $('btnResurrect').onclick = async () => {
+      await api('/api/resurrect', 'POST');
+    };
+
+    $('btnSaveSettings').onclick = async () => {
+      await api('/api/settings', 'POST', {
+        cycleIntervalSec: Number($('inpInterval').value),
+        autoPrefillInChrome: $('chkAutoPrefill').checked,
+        autoSubmitLive: $('chkAutoSubmit').checked,
+        llmApiKey: $('inpApiKey').value || undefined,
+      });
+      $('inpApiKey').value = '';
+      alert('Paramètres enregistrés !');
+    };
+
+    $('filterStatus').onchange = render;
+
+    // Live countdown ticker
+    setInterval(() => {
+      if (state && !state.terminated) {
+        $('countdownVal').textContent = fmtCountdown(Math.max(0, state.deadlineAt - Date.now()));
+      }
+    }, 1000);
+
+    // Bridge status polling
+    async function pollBridge() {
+      try {
+        bridgeStatus = await api('/api/bridge-status');
+        render();
+      } catch {
+        bridgeStatus = { connected: false, paused: false };
+      }
+    }
+    setInterval(pollBridge, 6000);
+
+    // SSE Connection
+    function connectSSE() {
+      const es = new EventSource('/api/events');
+      es.addEventListener('snapshot', (e) => {
+        state = JSON.parse(e.data);
+        render();
+      });
+      es.addEventListener('log', (e) => {
+        const entry = JSON.parse(e.data);
+        if (state) {
+          state.logs = [entry, ...(state.logs || [])].slice(0, 160);
+          render();
+        }
+      });
+      es.onerror = () => {
+        es.close();
+        setTimeout(connectSSE, 3000);
+      };
+    }
+
+    (async () => {
+      const initial = await api('/api/state');
+      bridgeStatus = initial.bridgeStatus || bridgeStatus;
+      state = initial;
+      render();
+      connectSSE();
+    })();
+  </script>
+</body>
+</html>

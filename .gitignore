@@ -20,3 +20,8 @@ projects/
 voiceovers/*.wav
 *.tmp
 ~$*.docx
+
+# Large rendered videos
+*.mp4
+linkedin-evidence-board-anim/out/
+

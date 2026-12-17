@@ -1,0 +1,696 @@
+{
+  "generation": 1,
+  "startedAt": 1797544129707,
+  "deadlineAt": 1798148929707,
+  "targetUsd": 1000,
+  "earnedUsd": 0,
+  "hp": 99.1,
+  "running": true,
+  "terminated": false,
+  "terminatedAt": null,
+  "cycleCount": 5,
+  "missionIndex": 5,
+  "settings": {
+    "cycleIntervalSec": 40,
+    "autoPrefillInChrome": true,
+    "autoSubmitLive": false,
+    "llmProvider": "gemini",
+    "llmApiKey": "",
+    "llmModel": "gemini-2.5-flash"
+  },
+  "agents": {
+    "OVERSEER": {
+      "role": "Survival Strategist",
+      "status": "IDLE",
+      "lastThought": "Cycle #5 terminé. Survie HP: 99.1%.",
+      "actions": 5
+    },
+    "SCOUT": {
+      "role": "Chrome Bridge Operator",
+      "status": "IDLE",
+      "lastThought": "11 signaux bruts extraits de Reddit r/forhire (New).",
+      "actions": 5
+    },
+    "ANALYST": {
+      "role": "Offer & Ticket Architect",
+      "status": "IDLE",
+      "lastThought": "2 offres 48h structurées.",
+      "actions": 4
+    },
+    "CRITIC": {
+      "role": "Anti-BS Gatekeeper",
+      "status": "IDLE",
+      "lastThought": "Approuvé: 2 | Rejeté (bruit/[For Hire]): 9.",
+      "actions": 4
+    },
+    "CLOSER": {
+      "role": "Autonomous Pitch Executor",
+      "status": "IDLE",
+      "lastThought": "2 pitches prêts. En attente du prochain lead.",
+      "actions": 6
+    }
+  },
+  "missions": [
+    {
+      "id": "remoteok-contract",
+      "name": "RemoteOK Dev & Automation Gigs",
+      "platform": "remoteok",
+      "url": "https://remoteok.com/remote-dev-jobs",
+      "focus": "High-ticket remote engineering, AI, and automation contracts (open DOM)",
+      "priority": 10,
+      "runs": 1,
+      "hits": 3,
+      "blockedCount": 0,
+      "lastRunAt": "2026-12-17T21:48:51.286Z"
+    },
+    {
+      "id": "hn-freelance",
+      "name": "Hacker News Freelance & Contract",
+      "platform": "hn",
+      "url": "https://hn.algolia.com/?dateRange=pastWeek&page=0&prefix=false&query=freelance%20OR%20contract&sort=byDate&type=comment",
+      "focus": "Technical founders looking for immediate contractors & MVPs",
+      "priority": 10,
+      "runs": 1,
+      "hits": 0,
+      "blockedCount": 0,
+      "lastRunAt": "2026-12-17T21:49:31.269Z"
+    },
+    {
+      "id": "linkedin-freelance-posts",
+      "name": "LinkedIn Live Freelance Demand",
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=%22looking%20for%20a%20freelance%22%20developer%20OR%20automation&sortBy=%22date_posted%22",
+      "focus": "Founders & agencies posting urgent freelance needs on your logged-in LinkedIn",
+      "priority": 9,
+      "runs": 1,
+      "hits": 0,
+      "blockedCount": 0,
+      "lastRunAt": "2026-12-17T21:50:14.818Z"
+    },
+    {
+      "id": "wwr-programming",
+      "name": "WeWorkRemotely Contract & Dev",
+      "platform": "wwr",
+      "url": "https://weworkremotely.com/categories/remote-full-stack-programming-jobs",
+      "focus": "Direct technical gigs & contract roles with fast outreach links",
+      "priority": 8,
+      "runs": 1,
+      "hits": 6,
+      "blockedCount": 0,
+      "lastRunAt": "2026-12-17T21:50:57.941Z"
+    },
+    {
+      "id": "reddit-forhire",
+      "name": "Reddit r/forhire (New)",
+      "platform": "reddit",
+      "url": "https://www.reddit.com/r/forhire/new/",
+      "focus": "Direct buyer posts needing dev, automation, web, or AI help this week",
+      "priority": 8,
+      "runs": 1,
+      "hits": 2,
+      "blockedCount": 0,
+      "lastRunAt": "2026-12-17T21:51:53.215Z"
+    },
+    {
+      "id": "reddit-hiring",
+      "name": "Reddit r/hiring (New)",
+      "platform": "reddit",
+      "url": "https://www.reddit.com/r/hiring/new/",
+      "focus": "Fresh hiring posts with fast turnaround & direct Reddit DM reachability",
+      "priority": 7,
+      "runs": 0,
+      "hits": 0,
+      "blockedCount": 0,
+      "lastRunAt": null
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "afc298d00657",
+      "title": "How to protect yourself when working as or hiring a freelancer",
+      "url": "https://www.reddit.com/r/forhire/comments/1fygxl/",
+      "platform": "reddit",
+      "missionId": "reddit-forhire",
+      "missionName": "Reddit r/forhire (New)",
+      "agentId": 48,
+      "snippet": "How to protect yourself when working as or hiring a freelancer",
+      "playId": "general-express",
+      "playLabel": "Express Technical Execution Sprint (48h)",
+      "deliveryWindow": "48h",
+      "pitchAngle": "I can take this off your plate immediately and deliver a working first version within 24-48 hours.",
+      "matchedKeywords": [],
+      "budgetRaw": null,
+      "estimatedUsd": 250,
+      "analyzedAt": "2026-12-17T21:51:57.460Z",
+      "score": 58,
+      "criticVerdict": "APPROVED (58/100): Viable 7-day cash target (~$250).",
+      "criticReasons": [
+        "Clear hiring/contract intent (+15)",
+        "Generic/non-technical scope (-5)",
+        "Direct thread/post URL (+8)"
+      ],
+      "status": "qualified",
+      "pitch": "Hey! Saw your post about \"How to protect yourself when working as or hiring a freelancer\".\n\nI can take this off your plate immediately and deliver a working first version within 24-48 hours.\n\nFor this scope, I can start today, send you a working milestone within 48h, and keep pricing straightforward (around $250 depending on exact specs).\n\nHappy to jump on a quick 5-min chat or send a 3-bullet plan right here — what's the #1 blocker you want solved first?",
+      "pitchEngine": "heuristic-closer",
+      "foundAt": "2026-12-17T21:51:57.460Z"
+    },
+    {
+      "id": "b60380fcac03",
+      "title": "[META] Summer 2025 - Hiring New Mods! Announcement",
+      "url": "https://www.reddit.com/r/forhire/comments/1luy872/meta_summer_2025_hiring_new_mods/",
+      "platform": "reddit",
+      "missionId": "reddit-forhire",
+      "missionName": "Reddit r/forhire (New)",
+      "agentId": 9,
+      "snippet": "[META] Summer 2025 - Hiring New Mods! Announcement",
+      "playId": "general-express",
+      "playLabel": "Express Technical Execution Sprint (48h)",
+      "deliveryWindow": "48h",
+      "pitchAngle": "I can take this off your plate immediately and deliver a working first version within 24-48 hours.",
+      "matchedKeywords": [],
+      "budgetRaw": null,
+      "estimatedUsd": 250,
+      "analyzedAt": "2026-12-17T21:51:57.460Z",
+      "score": 58,
+      "criticVerdict": "APPROVED (58/100): Viable 7-day cash target (~$250).",
+      "criticReasons": [
+        "Clear hiring/contract intent (+15)",
+        "Generic/non-technical scope (-5)",
+        "Direct thread/post URL (+8)"
+      ],
+      "status": "qualified",
+      "pitch": "Hey! Saw your post about \"[META] Summer 2025 - Hiring New Mods! Announcement\".\n\nI can take this off your plate immediately and deliver a working first version within 24-48 hours.\n\nFor this scope, I can start today, send you a working milestone within 48h, and keep pricing straightforward (around $250 depending on exact specs).\n\nHappy to jump on a quick 5-min chat or send a 3-bullet plan right here — what's the #1 blocker you want solved first?",
+      "pitchEngine": "heuristic-closer",
+      "foundAt": "2026-12-17T21:51:57.460Z"
+    },
+    {
+      "id": "4bf7326fdc32",
+      "title": "Senior Fullstack Developer (React.js / Node.js) 24d Boosted listing Proxify AB HQ: Sweden Boosted Top 100 Full-Time Anyw",
+      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-fullstack-developer-react-js-node-js-6",
+      "platform": "wwr",
+      "missionId": "wwr-programming",
+      "missionName": "WeWorkRemotely Contract & Dev",
+      "agentId": 27,
+      "snippet": "Senior Fullstack Developer (React.js / Node.js) 24d Boosted listing Proxify AB HQ: Sweden Boosted Top 100 Full-Time Anyw",
+      "playId": "web-mvp",
+      "playLabel": "Landing Page / Web App / MVP Fix (48-72h)",
+      "deliveryWindow": "48-72h",
+      "pitchAngle": "Full-stack engineer here — I can ship a clean, fast, conversion-ready build or fix within 48-72h with daily live previews.",
+      "matchedKeywords": [
+        "react",
+        "fullstack",
+        "developer"
+      ],
+      "budgetRaw": null,
+      "estimatedUsd": 500,
+      "analyzedAt": "2026-12-17T21:51:08.897Z",
+      "score": 64,
+      "criticVerdict": "APPROVED (64/100): Viable 7-day cash target (~$500).",
+      "criticReasons": [
+        "Weak buying signal (-10)",
+        "Strong fast-delivery skill match: react, fullstack, developer (+20)",
+        "High-margin niche estimate ~$500 (+6)",
+        "Direct thread/post URL (+8)"
+      ],
+      "status": "qualified",
+      "pitch": "Hey! Saw your post about \"Senior Fullstack Developer (React.js / Node.js) 24d Boosted listing Proxify AB HQ: Sweden \".\n\nFull-stack engineer here — I can ship a clean, fast, conversion-ready build or fix within 48-72h with daily live previews.\n\nFor this scope, I can start today, send you a working milestone within 48-72h, and keep pricing straightforward (around $500 depending on exact specs).\n\nHappy to jump on a quick 5-min chat or send a 3-bullet plan right here — what's the #1 blocker you want solved first?",
+      "pitchEngine": "heuristic-closer",
+      "foundAt": "2026-12-17T21:51:08.897Z"
+    },
+    {
+      "id": "24473417278f",
+      "title": "FULL TIME: Software Engineer Position - React and Rest 15d Yooli HQ: Australia Full-Time Anywhere in the World",
+      "url": "https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1",
+      "platform": "wwr",
+      "missionId": "wwr-programming",
+      "missionName": "WeWorkRemotely Contract & Dev",
+      "agentId": 26,
+      "snippet": "FULL TIME: Software Engineer Position - React and Rest 15d Yooli HQ: Australia Full-Time Anywhere in the World",
+      "playId": "web-mvp",
+      "playLabel": "Landing Page / Web App / MVP Fix (48-72h)",
+      "deliveryWindow": "48-72h",
+      "pitchAngle": "Full-stack engineer here — I can ship a clean, fast, conversion-ready build or fix within 48-72h with daily live previews.",
+      "matchedKeywords": [
+        "react",
+        "engineer",
+        "software"
+      ],
+      "budgetRaw": null,
+      "estimatedUsd": 500,
+      "analyzedAt": "2026-12-17T21:51:08.897Z",
+      "score": 64,
+      "criticVerdict": "APPROVED (64/100): Viable 7-day cash target (~$500).",
+      "criticReasons": [
+        "Weak buying signal (-10)",
+        "Strong fast-delivery skill match: react, engineer, software (+20)",
+        "High-margin niche estimate ~$500 (+6)",
+        "Direct thread/post URL (+8)"
+      ],
+      "status": "qualified",
+      "pitch": "Hey! Saw your post about \"FULL TIME: Software Engineer Position - React and Rest 15d Yooli HQ: Australia Full-Time A\".\n\nFull-stack engineer here — I can ship a clean, fast, conversion-ready build or fix within 48-72h with daily live previews.\n\nFor this scope, I can start today, send you a working milestone within 48-72h, and keep pricing straightforward (around $500 depending on exact specs).\n\nHappy to jump on a quick 5-min chat or send a 3-bullet plan right here — what's the #1 blocker you want solved first?",
+      "pitchEngine": "heuristic-closer",
+      "foundAt": "2026-12-17T21:51:08.897Z"
+    },
+    {
+      "id": "bb2f920f935b",
+      "title": "Japanese Language | Legal Subject Matter Expert (SME) - AI Evaluator NEW Volga Partners HQ: Taiwan Contract $75,000 - $9",
+      "url": "https://weworkremotely.com/remote-jobs/volga-partners-japanese-language-legal-subject-matter-expert-sme-ai-evaluator",
+      "platform": "wwr",
+      "missionId": "wwr-programming",
+      "missionName": "WeWorkRemotely Contract & Dev",
+      "agentId": 35,
+      "snippet": "Japanese Language | Legal Subject Matter Expert (SME) - AI Evaluator NEW Volga Partners HQ: Taiwan Contract $75,000 - $9",
+      "playId": "ai-automation",
+      "playLabel": "AI / Workflow Automation Sprint (48h)",
+      "deliveryWindow": "48h",
+      "pitchAngle": "I build production-ready automation & AI workflows in 48 hours with zero bloated agency overhead.",
+      "matchedKeywords": [
+        "ai"
+      ],
+      "budgetRaw": null,
+      "estimatedUsd": 450,
+      "analyzedAt": "2026-12-17T21:51:08.898Z",
+      "score": 81,
+      "criticVerdict": "APPROVED (81/100): Viable 7-day cash target (~$450).",
+      "criticReasons": [
+        "Clear hiring/contract intent (+15)",
+        "Skill match: ai (+12)",
+        "High-margin niche estimate ~$450 (+6)",
+        "Direct thread/post URL (+8)"
+      ],
+      "status": "qualified",
+      "pitch": "Hey! Saw your post about \"Japanese Language | Legal Subject Matter Expert (SME) - AI Evaluator NEW Volga Partners HQ\".\n\nI build production-ready automation & AI workflows in 48 hours with zero bloated agency overhead.\n\nFor this scope, I can start today, send you a working milestone within 48h, and keep pricing straightforward (around $450 depending on exact specs).\n\nHappy to jump on a quick 5-min chat or send a 3-bullet plan right here — what's the #1 blocker you want solved first?",
+      "pitchEngine": "heuristic-closer",
+      "foundAt": "2026-12-17T21:51:08.899Z"
+    },
+    {
+      "id": "b243a1e43315",
+      "title": "Senior Independent AI Engineer / Architect 14d A.Team HQ: NYC and TLV Contract Anywhere in the World",
+      "url": "https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect",
+      "platform": "wwr",
+      "missionId": "wwr-programming",
+      "missionName": "WeWorkRemotely Contract & Dev",
+      "agentId": 21,
+      "snippet": "Senior Independent AI Engineer / Architect 14d A.Team HQ: NYC and TLV Contract Anywhere in the World",
+      "playId": "ai-automation",
+      "playLabel": "AI / Workflow Automation Sprint (48h)",
+      "deliveryWindow": "48h",
+      "pitchAngle": "I build production-ready automation & AI workflows in 48 hours with zero bloated agency overhead.",
+      "matchedKeywords": [
+        "ai"
+      ],
+      "budgetRaw": null,
+      "estimatedUsd": 450,
+      "analyzedAt": "2026-12-17T21:51:08.896Z",
+      "score": 81,
+      "criticVerdict": "APPROVED (81/100): Viable 7-day cash target (~$450).",
+      "criticReasons": [
+        "Clear hiring/contract intent (+15)",
+        "Skill match: ai (+12)",
+        "High-margin niche estimate ~$450 (+6)",
+        "Direct thread/post URL (+8)"
+      ],
+      "status": "qualified",
+      "pitch": "Hey! Saw your post about \"Senior Independent AI Engineer / Architect 14d A.Team HQ: NYC and TLV Contract Anywhere in\".\n\nI build production-ready automation & AI workflows in 48 hours with zero bloated agency overhead.\n\nFor this scope, I can start today, send you a working milestone within 48h, and keep pricing straightforward (around $450 depending on exact specs).\n\nHappy to jump on a quick 5-min chat or send a 3-bullet plan right here — what's the #1 blocker you want solved first?",
+      "pitchEngine": "heuristic-closer",
+      "foundAt": "2026-12-17T21:51:08.896Z"
+    },
+    {
+      "id": "dcf49a65be4d",
+      "title": "Senior Shopify Developer (Remote + Flexible) 18d Storetasker HQ: Brooklyn, NY Contract Anywhere in the World",
+      "url": "https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3",
+      "platform": "wwr",
+      "missionId": "wwr-programming",
+      "missionName": "WeWorkRemotely Contract & Dev",
+      "agentId": 24,
+      "snippet": "Senior Shopify Developer (Remote + Flexible) 18d Storetasker HQ: Brooklyn, NY Contract Anywhere in the World",
+      "playId": "web-mvp",
+      "playLabel": "Landing Page / Web App / MVP Fix (48-72h)",
+      "deliveryWindow": "48-72h",
+      "pitchAngle": "Full-stack engineer here — I can ship a clean, fast, conversion-ready build or fix within 48-72h with daily live previews.",
+      "matchedKeywords": [
+        "shopify",
+        "developer"
+      ],
+      "budgetRaw": null,
+      "estimatedUsd": 500,
+      "analyzedAt": "2026-12-17T21:51:08.896Z",
+      "score": 89,
+      "criticVerdict": "APPROVED (89/100): Viable 7-day cash target (~$500).",
+      "criticReasons": [
+        "Clear hiring/contract intent (+15)",
+        "Strong fast-delivery skill match: shopify, developer (+20)",
+        "High-margin niche estimate ~$500 (+6)",
+        "Direct thread/post URL (+8)"
+      ],
+      "status": "qualified",
+      "pitch": "Hey! Saw your post about \"Senior Shopify Developer (Remote + Flexible) 18d Storetasker HQ: Brooklyn, NY Contract Any\".\n\nFull-stack engineer here — I can ship a clean, fast, conversion-ready build or fix within 48-72h with daily live previews.\n\nFor this scope, I can start today, send you a working milestone within 48-72h, and keep pricing straightforward (around $500 depending on exact specs).\n\nHappy to jump on a quick 5-min chat or send a 3-bullet plan right here — what's the #1 blocker you want solved first?",
+      "pitchEngine": "heuristic-closer",
+      "foundAt": "2026-12-17T21:51:08.896Z"
+    },
+    {
+      "id": "d32c3de17ad1",
+      "title": "Senior Independent Software Developer ($90-$170/hr) 14d A.Team HQ: NYC and TLV Contract Anywhere in the World",
+      "url": "https://weworkremotely.com/remote-jobs/a-team-senior-independent-software-developer-90-170-hr",
+      "platform": "wwr",
+      "missionId": "wwr-programming",
+      "missionName": "WeWorkRemotely Contract & Dev",
+      "agentId": 23,
+      "snippet": "Senior Independent Software Developer ($90-$170/hr) 14d A.Team HQ: NYC and TLV Contract Anywhere in the World",
+      "playId": "web-mvp",
+      "playLabel": "Landing Page / Web App / MVP Fix (48-72h)",
+      "deliveryWindow": "48-72h",
+      "pitchAngle": "Full-stack engineer here — I can ship a clean, fast, conversion-ready build or fix within 48-72h with daily live previews.",
+      "matchedKeywords": [
+        "developer",
+        "software"
+      ],
+      "budgetRaw": "$90-$170/hr",
+      "estimatedUsd": 1300,
+      "analyzedAt": "2026-12-17T21:51:08.896Z",
+      "score": 100,
+      "criticVerdict": "APPROVED (100/100): Viable 7-day cash target (~$1300).",
+      "criticReasons": [
+        "Clear hiring/contract intent (+15)",
+        "Strong fast-delivery skill match: developer, software (+20)",
+        "Strong visible budget $90-$170/hr (~$1300) (+18)",
+        "Direct thread/post URL (+8)"
+      ],
+      "status": "qualified",
+      "pitch": "Hey! Saw your post about \"Senior Independent Software Developer ($90-$170/hr) 14d A.Team HQ: NYC and TLV Contract An\".\n\nFull-stack engineer here — I can ship a clean, fast, conversion-ready build or fix within 48-72h with daily live previews.\n\nFor this scope, I can start today, send you a working milestone within 48-72h, and keep pricing straightforward (around $1300 depending on exact specs).\n\nHappy to jump on a quick 5-min chat or send a 3-bullet plan right here — what's the #1 blocker you want solved first?",
+      "pitchEngine": "heuristic-closer",
+      "foundAt": "2026-12-17T21:51:08.896Z"
+    },
+    {
+      "id": "e9d0bc6dd19a",
+      "title": "Software Engineer AI Coding Tasks",
+      "url": "https://remoteok.com/remote-jobs/remote-software-engineer-ai-coding-tasks-askable-1137808",
+      "platform": "remoteok",
+      "missionId": "remoteok-contract",
+      "missionName": "RemoteOK Dev & Automation Gigs",
+      "agentId": 142,
+      "snippet": "Software Engineer AI Coding Tasks",
+      "playId": "web-mvp",
+      "playLabel": "Landing Page / Web App / MVP Fix (48-72h)",
+      "deliveryWindow": "48-72h",
+      "pitchAngle": "Full-stack engineer here — I can ship a clean, fast, conversion-ready build or fix within 48-72h with daily live previews.",
+      "matchedKeywords": [
+        "engineer",
+        "software"
+      ],
+      "budgetRaw": null,
+      "estimatedUsd": 500,
+      "analyzedAt": "2026-12-17T21:48:54.462Z",
+      "score": 64,
+      "criticVerdict": "APPROVED (64/100): Viable 7-day cash target (~$500).",
+      "criticReasons": [
+        "Weak buying signal (-10)",
+        "Strong fast-delivery skill match: engineer, software (+20)",
+        "High-margin niche estimate ~$500 (+6)",
+        "Direct thread/post URL (+8)"
+      ],
+      "status": "qualified",
+      "pitch": "Hey! Saw your post about \"Software Engineer AI Coding Tasks\".\n\nFull-stack engineer here — I can ship a clean, fast, conversion-ready build or fix within 48-72h with daily live previews.\n\nFor this scope, I can start today, send you a working milestone within 48-72h, and keep pricing straightforward (around $500 depending on exact specs).\n\nHappy to jump on a quick 5-min chat or send a 3-bullet plan right here — what's the #1 blocker you want solved first?",
+      "pitchEngine": "heuristic-closer",
+      "foundAt": "2026-12-17T21:48:54.462Z"
+    },
+    {
+      "id": "895300d05496",
+      "title": "Senior Software Developer",
+      "url": "https://remoteok.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202",
+      "platform": "remoteok",
+      "missionId": "remoteok-contract",
+      "missionName": "RemoteOK Dev & Automation Gigs",
+      "agentId": 125,
+      "snippet": "Senior Software Developer",
+      "playId": "web-mvp",
+      "playLabel": "Landing Page / Web App / MVP Fix (48-72h)",
+      "deliveryWindow": "48-72h",
+      "pitchAngle": "Full-stack engineer here — I can ship a clean, fast, conversion-ready build or fix within 48-72h with daily live previews.",
+      "matchedKeywords": [
+        "developer",
+        "software"
+      ],
+      "budgetRaw": null,
+      "estimatedUsd": 500,
+      "analyzedAt": "2026-12-17T21:48:54.462Z",
+      "score": 64,
+      "criticVerdict": "APPROVED (64/100): Viable 7-day cash target (~$500).",
+      "criticReasons": [
+        "Weak buying signal (-10)",
+        "Strong fast-delivery skill match: developer, software (+20)",
+        "High-margin niche estimate ~$500 (+6)",
+        "Direct thread/post URL (+8)"
+      ],
+      "status": "qualified",
+      "pitch": "Hey! Saw your post about \"Senior Software Developer\".\n\nFull-stack engineer here — I can ship a clean, fast, conversion-ready build or fix within 48-72h with daily live previews.\n\nFor this scope, I can start today, send you a working milestone within 48-72h, and keep pricing straightforward (around $500 depending on exact specs).\n\nHappy to jump on a quick 5-min chat or send a 3-bullet plan right here — what's the #1 blocker you want solved first?",
+      "pitchEngine": "heuristic-closer",
+      "foundAt": "2026-12-17T21:48:54.462Z"
+    },
+    {
+      "id": "675f28d47646",
+      "title": "Technical Support Engineer Contract",
+      "url": "https://remoteok.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
+      "platform": "remoteok",
+      "missionId": "remoteok-contract",
+      "missionName": "RemoteOK Dev & Automation Gigs",
+      "agentId": 40,
+      "snippet": "Technical Support Engineer Contract",
+      "playId": "web-mvp",
+      "playLabel": "Landing Page / Web App / MVP Fix (48-72h)",
+      "deliveryWindow": "48-72h",
+      "pitchAngle": "Full-stack engineer here — I can ship a clean, fast, conversion-ready build or fix within 48-72h with daily live previews.",
+      "matchedKeywords": [
+        "engineer"
+      ],
+      "budgetRaw": null,
+      "estimatedUsd": 500,
+      "analyzedAt": "2026-12-17T21:48:54.461Z",
+      "score": 81,
+      "criticVerdict": "APPROVED (81/100): Viable 7-day cash target (~$500).",
+      "criticReasons": [
+        "Clear hiring/contract intent (+15)",
+        "Skill match: engineer (+12)",
+        "High-margin niche estimate ~$500 (+6)",
+        "Direct thread/post URL (+8)"
+      ],
+      "status": "qualified",
+      "pitch": "Hey! Saw your post about \"Technical Support Engineer Contract\".\n\nFull-stack engineer here — I can ship a clean, fast, conversion-ready build or fix within 48-72h with daily live previews.\n\nFor this scope, I can start today, send you a working milestone within 48-72h, and keep pricing straightforward (around $500 depending on exact specs).\n\nHappy to jump on a quick 5-min chat or send a 3-bullet plan right here — what's the #1 blocker you want solved first?",
+      "pitchEngine": "heuristic-closer",
+      "foundAt": "2026-12-17T21:48:54.461Z"
+    }
+  ],
+  "rejectedCount": 46,
+  "outreachLog": [],
+  "revenueLog": [],
+  "logs": [
+    {
+      "id": "1797544321867-erh5i",
+      "ts": "2026-12-17T21:52:01.867Z",
+      "agent": "CLOSER",
+      "level": "info",
+      "message": "Page ouverte dans Chrome. Aucun champ de réponse direct détecté (ex: DM requis) — pitch prêt à coller en 1 clic.",
+      "meta": null
+    },
+    {
+      "id": "1797544317464-u5r1x",
+      "ts": "2026-12-17T21:51:57.464Z",
+      "agent": "CLOSER",
+      "level": "info",
+      "message": "Ouverture de la piste \"[META] Summer 2025 - Hiring New Mods! Announcement\" dans Chrome pour pré-remplir le pitch...",
+      "meta": null
+    },
+    {
+      "id": "1797544317462-kz4h9",
+      "ts": "2026-12-17T21:51:57.462Z",
+      "agent": "OVERSEER",
+      "level": "success",
+      "message": "HP +6 → 99.1% (+2 opportunités validées par CRITIC)",
+      "meta": null
+    },
+    {
+      "id": "1797544317460-1y46p",
+      "ts": "2026-12-17T21:51:57.460Z",
+      "agent": "CLOSER",
+      "level": "success",
+      "message": "+2 opportunités qualifiées (~$500 de pipeline) avec pitches prêts ! Top: \"[META] Summer 2025 - Hiring New Mods! Announcement\" ($250, score 58/100)",
+      "meta": null
+    },
+    {
+      "id": "1797544317459-wwx12",
+      "ts": "2026-12-17T21:51:57.459Z",
+      "agent": "SCOUT",
+      "level": "info",
+      "message": "Extrait 11 pistes brutes depuis \"redditors for hire\".",
+      "meta": null
+    },
+    {
+      "id": "1797544313213-x6q9k",
+      "ts": "2026-12-17T21:51:53.213Z",
+      "agent": "OVERSEER",
+      "level": "info",
+      "message": "Cycle #5 lancé → Cible : Reddit r/forhire (New) (Direct buyer posts needing dev, automation, web, or AI help this week)",
+      "meta": null
+    },
+    {
+      "id": "1797544273193-8cc83",
+      "ts": "2026-12-17T21:51:13.193Z",
+      "agent": "CLOSER",
+      "level": "info",
+      "message": "Page ouverte dans Chrome. Aucun champ de réponse direct détecté (ex: DM requis) — pitch prêt à coller en 1 clic.",
+      "meta": null
+    },
+    {
+      "id": "1797544268903-u05lo",
+      "ts": "2026-12-17T21:51:08.903Z",
+      "agent": "CLOSER",
+      "level": "info",
+      "message": "Ouverture de la piste \"Senior Independent Software Developer ($90-$170/hr) 14d A.Te\" dans Chrome pour pré-remplir le pitch...",
+      "meta": null
+    },
+    {
+      "id": "1797544268901-ljq35",
+      "ts": "2026-12-17T21:51:08.901Z",
+      "agent": "OVERSEER",
+      "level": "success",
+      "message": "HP +12 → 93.9% (+6 opportunités validées par CRITIC)",
+      "meta": null
+    },
+    {
+      "id": "1797544268899-ppvso",
+      "ts": "2026-12-17T21:51:08.899Z",
+      "agent": "CLOSER",
+      "level": "success",
+      "message": "+6 opportunités qualifiées (~$3700 de pipeline) avec pitches prêts ! Top: \"Senior Independent Software Developer ($90-$170/hr) 14d A.Team HQ: NYC and \" ($1300, score 100/100)",
+      "meta": null
+    },
+    {
+      "id": "1797544268895-f6zaw",
+      "ts": "2026-12-17T21:51:08.895Z",
+      "agent": "SCOUT",
+      "level": "info",
+      "message": "Extrait 20 pistes brutes depuis \"Remote Full-Stack Programming Jobs | We Work Remotely\".",
+      "meta": null
+    },
+    {
+      "id": "1797544257940-pb6ll",
+      "ts": "2026-12-17T21:50:57.940Z",
+      "agent": "OVERSEER",
+      "level": "info",
+      "message": "Cycle #4 lancé → Cible : WeWorkRemotely Contract & Dev (Direct technical gigs & contract roles with fast outreach links)",
+      "meta": null
+    },
+    {
+      "id": "1797544217933-42b3w",
+      "ts": "2026-12-17T21:50:17.933Z",
+      "agent": "OVERSEER",
+      "level": "warn",
+      "message": "HP -2 → 82.7% (0 pistes trouvées sur LinkedIn Live Freelance Demand)",
+      "meta": null
+    },
+    {
+      "id": "1797544217931-5lvms",
+      "ts": "2026-12-17T21:50:17.931Z",
+      "agent": "SCOUT",
+      "level": "info",
+      "message": "Extrait 0 pistes brutes depuis \"Search | LinkedIn\".",
+      "meta": null
+    },
+    {
+      "id": "1797544214817-23yos",
+      "ts": "2026-12-17T21:50:14.817Z",
+      "agent": "OVERSEER",
+      "level": "info",
+      "message": "Cycle #3 lancé → Cible : LinkedIn Live Freelance Demand (Founders & agencies posting urgent freelance needs on your logged-in LinkedIn)",
+      "meta": null
+    },
+    {
+      "id": "1797544174808-de5wf",
+      "ts": "2026-12-17T21:49:34.808Z",
+      "agent": "OVERSEER",
+      "level": "warn",
+      "message": "HP -1.5 → 85.5% (Aucune nouvelle piste rentable sur ce cycle)",
+      "meta": null
+    },
+    {
+      "id": "1797544174808-mhs27",
+      "ts": "2026-12-17T21:49:34.808Z",
+      "agent": "CRITIC",
+      "level": "warn",
+      "message": "0 nouvelle opportunité valide sur Hacker News Freelance & Contract (8 rejetées). OVERSEER va pivoter.",
+      "meta": null
+    },
+    {
+      "id": "1797544174806-yvr8x",
+      "ts": "2026-12-17T21:49:34.806Z",
+      "agent": "SCOUT",
+      "level": "info",
+      "message": "Extrait 8 pistes brutes depuis \"Hacker News Search powered by Algolia\".",
+      "meta": null
+    },
+    {
+      "id": "1797544171268-zqm95",
+      "ts": "2026-12-17T21:49:31.268Z",
+      "agent": "OVERSEER",
+      "level": "info",
+      "message": "Cycle #2 lancé → Cible : Hacker News Freelance & Contract (Technical founders looking for immediate contractors & MVPs)",
+      "meta": null
+    },
+    {
+      "id": "1797544137178-rz3pb",
+      "ts": "2026-12-17T21:48:57.178Z",
+      "agent": "CLOSER",
+      "level": "info",
+      "message": "Page ouverte dans Chrome. Aucun champ de réponse direct détecté (ex: DM requis) — pitch prêt à coller en 1 clic.",
+      "meta": null
+    },
+    {
+      "id": "1797544134466-hkbvj",
+      "ts": "2026-12-17T21:48:54.466Z",
+      "agent": "CLOSER",
+      "level": "info",
+      "message": "Ouverture de la piste \"Technical Support Engineer Contract\" dans Chrome pour pré-remplir le pitch...",
+      "meta": null
+    },
+    {
+      "id": "1797544134464-qjxyp",
+      "ts": "2026-12-17T21:48:54.464Z",
+      "agent": "OVERSEER",
+      "level": "success",
+      "message": "HP +9 → 87% (+3 opportunités validées par CRITIC)",
+      "meta": null
+    },
+    {
+      "id": "1797544134463-jjtar",
+      "ts": "2026-12-17T21:48:54.463Z",
+      "agent": "CLOSER",
+      "level": "success",
+      "message": "+3 opportunités qualifiées (~$1500 de pipeline) avec pitches prêts ! Top: \"Technical Support Engineer Contract\" ($500, score 81/100)",
+      "meta": null
+    },
+    {
+      "id": "1797544134457-wshh1",
+      "ts": "2026-12-17T21:48:54.457Z",
+      "agent": "SCOUT",
+      "level": "info",
+      "message": "Extrait 20 pistes brutes depuis \"Remote Developer Jobs\".",
+      "meta": null
+    },
+    {
+      "id": "1797544131283-l9t2y",
+      "ts": "2026-12-17T21:48:51.283Z",
+      "agent": "OVERSEER",
+      "level": "info",
+      "message": "Cycle #1 lancé → Cible : RemoteOK Dev & Automation Gigs (High-ticket remote engineering, AI, and automation contracts (open DOM))",
+      "meta": null
+    },
+    {
+      "id": "1797544131245-zr3ki",
+      "ts": "2026-12-17T21:48:51.245Z",
+      "agent": "OVERSEER",
+      "level": "success",
+      "message": "SWARM ACTIVÉ. Objectif survie : $1,000 en 7 jours. Lancement de la chasse autonome sur Chrome Bridge...",
+      "meta": null
+    }
+  ]
+}

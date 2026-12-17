@@ -1,0 +1,312 @@
+{
+  "generatedAt": "2026-12-11T22:53:57.533Z",
+  "audit": {
+    "N_raw": 336,
+    "noise_removed": 1,
+    "noise_examples": [
+      "Déposez votre Candidature Spontanée chez ReKrute |"
+    ],
+    "dupes_removed": 14,
+    "N_clean": 321,
+    "min_date": "2026-10-13",
+    "max_date": "2026-12-11",
+    "span_days": 59,
+    "n_dated_corpus": 237,
+    "n_dated_market_stats": 191,
+    "n_hourly_market_stats": 52
+  },
+  "sources": {
+    "LinkedIn": 132,
+    "Dreamjob.ma": 93,
+    "MarocEmploi": 50,
+    "ReKrute": 46
+  },
+  "cities": {
+    "Casablanca-Settat": 180,
+    "Maroc / Non précisé": 68,
+    "Rabat-Salé-Kénitra": 58,
+    "Tanger-Tétouan": 6,
+    "Fès-Meknès-Oujda": 5,
+    "Marrakech-Agadir": 4
+  },
+  "seniority": {
+    "Non spécifié": 222,
+    "Senior / Lead (5+ ans)": 76,
+    "Junior / Stage (0-2 ans)": 19,
+    "Confirmé (2-5 ans)": 4
+  },
+  "workModes": {
+    "Non précisé": 214,
+    "Remote": 107
+  },
+  "source_x_seniority": {
+    "LinkedIn": {
+      "Senior / Lead (5+ ans)": 53,
+      "Confirmé (2-5 ans)": 4,
+      "Non spécifié": 69,
+      "Junior / Stage (0-2 ans)": 6
+    },
+    "ReKrute": {
+      "Senior / Lead (5+ ans)": 16,
+      "Junior / Stage (0-2 ans)": 6,
+      "Non spécifié": 24
+    },
+    "Dreamjob.ma": {
+      "Non spécifié": 82,
+      "Junior / Stage (0-2 ans)": 7,
+      "Senior / Lead (5+ ans)": 4
+    },
+    "MarocEmploi": {
+      "Non spécifié": 47,
+      "Senior / Lead (5+ ans)": 3
+    }
+  },
+  "source_x_workMode": {
+    "LinkedIn": {
+      "Non précisé": 132
+    },
+    "ReKrute": {
+      "Remote": 46
+    },
+    "Dreamjob.ma": {
+      "Non précisé": 33,
+      "Remote": 60
+    },
+    "MarocEmploi": {
+      "Non précisé": 49,
+      "Remote": 1
+    }
+  },
+  "skill_gap": [
+    {
+      "skill": "IA / Data / ML",
+      "total": 44,
+      "total_pct": 13.7,
+      "junior_pct": 5.3,
+      "senior_pct": 22.4,
+      "delta_s_minus_j": 17.1
+    },
+    {
+      "skill": "Java / JEE",
+      "total": 38,
+      "total_pct": 11.8,
+      "junior_pct": 5.3,
+      "senior_pct": 31.6,
+      "delta_s_minus_j": 26.3
+    },
+    {
+      "skill": "Full-Stack",
+      "total": 25,
+      "total_pct": 7.8,
+      "junior_pct": 5.3,
+      "senior_pct": 7.9,
+      "delta_s_minus_j": 2.6
+    },
+    {
+      "skill": "DevOps / CI-CD",
+      "total": 24,
+      "total_pct": 7.5,
+      "junior_pct": 5.3,
+      "senior_pct": 11.8,
+      "delta_s_minus_j": 6.5
+    },
+    {
+      "skill": "Cloud",
+      "total": 23,
+      "total_pct": 7.2,
+      "junior_pct": 5.3,
+      "senior_pct": 14.5,
+      "delta_s_minus_j": 9.2
+    },
+    {
+      "skill": "Angular",
+      "total": 16,
+      "total_pct": 5.0,
+      "junior_pct": 5.3,
+      "senior_pct": 5.3,
+      "delta_s_minus_j": 0.0
+    },
+    {
+      "skill": "React",
+      "total": 13,
+      "total_pct": 4.0,
+      "junior_pct": 0.0,
+      "senior_pct": 6.6,
+      "delta_s_minus_j": 6.6
+    },
+    {
+      "skill": "Spring Boot",
+      "total": 11,
+      "total_pct": 3.4,
+      "junior_pct": 5.3,
+      "senior_pct": 10.5,
+      "delta_s_minus_j": 5.2
+    },
+    {
+      "skill": "TypeScript / JS",
+      "total": 7,
+      "total_pct": 2.2,
+      "junior_pct": 10.5,
+      "senior_pct": 2.6,
+      "delta_s_minus_j": -7.9
+    },
+    {
+      "skill": "SQL / NoSQL",
+      "total": 5,
+      "total_pct": 1.6,
+      "junior_pct": 0.0,
+      "senior_pct": 0.0,
+      "delta_s_minus_j": 0.0
+    },
+    {
+      "skill": "PHP / Symfony",
+      "total": 5,
+      "total_pct": 1.6,
+      "junior_pct": 5.3,
+      "senior_pct": 0.0,
+      "delta_s_minus_j": -5.3
+    },
+    {
+      "skill": "Docker / K8s",
+      "total": 4,
+      "total_pct": 1.2,
+      "junior_pct": 0.0,
+      "senior_pct": 2.6,
+      "delta_s_minus_j": 2.6
+    }
+  ],
+  "top_cooccurrences": [
+    {
+      "pair": "Java / JEE + Spring Boot",
+      "count": 10
+    },
+    {
+      "pair": "Angular + Full-Stack",
+      "count": 10
+    },
+    {
+      "pair": "Angular + Java / JEE",
+      "count": 10
+    },
+    {
+      "pair": "Full-Stack + Java / JEE",
+      "count": 10
+    },
+    {
+      "pair": "IA / Data / ML + Java / JEE",
+      "count": 9
+    },
+    {
+      "pair": "Full-Stack + React",
+      "count": 9
+    },
+    {
+      "pair": "Cloud + DevOps / CI-CD",
+      "count": 8
+    },
+    {
+      "pair": "Cloud + IA / Data / ML",
+      "count": 5
+    }
+  ],
+  "top_employers_clean": [
+    [
+      "Via Dreamjob.ma",
+      93
+    ],
+    [
+      "Via MarocEmploi",
+      50
+    ],
+    [
+      "ALTEN Maroc",
+      12
+    ],
+    [
+      "DXC Technology / CDG",
+      8
+    ],
+    [
+      "Capgemini",
+      7
+    ],
+    [
+      "Sofrecom Maroc",
+      6
+    ],
+    [
+      "Devoteam",
+      6
+    ],
+    [
+      "AFD.Tech",
+      6
+    ],
+    [
+      "Orange Business",
+      5
+    ],
+    [
+      "CGI",
+      4
+    ],
+    [
+      "BROME Consulting & Technology",
+      3
+    ],
+    [
+      "Inetum",
+      3
+    ]
+  ],
+  "dayCounts_ms": {
+    "Lundi": 33,
+    "Mardi": 27,
+    "Mercredi": 23,
+    "Jeudi": 46,
+    "Vendredi": 46,
+    "Samedi": 11,
+    "Dimanche": 5
+  },
+  "hourExact_ms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    5,
+    1,
+    5,
+    4,
+    4,
+    6,
+    3,
+    3,
+    8,
+    2,
+    9,
+    1,
+    0,
+    0,
+    0
+  ],
+  "hourBuckets_ms": {
+    "00h–07h (Nuit/Tôt)": 0,
+    "08h–10h (Matin pic 1)": 7,
+    "11h–13h (Fin matinée)": 13,
+    "14h–16h (Après-midi pic 2)": 12,
+    "17h–19h (Fin journée)": 19,
+    "20h–23h (Soir)": 1
+  },
+  "recency_ms": {
+    "Dernières 24h": 15,
+    "2–7 jours": 75,
+    "8–14 jours": 46,
+    "15–30 jours": 36,
+    "31–60 jours": 19
+  }
+}
