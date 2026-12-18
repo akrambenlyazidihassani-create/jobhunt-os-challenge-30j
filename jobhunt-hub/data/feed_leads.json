@@ -1,48 +1,594 @@
 {
-  "lastScrapedAt": "2026-12-15T21:50:36.481Z",
+  "lastScrapedAt": "2026-12-18T18:27:29.239Z",
   "leads": [
     {
-      "id": "post-984114e7d3f5",
-      "source": "LinkedIn Posts (≤ 2880 min)",
-      "author": "Tech",
-      "postedAgo": "12h",
-      "ageMinutes": 720,
-      "score": 98,
+      "id": "post-8a11ab9c4b17",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Job",
+      "postedAgo": "27m",
+      "ageMinutes": 27,
+      "score": 40,
       "matchedSkills": [
-        "Java / Spring Boot",
-        "Angular / TS",
-        "Full-Stack / Software",
-        "Cloud / DevOps / Docker",
-        "Python / IA / Data",
         "IT / SI / QA / ERP",
         "Junior / Maroc"
       ],
       "emails": [],
-      "snippet": "TechEmploi Maroc 12h • Follow 📢 Recrutement | Stage PFE Salesforce, QA Cypress, SAP & Azure chez VISEO 🏢 Entreprise : VISEO 📍Ville : Casablanca 📄 Contrat : CDI et Stage PFE (hybride) 🎯 Les postes ✅ Stage PFE Consultant Salesforce : Apex, LWC, Java ou JavaScript, Trailhead — école d'ingénieurs, 6 mois rémunérés ✅ Développeur Salesforce senior : Apex, Lightning Web Components, Flows, Service Cloud ✅ QA Automation Cypress : Cypress, JavaScript ou TypeScr",
-      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20devops%20cloud%20data%20maroc&sortBy=%22date_posted%22",
-      "scrapedAt": "2026-12-15T21:50:36.477Z"
+      "snippet": "JobMaroc24 27m • Follow 📢 Opportunités de carrière : Coordinateur QHSE et PMO DSI – AZURA GROUP – Inchaden, Agadir (2 Postes) https://lnkd.in/eUueq3Ne 🔹 Coordinateur QHSE – H/F — 1 poste Spécialités : QHSE, management de la qualité, environnement, gestion des déchets et prévention des risques professionnels. 🔹 PMO DSI – Pilotage et gestion SI – H/F — 1 poste Spécialités : Pilotage budgétaire CAPEX/OPEX, contrôle de gestion, management des SI, gestion de",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T18:27:29.230Z"
     },
     {
-      "id": "post-e64e58c2fb42",
-      "source": "LinkedIn Posts (≤ 2880 min)",
-      "author": "Akram BenlyazidiHassani",
-      "postedAgo": "1d",
-      "ageMinutes": 1440,
-      "score": 98,
+      "id": "post-564ef4161249",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Akkaz Wafae",
+      "postedAgo": "27m",
+      "ageMinutes": 27,
+      "score": 52,
       "matchedSkills": [
-        "Java / Spring Boot",
-        "Angular / TS",
+        "Cloud / DevOps / Docker",
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [],
+      "snippet": "Akkaz Wafae • 3rd+ human resource specialist at elkhadma.ma 27m • Follow 📢 Sofrecom Maroc recrute au Maroc ! Découvrez les opportunités à pourvoir 1️⃣ Ingénieur DevSecOps - Sécurité Cloud (F/H) 📍 Casablanca • 💼 CDI 👉 Postuler : https://lnkd.in/et_KktsS 📢 Vous connaissez quelqu'un qui pourrait être intéressé ? Identifiez cette personne en commentaire ou partagez cette publication avec votre réseau. Un simple partage peut ouvrir la porte à une belle opp",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T18:27:29.230Z"
+    },
+    {
+      "id": "post-9d6418e7616c",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Anas LAHJOUJI",
+      "postedAgo": "1h",
+      "ageMinutes": 60,
+      "score": 40,
+      "matchedSkills": [
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [],
+      "snippet": "Anas LAHJOUJI • Following Talent Acquisition Specialist | Stratégic HR Partner 🧠 1h • 🚀 NOUS RECRUTONS | TECHNICIEN DE RÉPARATION DE MATÉRIEL INFORMATIQUE ET TÉLÉPHONIQUE Dans le cadre du renforcement de nos équipes, Briqueterie Jbel Annour recrute un Technicien(ne) de Réparation de Matériel Informatique et Téléphonique. 🎯 Vos principales missions : Diagnostiquer les pannes matérielles et logicielles des équipements informatiques et téléphoniques. Assur",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T18:27:29.230Z"
+    },
+    {
+      "id": "post-bebd88fcd168",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Emploi et Recrutement au",
+      "postedAgo": "1h",
+      "ageMinutes": 60,
+      "score": 40,
+      "matchedSkills": [
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [],
+      "snippet": "Emploi et Recrutement au Maroc 1h • Saham Bank recrute 5 profils confirmés à Casablanca dans les domaines de l’intelligence artificielle, de l’informatique et des opérations bancaires. Les postes sont à temps plein et accessibles aux profils Bac+4 à Bac+5. Découvrez tous les détails et postulez sur https://lnkd.in/e2T9yKuF … more Show translation 3 ​ ​ ​",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T18:27:29.230Z"
+    },
+    {
+      "id": "post-5dd81e0b5e08",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "How It Works Browse",
+      "postedAgo": "now",
+      "ageMinutes": 0,
+      "score": 58,
+      "matchedSkills": [
         "React / Node.js",
+        "Python / IA / Data",
+        "IT / SI / QA / ERP"
+      ],
+      "emails": [],
+      "snippet": "How It Works Browse Jobs Log In Sign Up Find Jobs Hire Freelancers Get Ideas About Resources Web Scraping Jobs Hire a Freelancer Earn Money Freelancing Freelancer Jobs Web Scraping 1 Web Scraping is the process of extracting data or information from an online source such as a website, database, application, etc. Web Scraping Specialists have the skill that helps people collect valuable digital data and quickly find the useful information they need from web",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T17:23:13.548Z"
+    },
+    {
+      "id": "post-aa2d8a712ec1",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Emploi et Recrutement au",
+      "postedAgo": "37m",
+      "ageMinutes": 37,
+      "score": 40,
+      "matchedSkills": [
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [],
+      "snippet": "Emploi et Recrutement au Maroc 37m • Kartner Invest recrute 13 profils en CDI et CDD dans plusieurs villes du Maroc, dans les domaines du vitrage automobile, de la relation client, de la supervision, de l’informatique et de la comptabilité. Découvrez tous les détails et postulez sur https://lnkd.in/eY666AnU … more Show translation 1 ​ ​ ​",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T16:16:10.407Z"
+    },
+    {
+      "id": "post-70ececd53160",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Alkhdma Maroc",
+      "postedAgo": "1h",
+      "ageMinutes": 60,
+      "score": 40,
+      "matchedSkills": [
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [],
+      "snippet": "Alkhdma Maroc • Following Alkhdma.com | Plateforme marocaine de recrutement privé & public | Solutions RH & Technologie 1h • 📢 Avis de Recrutement – Techniciens en Génie Civil et Informatique – Province de Boulemane, Almis Marmoucha (3 Postes) | مباراة توظيف تقنيين بإقليم بولمان https://lnkd.in/eFANyry3 🔹 Technicien de 4ème grade – Échelle 8 — 3 postes Spécialités : - Génie civil, travaux publics ou gros œuvre. - Informatique, développement informatique ",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T16:16:10.408Z"
+    },
+    {
+      "id": "post-e478a779fb5c",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Gojobs",
+      "postedAgo": "1h",
+      "ageMinutes": 60,
+      "score": 40,
+      "matchedSkills": [
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [],
+      "snippet": "Gojobs.ma 1h • Follow 📢 Offres d'emploi à Rabat ! 🇲🇦 🚨 Découvrez les dernières opportunités de recrutement dans la capitale du Maroc. 📌 Cyclad Ouvre plusieurs édite un mod informatique hybride. - Gojobs Recrutement cycladique plusieurs profils d'expérimentations informati... 👉 Découvrez les détails de l'offre et postulez dès maintenant : https://lnkd.in/e7dcwefY 💬 **Rejoignez la communauté GOJOBS :** 🌐 Espace Communauté : https://gojobs.ma/portal/ ",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T16:16:10.408Z"
+    },
+    {
+      "id": "post-020bd4f3d6b5",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Imane EL IMRANI",
+      "postedAgo": "1h",
+      "ageMinutes": 60,
+      "score": 40,
+      "matchedSkills": [
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [
+        "imane.elimrani@itelia.ma"
+      ],
+      "snippet": "Imane EL IMRANI • Following Senior Talent Acquisition Specialist +97k 📈 1h • 🔐 ITELIA recrute : Consultant(e) technique PKI / Cartes à puce – Scripting & Automatisation (H/F) CDI. 📍 Localisation : Rabat (le candidat doit impérativement être basé dans la région de Rabat) 📄 Contrat : CDI 🚀 Démarrage : ASAP Vous êtes passionné(e) par le scripting, l'automatisation et les environnements liés à la sécurité informatique ? Vous avez une expérience en PKI, ce",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T16:16:10.408Z"
+    },
+    {
+      "id": "post-b5b9abfcd9b0",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Alkhdma Maroc",
+      "postedAgo": "30m",
+      "ageMinutes": 30,
+      "score": 40,
+      "matchedSkills": [
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [],
+      "snippet": "Alkhdma Maroc • Following Alkhdma.com | Plateforme marocaine de recrutement privé & public | Solutions RH & Technologie 30m • 📢 Avis de Recrutement – Techniciens en Génie Civil et Informatique – Province de Boulemane, Almis Marmoucha (3 Postes) | مباراة توظيف تقنيين بإقليم بولمان https://lnkd.in/eFANyry3 🔹 Technicien de 4ème grade – Échelle 8 — 3 postes Spécialités : - Génie civil, travaux publics ou gros œuvre. - Informatique, développement informatique",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T15:46:25.174Z"
+    },
+    {
+      "id": "post-be511e3da986",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Gojobs",
+      "postedAgo": "32m",
+      "ageMinutes": 32,
+      "score": 40,
+      "matchedSkills": [
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [],
+      "snippet": "Gojobs.ma 32m • Follow 📢 Offres d'emploi à Rabat ! 🇲🇦 🚨 Découvrez les dernières opportunités de recrutement dans la capitale du Maroc. 📌 Cyclad Ouvre plusieurs édite un mod informatique hybride. - Gojobs Recrutement cycladique plusieurs profils d'expérimentations informati... 👉 Découvrez les détails de l'offre et postulez dès maintenant : https://lnkd.in/e7dcwefY 💬 **Rejoignez la communauté GOJOBS :** 🌐 Espace Communauté : https://gojobs.ma/portal/",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T15:46:25.175Z"
+    },
+    {
+      "id": "post-acbbc5d7fa2a",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Imane EL IMRANI",
+      "postedAgo": "41m",
+      "ageMinutes": 41,
+      "score": 40,
+      "matchedSkills": [
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [
+        "imane.elimrani@itelia.ma"
+      ],
+      "snippet": "Imane EL IMRANI • Following Senior Talent Acquisition Specialist +97k 📈 41m • 🔐 ITELIA recrute : Consultant(e) technique PKI / Cartes à puce – Scripting & Automatisation (H/F) CDI. 📍 Localisation : Rabat (le candidat doit impérativement être basé dans la région de Rabat) 📄 Contrat : CDI 🚀 Démarrage : ASAP Vous êtes passionné(e) par le scripting, l'automatisation et les environnements liés à la sécurité informatique ? Vous avez une expérience en PKI, c",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T15:46:25.175Z"
+    },
+    {
+      "id": "post-f777181f6104",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Recruteur LinkedIn",
+      "postedAgo": "1h",
+      "ageMinutes": 60,
+      "score": 40,
+      "matchedSkills": [
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [],
+      "snippet": "LINKOJOB FOR TALENT 1h • Follow ALTEN MAROC recrute un Software Architect – Automotive Embedded Systems. Vous avez une expérience confirmée en architecture logicielle automobile ? Rejoignez ALTEN MAROC et contribuez à des projets technologiques innovants dans l'embarqué. Ce qui est recherché : 🔹 Bac+5 en Systèmes Embarqués, Informatique ou équivalent 🔹 Expérience confirmée en Software Architecture Automotive 🔹 Embedded Software Development, AUTOSAR et A",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T15:46:25.175Z"
+    },
+    {
+      "id": "post-d92662335fd5",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Akkaz Wafae",
+      "postedAgo": "28m",
+      "ageMinutes": 28,
+      "score": 68,
+      "matchedSkills": [
+        "React / Node.js",
+        "Full-Stack / Software",
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [],
+      "snippet": "Akkaz Wafae • 3rd+ human resource specialist at elkhadma.ma 28m • Follow 📢 Capgemini recrute au Maroc ! Découvrez les opportunités à pourvoir 1️⃣ Architecte ServiceNow FSM 📍 Casablanca • 💼 CDI 👉 Postuler : https://lnkd.in/e6UJgwfR 2️⃣ Développeur Front-End React 📍 Casablanca • 💼 CDI 👉 Postuler : https://lnkd.in/ejw5ieWh 3️⃣ Développeur FrontEnd React 📍 Casablanca • 💼 CDI 👉 Postuler : https://lnkd.in/eYukybJB 📢 Vous connaissez quelqu'un qui pourr",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T12:28:22.108Z"
+    },
+    {
+      "id": "post-324bcd01a898",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Jean-",
+      "postedAgo": "33m",
+      "ageMinutes": 33,
+      "score": 40,
+      "matchedSkills": [
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [],
+      "snippet": "Jean-Marie ACORO • 3rd+ General Manager / DGM | COO | Director of Operations | Country Manager | Branch Director | Transformation & Operational Performance | Industry Construction - off site construction - Building Materials Industry | 33m • Edited • Connect #Hiring 🚨 MORE CANDIDATES, FEWER JOBS: WHO IS BLUFFING?🤔 I watched companies complain about talent shortages while freezing jobs. In construction, 61.7% still struggle to recruit. A costly paradox? \ud83d",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T12:28:22.108Z"
+    },
+    {
+      "id": "post-8b105c93a0b5",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Amine Rhazli",
+      "postedAgo": "34m",
+      "ageMinutes": 34,
+      "score": 40,
+      "matchedSkills": [
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [
+        "amine.rhazli@akkodis.com"
+      ],
+      "snippet": "Amine Rhazli • 2nd Consultant Senior en Acquisition de Talents 34m • Follow 📢 WE ARE HIRING | IT SUPPORT & INFRASTRUCTURE RÉSEAU (H/F) 📍 Localisation : Tanger, Maroc 💼 Contrat : CDI Dans le cadre du renforcement de notre équipe IT, nous recherchons un(e) Technicien(ne) IT Support & Infrastructure Réseau. 🎯 Vos principales missions : Assurer le support informatique . Installer, configurer et maintenir les équipements informatiques. Administrer et superv",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T12:28:22.108Z"
+    },
+    {
+      "id": "post-8e9649f66b59",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Jawad Lhichou",
+      "postedAgo": "56m",
+      "ageMinutes": 56,
+      "score": 40,
+      "matchedSkills": [
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [],
+      "snippet": "Jawad Lhichou • 3rd+ Directeur des Ressources Humaines 56m • Follow Responsable E-commerce (H/F) Contexte du recrutement Dans le cadre de sa stratégie de développement et de transformation digitale, Notre société souhaite accélérer le développement de son activité E-commerce, en repositionnant sa plateforme de vente en ligne conformément aux meilleurs standards de la grande distribution. Nous recherchons un profil disposant d’une solide maîtrise des techno",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T12:28:22.108Z"
+    },
+    {
+      "id": "post-c442a1b2a67d",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Jawad Lhichou",
+      "postedAgo": "26m",
+      "ageMinutes": 26,
+      "score": 40,
+      "matchedSkills": [
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [],
+      "snippet": "Jawad Lhichou • 3rd+ Directeur des Ressources Humaines 26m • Follow Responsable E-commerce (H/F) Contexte du recrutement Dans le cadre de sa stratégie de développement et de transformation digitale, Notre société souhaite accélérer le développement de son activité E-commerce, en repositionnant sa plateforme de vente en ligne conformément aux meilleurs standards de la grande distribution. Nous recherchons un profil disposant d’une solide maîtrise des techno",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T11:59:12.057Z"
+    },
+    {
+      "id": "post-99d37ab1d5bf",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Alkhdma Maroc",
+      "postedAgo": "44m",
+      "ageMinutes": 44,
+      "score": 40,
+      "matchedSkills": [
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [],
+      "snippet": "Alkhdma Maroc • Following Alkhdma.com | Plateforme marocaine de recrutement privé & public | Solutions RH & Technologie 44m • 📢 Avis de Recrutement – Médecins, Médecins Vétérinaires, Architectes et Techniciens – Province de Tiznit (11 Postes) | مباراة توظيف بإقليم تيزنيت https://lnkd.in/eNAXXR-T 🔹 Médecin vétérinaire premier grade – Échelle 11 — 1 poste Diplôme requis : Doctorat en médecine vétérinaire ou diplôme reconnu équivalent. 🔹 Médecin premier gr",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T11:59:12.057Z"
+    },
+    {
+      "id": "post-13ea53d4428b",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Gojobs",
+      "postedAgo": "45m",
+      "ageMinutes": 45,
+      "score": 40,
+      "matchedSkills": [
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [],
+      "snippet": "Gojobs.ma 45m • Follow 📢 Offres d'emploi à Rabat ! 🇲🇦 🚨 Découvrez les dernières opportunités de recrutement dans la capitale du Maroc. 📌 Al Barid Bank Ouvre Plusieurs affiche des stratégies à Rabat. - Gojobs Al Barid Bank recrute des Profils Plus en Informatique à Rabat pour u... 👉 Découvrez les détails de l'offre et postulez dès maintenant : https://lnkd.in/eijBdTBY 💬 **Rejoignez la communauté GOJOBS :** 🌐 Espace Communauté : https://gojobs.ma/por",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T11:59:12.057Z"
+    },
+    {
+      "id": "post-e1c1e5e1d765",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Recruteur LinkedIn",
+      "postedAgo": "1h",
+      "ageMinutes": 60,
+      "score": 92,
+      "matchedSkills": [
+        "Angular / TS",
         "Full-Stack / Software",
         "Cloud / DevOps / Docker",
         "Python / IA / Data",
         "IT / SI / QA / ERP",
         "Junior / Maroc"
       ],
+      "emails": [
+        "recrutement@synthese.ma"
+      ],
+      "snippet": "فرصة توظيف 1h • OFFRE DE STAGE PRÉ-EMBAUCHE Développeur(se) Full Stack .NET / Angular Lieu : Maarif,Casablanca Type de contrat : Stage pré-embauche Disponibilité : Immédiate ou à convenir À propos du poste : Dans le cadre du développement et de l'évolution de nos solutions informatiques, nous recherchons un(e) stagiaire Développeur(se) Full Stack .NET / Angular, motivé(e), sérieux(se) et passionné(e) par les nouvelles technologies. Nous recherchons un prof",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T11:59:12.057Z"
+    },
+    {
+      "id": "post-2af14676d8dd",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Rawnaq A",
+      "postedAgo": "1h",
+      "ageMinutes": 60,
+      "score": 52,
+      "matchedSkills": [
+        "Cloud / DevOps / Docker",
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [
+        "recrutement@strivio.ma"
+      ],
+      "snippet": "Rawnaq A • Following 21k+ | Talent Acquisition Manager @Strivio Tech | Cybersécurité, Cloud & Transformation digitale 1h • ⚙️ NOUS RECRUTONS — Ingénieur Modern Workplace – Microsoft 365 / Intune Strivio Tech recherche un(e) Ingénieur Modern Workplace pour concevoir, déployer et sécuriser les environnements de travail Microsoft 365 de ses clients. 🎯 Vos principales missions → Administrer et faire évoluer les tenants Microsoft 365 (Exchange Online, Teams, S",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T11:59:12.057Z"
+    },
+    {
+      "id": "post-31ef302ff4b5",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Ana",
+      "postedAgo": "1h",
+      "ageMinutes": 60,
+      "score": 84,
+      "matchedSkills": [
+        "Java / Spring Boot",
+        "Angular / TS",
+        "Full-Stack / Software",
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
       "emails": [],
-      "snippet": "Akram BenlyazidiHassani • You Ingénieur d’État IT Junior (EMSI) | Full-Stack Java / Spring Boot, Angular, React & TypeScript | Cloud, Docker & CI/CD | Ex-OCP 1d • Est-ce que les juniors ont encore leur place ? Est-ce que le secteur informatique est mort ? On lit ça partout sur LinkedIn en ce moment. Au lieu de débattre à l'instinct, j’ai audité 336 offres IT publiées au Maroc sur 59 jours (13 oct. – 11 déc. 2026, sur LinkedIn, Dreamjob.ma, MarocEmploi et R",
-      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20devops%20cloud%20data%20maroc&sortBy=%22date_posted%22",
-      "scrapedAt": "2026-12-15T21:50:36.477Z"
+      "snippet": "AnaJob 1h • Follow 🚨 OFFRE D’EMPLOI | DEVOTEAM MAROC RECRUTE UN DÉVELOPPEUR FULLSTACK JAVA / ANGULAR Vous êtes passionné(e) par le développement logiciel et souhaitez rejoindre un environnement technologique stimulant ? Devoteam Maroc recrute un(e) Développeur(se) Fullstack Java / Angular en CDI. 🏢 Entreprise : Devoteam Maroc 💼 Poste : Développeur Fullstack Java / Angular 📍 Lieu : Salé Marina ou Casablanca Finance City (CFC) 📄 Contrat : CDI 🕒 Organis",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T11:59:12.058Z"
+    },
+    {
+      "id": "post-7ed6697ca6ac",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Recruteur LinkedIn",
+      "postedAgo": "22m",
+      "ageMinutes": 22,
+      "score": 92,
+      "matchedSkills": [
+        "Angular / TS",
+        "Full-Stack / Software",
+        "Cloud / DevOps / Docker",
+        "Python / IA / Data",
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [
+        "recrutement@synthese.ma"
+      ],
+      "snippet": "فرصة توظيف 22m • OFFRE DE STAGE PRÉ-EMBAUCHE Développeur(se) Full Stack .NET / Angular Lieu : Maarif,Casablanca Type de contrat : Stage pré-embauche Disponibilité : Immédiate ou à convenir À propos du poste : Dans le cadre du développement et de l'évolution de nos solutions informatiques, nous recherchons un(e) stagiaire Développeur(se) Full Stack .NET / Angular, motivé(e), sérieux(se) et passionné(e) par les nouvelles technologies. Nous recherchons un pro",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T10:55:27.253Z"
+    },
+    {
+      "id": "post-2b28ad7db4d0",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Rawnaq A",
+      "postedAgo": "34m",
+      "ageMinutes": 34,
+      "score": 52,
+      "matchedSkills": [
+        "Cloud / DevOps / Docker",
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [
+        "recrutement@strivio.ma"
+      ],
+      "snippet": "Rawnaq A • Following 21k+ | Talent Acquisition Manager @Strivio Tech | Cybersécurité, Cloud & Transformation digitale 34m • ⚙️ NOUS RECRUTONS — Ingénieur Modern Workplace – Microsoft 365 / Intune Strivio Tech recherche un(e) Ingénieur Modern Workplace pour concevoir, déployer et sécuriser les environnements de travail Microsoft 365 de ses clients. 🎯 Vos principales missions → Administrer et faire évoluer les tenants Microsoft 365 (Exchange Online, Teams, ",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T10:55:27.254Z"
+    },
+    {
+      "id": "post-1070ab0b9696",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Ana",
+      "postedAgo": "54m",
+      "ageMinutes": 54,
+      "score": 84,
+      "matchedSkills": [
+        "Java / Spring Boot",
+        "Angular / TS",
+        "Full-Stack / Software",
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [],
+      "snippet": "AnaJob 54m • Follow 🚨 OFFRE D’EMPLOI | DEVOTEAM MAROC RECRUTE UN DÉVELOPPEUR FULLSTACK JAVA / ANGULAR Vous êtes passionné(e) par le développement logiciel et souhaitez rejoindre un environnement technologique stimulant ? Devoteam Maroc recrute un(e) Développeur(se) Fullstack Java / Angular en CDI. 🏢 Entreprise : Devoteam Maroc 💼 Poste : Développeur Fullstack Java / Angular 📍 Lieu : Salé Marina ou Casablanca Finance City (CFC) 📄 Contrat : CDI 🕒 Organi",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T10:55:27.254Z"
+    },
+    {
+      "id": "post-fc74da180804",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Espace Emploi",
+      "postedAgo": "1h",
+      "ageMinutes": 60,
+      "score": 68,
+      "matchedSkills": [
+        "React / Node.js",
+        "Full-Stack / Software",
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [],
+      "snippet": "Espace Emploi 1h • Follow 📌 Emploi : Informatique au Maroc Dans le développement logiciel, il faut encore démontrer la qualité du code et la compréhension des besoins. Postes recensés dans le dossier : ▪ Technicien support helpdesk ▪ Administrateur d’applications – support RUN ▪ Développeur(se) Full Stack React / Node.js Junior ▪ Technicien support informatique N2 ▪ Assistant(e) Technique FTTH ▪ Technicien(ne) Support IT N1/N2 📝 Offres et candidatures : ",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T10:55:27.254Z"
+    },
+    {
+      "id": "post-2bd36799e3a9",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Le Réseau de l'Emploi",
+      "postedAgo": "1h",
+      "ageMinutes": 60,
+      "score": 68,
+      "matchedSkills": [
+        "React / Node.js",
+        "Full-Stack / Software",
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [],
+      "snippet": "Le Réseau de l'Emploi 1h • Follow 📌 Emploi : Informatique au Maroc Dans le développement logiciel, il faut encore démontrer la qualité du code et la compréhension des besoins. Postes recensés dans le dossier : ▪ Technicien support helpdesk ▪ Administrateur d’applications – support RUN ▪ Développeur(se) Full Stack React / Node.js Junior ▪ Technicien support informatique N2 ▪ Assistant(e) Technique FTTH ▪ Technicien(ne) Support IT N1/N2 📝 Offres et candida",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T10:55:27.254Z"
+    },
+    {
+      "id": "post-336cd91c66b9",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Espace Emploi",
+      "postedAgo": "36m",
+      "ageMinutes": 36,
+      "score": 68,
+      "matchedSkills": [
+        "React / Node.js",
+        "Full-Stack / Software",
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [],
+      "snippet": "Espace Emploi 36m • Follow 📌 Emploi : Informatique au Maroc Dans le développement logiciel, il faut encore démontrer la qualité du code et la compréhension des besoins. Postes recensés dans le dossier : ▪ Technicien support helpdesk ▪ Administrateur d’applications – support RUN ▪ Développeur(se) Full Stack React / Node.js Junior ▪ Technicien support informatique N2 ▪ Assistant(e) Technique FTTH ▪ Technicien(ne) Support IT N1/N2 📝 Offres et candidatures :",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T10:20:10.063Z"
+    },
+    {
+      "id": "post-16013c00f787",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Le Réseau de l'Emploi",
+      "postedAgo": "42m",
+      "ageMinutes": 42,
+      "score": 68,
+      "matchedSkills": [
+        "React / Node.js",
+        "Full-Stack / Software",
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [],
+      "snippet": "Le Réseau de l'Emploi 42m • Follow 📌 Emploi : Informatique au Maroc Dans le développement logiciel, il faut encore démontrer la qualité du code et la compréhension des besoins. Postes recensés dans le dossier : ▪ Technicien support helpdesk ▪ Administrateur d’applications – support RUN ▪ Développeur(se) Full Stack React / Node.js Junior ▪ Technicien support informatique N2 ▪ Assistant(e) Technique FTTH ▪ Technicien(ne) Support IT N1/N2 📝 Offres et candid",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T10:20:10.064Z"
+    },
+    {
+      "id": "post-2ee514f96259",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Alkhdma Maroc",
+      "postedAgo": "51m",
+      "ageMinutes": 51,
+      "score": 40,
+      "matchedSkills": [
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [],
+      "snippet": "Alkhdma Maroc • Following Alkhdma.com | Plateforme marocaine de recrutement privé & public | Solutions RH & Technologie 51m • 📢 Opportunités de carrière : Coordinateur QHSE et PMO DSI – AZURA GROUP – Inchaden, Agadir (2 Postes) https://lnkd.in/eUueq3Ne 🔹 Coordinateur QHSE – H/F — 1 poste Spécialités : QHSE, management de la qualité, environnement, gestion des déchets et prévention des risques professionnels. 🔹 PMO DSI – Pilotage et gestion SI – H/F — 1 ",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T10:20:10.064Z"
+    },
+    {
+      "id": "post-d2a75f7ff6e5",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Alkhdma IT Solutions",
+      "postedAgo": "52m",
+      "ageMinutes": 52,
+      "score": 40,
+      "matchedSkills": [
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [],
+      "snippet": "Alkhdma IT Solutions 52m • Follow 📢 Opportunités de carrière : Coordinateur QHSE et PMO DSI – AZURA GROUP – Inchaden, Agadir (2 Postes) https://lnkd.in/emsh9sZ9 🔹 Coordinateur QHSE – H/F — 1 poste Spécialités : QHSE, management de la qualité, environnement, gestion des déchets et prévention des risques professionnels. 🔹 PMO DSI – Pilotage et gestion SI – H/F — 1 poste Spécialités : Pilotage budgétaire CAPEX/OPEX, contrôle de gestion, management des SI, ",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T10:20:10.064Z"
+    },
+    {
+      "id": "post-46a9aeeee0d7",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Fatima-ezzahra el faraj",
+      "postedAgo": "56m",
+      "ageMinutes": 56,
+      "score": 40,
+      "matchedSkills": [
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [
+        "fej@cyclad.ma"
+      ],
+      "snippet": "Fatima-ezzahra el faraj • Following 🔥 HR Delivery Coordinator / IT Talent Acquisition Expert 🚀 | Matching Digital Talents 💻 with Global Opportunities 🌍 @ Cyclad 56m • 🚀 CYCLAD MAROC RECRUTE | Analystes d’Exploitation N1 (H/F) Dans le cadre du renforcement de nos équipes, nous recherchons 2 Analystes d’Exploitation N1 pour une mission freelance de longue durée, basée à Rabat en mode hybride. 🎯 Vos principales missions : Assurer la supervision et le mo",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T10:20:10.064Z"
+    },
+    {
+      "id": "post-9afcb302441f",
+      "source": "LinkedIn Posts (≤ 60 min)",
+      "author": "Alkhdma Maroc",
+      "postedAgo": "22m",
+      "ageMinutes": 22,
+      "score": 52,
+      "matchedSkills": [
+        "Python / IA / Data",
+        "IT / SI / QA / ERP",
+        "Junior / Maroc"
+      ],
+      "emails": [],
+      "snippet": "Alkhdma Maroc • Following Alkhdma.com | Plateforme marocaine de recrutement privé & public | Solutions RH & Technologie 22m • 📢 Stages PFE en Génie Industriel, Informatique, Finance, Maintenance, Logistique, Supply Chain, Achats, Qualité et Ingénierie Automobile – Renault Tanger Exploit (14 Postes) https://lnkd.in/e-Rifzcz 🔹 Stagiaire — 1 poste Spécialités : Génie Industriel / Informatique. 🔹 Stagiaire PFE — 1 poste Spécialités : Comptabilité / Finance ",
+      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
+      "scrapedAt": "2026-12-18T09:45:52.341Z"
     },
     {
       "id": "post-f4222b221fa8",
@@ -84,22 +630,6 @@
       "scrapedAt": "2026-12-15T21:49:12.621Z"
     },
     {
-      "id": "post-1c11304882b1",
-      "source": "Fil Actualité (≤ 2880 min)",
-      "author": "Maryem Aarab",
-      "postedAgo": "2h",
-      "ageMinutes": 120,
-      "score": 42,
-      "matchedSkills": [
-        "Python / IA / Data",
-        "Junior / Maroc"
-      ],
-      "emails": [],
-      "snippet": "Maryem Aarab • Following Helping software & AI engineers find top US tech roles | NextJoby.com | 90K+ Community 2h • 🚀 Senior Hydrology & Hydraulic Modeling Engineer | RIZZO International, Inc. | Pittsburgh, PA 🇺🇸 This position is perfect for an accomplished engineer with substantial expertise in hydrology and hydraulic modeling. The role offers a unique opportunity to lead technical initiatives in sophisticated water infrastructure projects. RIZZO Inte",
-      "url": "https://www.linkedin.com/feed/?sortBy=CHRONOLOGICAL",
-      "scrapedAt": "2026-12-15T21:49:12.621Z"
-    },
-    {
       "id": "post-9e187d485fa5",
       "source": "Fil Actualité (≤ 2880 min) · Réaction",
       "author": "Amal LASRI loves this",
@@ -135,59 +665,6 @@
       "scrapedAt": "2026-12-15T21:49:12.622Z"
     },
     {
-      "id": "post-a2cbc81012ea",
-      "source": "Fil Actualité (≤ 2880 min)",
-      "author": "Recruteur LinkedIn",
-      "postedAgo": "3h",
-      "ageMinutes": 180,
-      "score": 40,
-      "matchedSkills": [
-        "IT / SI / QA / ERP",
-        "Junior / Maroc"
-      ],
-      "emails": [
-        "isabiq@simec.ma"
-      ],
-      "snippet": "فرصة توظيف 3h • Bonjour Nous recrutons le profil suivant : - Gestionnaire de Stock – Semi-Finis & Produits Finis (H/F). - Mission Garantir la fiabilité, la disponibilité et l’optimisation des stocks SF/PF, en assurant la cohérence entre les flux physiques et les données enregistrées dans l’ERP/WMS. - Principales responsabilités : Piloter et suivre quotidiennement les niveaux de stock SF/PF. Garantir la cohérence entre stock physique, WMS et ERP. Analyser l",
-      "url": "https://www.linkedin.com/feed/?sortBy=CHRONOLOGICAL",
-      "scrapedAt": "2026-12-15T21:49:12.622Z"
-    },
-    {
-      "id": "post-f91e1fdd378a",
-      "source": "Fil Actualité (≤ 2880 min)",
-      "author": "Ihssane LOURINI",
-      "postedAgo": "3h",
-      "ageMinutes": 180,
-      "score": 54,
-      "matchedSkills": [
-        "Full-Stack / Software",
-        "IT / SI / QA / ERP",
-        "Junior / Maroc"
-      ],
-      "emails": [],
-      "snippet": "Ihssane LOURINI • Following Acquisition de talents at NextData group | Commercial Analysis, New Business Development 3h • Chez NEXTDATA (client confidentiel), nous recherchons un(e) Ingénieur Études Solutions Fibre (H/F) ! NEXTDATA recrute, pour l'un de ses clients (Rabat), un(e) Ingénieur Études Solutions Fibre. ✅ Profil recherché 🌟 Pourquoi postuler via NEXTDATA 📩 Postulez maintenant : envoyez votre CV via ce formulaire, notre équipe vous recontacte ra",
-      "url": "https://www.linkedin.com/feed/?sortBy=CHRONOLOGICAL",
-      "scrapedAt": "2026-12-15T21:49:12.622Z"
-    },
-    {
-      "id": "post-eaeb5be68bf4",
-      "source": "Fil Actualité (≤ 2880 min)",
-      "author": "Asmaa AL BARAKA",
-      "postedAgo": "3h",
-      "ageMinutes": 180,
-      "score": 40,
-      "matchedSkills": [
-        "IT / SI / QA / ERP",
-        "Junior / Maroc"
-      ],
-      "emails": [
-        "asma.albaraka@skylark.ma"
-      ],
-      "snippet": "Asmaa AL BARAKA • Following 👩🏻‍💻Talent Acquisition Specialist IT / Headhunter 🔍 - 🎯 at SKYLARK SERVICES 3h • 🚀 SKYLARK SERVICES recrute | Consultant AMOA / Business Analyst Dans le cadre d'un projet stratégique auprès d'un grand compte, nous recherchons des Consultants AMOA / Business Analysts, de niveau Confirmé ou Senior. 🎯 Compétences recherchées : 🔹 Recueil, analyse et formalisation des besoins métiers 🔹 Animation des ateliers fonctionnels 🔹 ",
-      "url": "https://www.linkedin.com/feed/?sortBy=CHRONOLOGICAL",
-      "scrapedAt": "2026-12-15T21:49:12.622Z"
-    },
-    {
       "id": "post-fb47c8a49ca1",
       "source": "Fil Actualité (≤ 2880 min) · Réaction",
       "author": "Soufiane Asrih likes this",
@@ -205,41 +682,6 @@
       "snippet": "Soufiane Asrih likes this Manuela Génova • 3rd+ 🚀 Helping startups hire top IT, Marketing & Sales talent across LATAM & USA | Startup Consultant | People & AI Transformation 3h • Follow 🚀 We’re hiring! Senior Python Backend Engineer Key Requirements: ✅ Strong experience with Python (Django or FastAPI) ✅ Hands-on experience with AWS (Lambda, DynamoDB, managed services) ✅ Experience designing and developing gRPC-based microservices ✅ Strong background in B",
       "url": "https://www.linkedin.com/feed/?sortBy=CHRONOLOGICAL",
       "scrapedAt": "2026-12-15T21:49:12.623Z"
-    },
-    {
-      "id": "post-0abfd68d253d",
-      "source": "Fil Actualité (≤ 2880 min)",
-      "author": "Recruteur LinkedIn",
-      "postedAgo": "3h",
-      "ageMinutes": 180,
-      "score": 40,
-      "matchedSkills": [
-        "IT / SI / QA / ERP",
-        "Junior / Maroc"
-      ],
-      "emails": [
-        "contact@transexpresstadlaoui.ma"
-      ],
-      "snippet": "فرصة توظيف 3h • 📢 OFFRE D’EMPLOI | ASSISTANT(E) ACHATS & LOGISTIQUE Trans Express Tadlaoui recrute ! Dans le cadre du développement de nos activités, nous recherchons un(e) Assistant(e) Achats & Logistique pour assurer le suivi des besoins liés à notre flotte de véhicules et coordonner les opérations d'achat et d'intervention. 🔹 Missions principales : Assurer la saisie des demandes d'achat et d'intervention sur le système informatique. Gérer les demandes",
-      "url": "https://www.linkedin.com/feed/?sortBy=CHRONOLOGICAL",
-      "scrapedAt": "2026-12-15T21:49:12.624Z"
-    },
-    {
-      "id": "post-6dc53f6cddd8",
-      "source": "Fil Actualité (≤ 2880 min)",
-      "author": "Jihane Bennani",
-      "postedAgo": "3h",
-      "ageMinutes": 180,
-      "score": 52,
-      "matchedSkills": [
-        "Cloud / DevOps / Docker",
-        "IT / SI / QA / ERP",
-        "Junior / Maroc"
-      ],
-      "emails": [],
-      "snippet": "Jihane Bennani • Following Besoin d’un Consultant IT? Je trouve le bon talent pour votre projet Tech 🚀💻” View my services 3h • 🚀 MISSION FREELANCE | Expert Virtualisation VDI – VMware Horizon / Citrix (H/F) | Casablanca – Hybride Nous recherchons un Expert Virtualisation VDI (VMware Horizon / Citrix) pour accompagner le Product Owner et le Tech Lead dans la définition, la mise en œuvre, l'exploitation et l'amélioration continue des solutions Winrai et A",
-      "url": "https://www.linkedin.com/feed/?sortBy=CHRONOLOGICAL",
-      "scrapedAt": "2026-12-15T21:49:12.624Z"
     },
     {
       "id": "post-86704d189127",
@@ -276,110 +718,6 @@
       "scrapedAt": "2026-12-15T21:49:12.625Z"
     },
     {
-      "id": "post-5103f26d1729",
-      "source": "LinkedIn Posts (≤ 2880 min)",
-      "author": "Jordan Picoulet",
-      "postedAgo": "5h",
-      "ageMinutes": 300,
-      "score": 42,
-      "matchedSkills": [
-        "Python / IA / Data",
-        "Junior / Maroc"
-      ],
-      "emails": [],
-      "snippet": "Jordan Picoulet • 2nd Senior, Talent Acquisition Business Partnering Forterro 5h • Follow 🚀 We're hiring in Casablanca! | Product Data Engineer 🇲🇦 🏗️ Do you have experience in windows, doors, façades, aluminium or PVC systems? What if you could take your technical expertise into the digital world? 💻 At Forterro, we're looking for Product Data Engineers to join our team in Casablanca! ✅ Experience in aluminium/PVC systems, fabrication or manufacturing?",
-      "url": "https://www.linkedin.com/search/results/content/?keywords=hiring%20developer%20morocco&sortBy=%22date_posted%22",
-      "scrapedAt": "2026-12-15T21:49:25.750Z"
-    },
-    {
-      "id": "post-1c1949bf2553",
-      "source": "LinkedIn Posts (≤ 2880 min)",
-      "author": "Recruteur LinkedIn",
-      "postedAgo": "11h",
-      "ageMinutes": 660,
-      "score": 42,
-      "matchedSkills": [
-        "Python / IA / Data",
-        "Junior / Maroc"
-      ],
-      "emails": [],
-      "snippet": "ARRA-ENGINEERING 11h • Follow 🔔We are #hiring : Senior Oracle JD Edwards Developer We are looking for a Senior Oracle JD #Edwards Developer based in Morocco, with 10+ years of professional experience. 🔹 Required Skills: Strong expertise in Oracle JD Edwards (JDE). Solid knowledge of Oracle Database. Excellent command of SQL. Strong technical and problem-solving skills. 📩 Apply now Please send your CV and mention the job reference \"REF2026225_JDE\" in the",
-      "url": "https://www.linkedin.com/search/results/content/?keywords=hiring%20developer%20morocco&sortBy=%22date_posted%22",
-      "scrapedAt": "2026-12-15T21:49:25.750Z"
-    },
-    {
-      "id": "post-750e3cec4246",
-      "source": "LinkedIn Posts (≤ 2880 min)",
-      "author": "Surya P",
-      "postedAgo": "1d",
-      "ageMinutes": 1440,
-      "score": 84,
-      "matchedSkills": [
-        "Java / Spring Boot",
-        "Full-Stack / Software",
-        "Cloud / DevOps / Docker",
-        "Python / IA / Data",
-        "Junior / Maroc"
-      ],
-      "emails": [],
-      "snippet": "Surya P. • 3rd+ Job Alerts & Career Opportunities | Helping Job Seekers Discover Their Next Role | Building Careerya 1d • Follow Lead Expert @SocieteGenerale @Bangalore, India – Apply: https://lnkd.in/ehwne2j3 Senior Software Engineer (App-Framework) @Databricks @Bengaluru, India – Apply: https://lnkd.in/epDRhSGV Head of Government Affairs, Levant, Jordan @VISA @JO - Amman, Jordan – Apply: https://lnkd.in/e5VFyVjc Fullstack Java Developer @SocieteGenerale ",
-      "url": "https://www.linkedin.com/search/results/content/?keywords=hiring%20developer%20morocco&sortBy=%22date_posted%22",
-      "scrapedAt": "2026-12-15T21:49:25.750Z"
-    },
-    {
-      "id": "post-661a99a665aa",
-      "source": "LinkedIn Posts (≤ 2880 min)",
-      "author": "Adam Mourad",
-      "postedAgo": "1d",
-      "ageMinutes": 1440,
-      "score": 42,
-      "matchedSkills": [
-        "Python / IA / Data",
-        "Junior / Maroc"
-      ],
-      "emails": [],
-      "snippet": "Adam Mourad • 3rd+ Chief Executive Officer at iSell AI 1d • Follow ‼️ HIRING: BUSINESS DEVELOPMENT MANAGERS ‼️ Morocco 🇲🇦 | UAE 🇦🇪 iSell AI is expanding, and we're looking for ambitious, commercially driven professionals to join our team as Business Development Managers. We are an AI-powered creative production company helping premium brands, luxury businesses and real estate developers elevate their marketing through high-end cinematic content and nex",
-      "url": "https://www.linkedin.com/search/results/content/?keywords=hiring%20developer%20morocco&sortBy=%22date_posted%22",
-      "scrapedAt": "2026-12-15T21:49:25.751Z"
-    },
-    {
-      "id": "post-21e8312e9ac4",
-      "source": "LinkedIn Posts (≤ 2880 min)",
-      "author": "Mohammad Shahid",
-      "postedAgo": "2d",
-      "ageMinutes": 2880,
-      "score": 56,
-      "matchedSkills": [
-        "Java / Spring Boot",
-        "IT / SI / QA / ERP",
-        "Junior / Maroc"
-      ],
-      "emails": [
-        "syed.nemathullah@royalcyber.com"
-      ],
-      "snippet": "Mohammad Shahid 🇦🇪 • 3rd+ Cyber Security Specialist (CISSP & CCIE-SEC) 2d • Follow Hiring Arabic Native Speaker for Sr. Java Backend Developer. Email- syed.nemathullah@royalcyber.com Location: Remote / Any Gulf Region. Domain: Banking Must. Technical Skills: 1- Java 21 2- API Security 3- Kafka 4- Microservices 5- Spring Boot #EGYPT #JORDAN #LEBANON #SYRIA #MOROCCO #TUNISIA #ALGERIA #ARAB #ARABIC … more 50 3 2 ​",
-      "url": "https://www.linkedin.com/search/results/content/?keywords=hiring%20developer%20morocco&sortBy=%22date_posted%22",
-      "scrapedAt": "2026-12-15T21:49:25.751Z"
-    },
-    {
-      "id": "post-496c923c422c",
-      "source": "LinkedIn Posts (≤ 2880 min)",
-      "author": "Recruteur LinkedIn",
-      "postedAgo": "2d",
-      "ageMinutes": 2880,
-      "score": 66,
-      "matchedSkills": [
-        "Full-Stack / Software",
-        "Python / IA / Data",
-        "IT / SI / QA / ERP",
-        "Junior / Maroc"
-      ],
-      "emails": [],
-      "snippet": "MENA AI 2d • Follow A tourism developer in Egypt is building its own AI lab and looking for someone who knows when to use AI and when it's not needed. Orascom Development is hiring a Digital Transformation Manager for its AI Lab in El Gouna, Hurghada. The lab will have up to 10 people, focusing on improving operations across the company's hotels, real estate, customer service, and other departments. Other opportunities this week: Data Engineer, Fintech · O",
-      "url": "https://www.linkedin.com/search/results/content/?keywords=hiring%20developer%20morocco&sortBy=%22date_posted%22",
-      "scrapedAt": "2026-12-15T21:49:25.751Z"
-    },
-    {
       "id": "post-967bd71d8839",
       "source": "LinkedIn Posts (≤ 2880 min)",
       "author": "Lyzy",
@@ -396,23 +734,6 @@
       "snippet": "Lyzy.io 1h • Follow A2MAC1 recrute un Quality Engineer (DevOps / Fullstack) à Casablanca. L'entreprise, acteur mondial du benchmarking et de l'analyse de données dans l'automobile, cherche un profil confirmé pour fiabiliser ses pipelines de tests GitLab CI, diagnostiquer les tests instables et faire évoluer ses suites Playwright. Détails de l'offre : https://lnkd.in/eSzFGQ3z #Emploi #Recrutement #Casablanca #Maroc #Informatique … more Show translation ​ ​ ",
       "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
       "scrapedAt": "2026-12-15T21:37:50.466Z"
-    },
-    {
-      "id": "post-dddacc182f83",
-      "source": "LinkedIn Posts (≤ 2880 min)",
-      "author": "Akkaz Wafae",
-      "postedAgo": "3h",
-      "ageMinutes": 180,
-      "score": 52,
-      "matchedSkills": [
-        "Cloud / DevOps / Docker",
-        "IT / SI / QA / ERP",
-        "Junior / Maroc"
-      ],
-      "emails": [],
-      "snippet": "Akkaz Wafae • 3rd+ human resource specialist at elkhadma.ma 3h • Follow 📢 DXC - CDG recrute au Maroc ! Découvrez les opportunités à pourvoir 1️⃣ Security / Network Technical Lead H/F 📍 Rabat • 💼 CDI 👉 Postuler : https://lnkd.in/e2n8fCtz 2️⃣ Intégrateur Solutions IT H/F 📍 Rabat • 💼 CDI 👉 Postuler : https://lnkd.in/e4HNHD3m 3️⃣ Senior DevOps Engineer 📍 Rabat • 💼 CDI 👉 Postuler : https://lnkd.in/eZSBfs9v 4️⃣ Dévelppeur/Intégrateur Dynatrace 📍 Rabat",
-      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
-      "scrapedAt": "2026-12-15T21:37:50.470Z"
     },
     {
       "id": "post-8de5a8ad5b31",
@@ -1390,25 +1711,6 @@
       "snippet": "Joblia Maroc • 2nd Offres d’emploi au Maroc | Emploi, carrière, recrutement 55m • Follow 💻 Recrutement : 8 Profils en CDI et Stage chez Sobrus (Témara) Sobrus recrute 8 profils (sur site) à Témara dans la tech, le marketing, la relation client et le support, et reçoit les CV spontanés. 🎯 Postes à pourvoir : - Tech : Head of Data · QA Lead · Ingénieur Infrastructure et DevOps. - Marketing et clients : Community Manager · Customer Success Advisor. - Suppor",
       "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
       "scrapedAt": "2026-12-14T10:17:51.900Z"
-    },
-    {
-      "id": "post-2af14676d8dd",
-      "source": "LinkedIn Posts (≤ 60 min)",
-      "author": "Rawnaq A",
-      "postedAgo": "1h",
-      "ageMinutes": 60,
-      "score": 52,
-      "matchedSkills": [
-        "Cloud / DevOps / Docker",
-        "IT / SI / QA / ERP",
-        "Junior / Maroc"
-      ],
-      "emails": [
-        "recrutement@strivio.ma"
-      ],
-      "snippet": "Rawnaq A • Following 21k+ | Talent Acquisition Manager @Strivio Tech | Cybersécurité, Cloud & Transformation digitale 1h • ⚙️ NOUS RECRUTONS — Product Owner Strivio Tech recherche un(e) Product Owner pour porter la vision produit de ses clients et maximiser la valeur livrée par les équipes de développement. 🎯 Vos principales missions → Définir la vision produit avec les métiers et les parties prenantes → Construire, prioriser et maintenir le backlog produ",
-      "url": "https://www.linkedin.com/search/results/content/?keywords=recrutement%20informatique%20maroc&sortBy=%22date_posted%22",
-      "scrapedAt": "2026-12-14T10:17:51.901Z"
     },
     {
       "id": "post-b439e75d23ff",

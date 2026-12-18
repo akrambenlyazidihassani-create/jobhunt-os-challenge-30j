@@ -863,11 +863,57 @@
               <div style="font-size:11px;color:var(--cyan);margin-top:4px;font-weight:700;">OBJECTIF 50/50 ATTEINT EN 1 JOURNÉE</div>
             </div>` }
         ]
+      },
+      {
+        day: "JOUR 8/30", date: "18 déc. 2026", title: "2ᵉ Sprint 50/50 · Pivot Anti-Quota & 189 Postulé",
+        apps: 189, cvs: 233,
+        why: [
+          { t: "2ᵉ Défi 50/50 Atteint Malgré le Quota LinkedIn", what: "27 soumissions LinkedIn Easy Apply + 7 ReKrute IT, puis quand LinkedIn a bloqué au quota journalier (« Easy Apply limit »), pivot immédiat vers 14 emails directs Dreamjob.ma + 2 emails LinkedIn Feed.", why: "Ne jamais dépendre d'un seul canal : quand un portail plafonne, basculer automatiquement sur la candidature directe par email." },
+          { t: "233 CV PDF 1 Page Tailorisés (1pt Blanche)", what: "Chaque offre (Sofrecom, Devoteam, DXC, Capgemini, CGI, Accenture, Infotel, HPS, Royal Air Maroc, BCP) a reçu son PDF 1 page unique avec l'annonce complète en 1pt blanche.", why: "Garantir un matching ATS maximal tout en gardant un CV humain ultra-lisible en 1 page." },
+          { t: "Tests & Suivi Gmail (Capgemini 4K + SQLI)", what: "Surveillance active Gmail : détection du test 4K Capgemini (ServiceNow CSA) et des confirmations SmartRecruiters SQLI.", why: "Transformer le volume de candidatures en entretiens concrets sans rater aucune relance." }
+        ],
+        scenes: [
+          { tc: "0:00–0:04", dur: 4, tag: "HOOK · QUOTA LINKEDIN BLOQUÉ", sfx: "boom", sfxLbl: "💥 BASS DROP", shot: "Face cam + alerte quota", move: "Zoom punch + shake", purpose: "Hook tension dramatique",
+            fr: "Jour 8 : à 27 candidatures, LINKEDIN m'a bloqué avec son quota Easy Apply… voici comment j'ai quand même bouclé 50/50 aujourd'hui !",
+            mix: "Jour 8 : f 27 candidatures, LINKEDIN bloka l'Easy Apply limit… chouf kifach kemmelt 50/50 lyoum !",
+            visual: () => `<div class="anim-pop" style="text-align:center;">
+              <div class="v-big" style="color:var(--lime);">50 / 50</div>
+              <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:10px;">
+                <span class="v-badge" style="background:var(--yellow);">189 POSTULÉ TOTAL</span>
+                <span class="v-badge" style="background:var(--cyan);">233 PDF 1PT</span>
+                <span class="v-badge" style="background:var(--pink);color:#fff;">PIVOT EMAIL DIRECT</span>
+              </div>
+            </div>` },
+          { tc: "0:04–0:18", dur: 14, tag: "VAGUES LINKEDIN + REKRUTE (34)", sfx: "ding", sfxLbl: "💰 DING", shot: "Split LinkedIn + ReKrute", move: "Cut rapide 120 BPM", purpose: "Montrer la diversité IT",
+            fr: "Première salve : 27 LinkedIn Easy Apply et 7 ReKrute chez SOFRECOM, DEVOTEAM, DXC, CAPGEMINI, ROYAL AIR MAROC, BCP et WAFA ASSURANCE !",
+            mix: "Salve lewla : 27 LinkedIn Easy Apply w 7 ReKrute 3end SOFRECOM, DEVOTEAM, DXC, CAPGEMINI, ROYAL AIR MAROC, BCP w WAFA ASSURANCE !",
+            visual: () => `<div class="anim-pop" style="display:flex;flex-direction:column;gap:6px;">
+              <div class="v-card" style="border-color:var(--cyan);"><strong style="color:var(--cyan);">LINKEDIN EASY APPLY (+27)</strong><div style="font-size:11px;margin-top:3px;">Sofrecom · Devoteam · DXC · RAM · BCP · Capgemini · Inetum</div></div>
+              <div class="v-card" style="border-color:var(--pink);"><strong style="color:var(--pink);">REKRUTE IT (+7)</strong><div style="font-size:11px;margin-top:3px;">Tech Lead Forgerock · Architecte Cloud AWS · DevSecOps</div></div>
+            </div>` },
+          { tc: "0:18–0:36", dur: 18, tag: "PIVOT GMAIL CLI + DREAMJOB (16)", sfx: "whoosh", sfxLbl: "⚡ WHOOSH", shot: "Screencast Terminal + Gmail", move: "Split code + PDF", purpose: "Preuve de contournement intelligent",
+            fr: "Dès le blocage LinkedIn, l'agent a scanné DREAMJOB.MA et le FIL RECENT, généré 16 CV PDF 1 PAGE et envoyé 16 EMAILS directs à CGI, ACCENTURE, INFOTEL, HPS et CAPGEMINI !",
+            mix: "Melli bloka LinkedIn, l'agent scanna DREAMJOB.MA w l'FIL RECENT, généra 16 CV PDF 1 PAGE w sift 16 EMAILS directs l CGI, ACCENTURE, INFOTEL, HPS w CAPGEMINI !",
+            visual: () => `<div class="anim-pop" style="display:flex;flex-direction:column;gap:6px;">
+              <div class="v-row"><span>Accenture &amp; Capgemini · Java</span><span class="v-badge" style="background:var(--lime);">EMAIL + PDF ✓</span></div>
+              <div class="v-row"><span>CGI &amp; Infotel · Full-Stack</span><span class="v-badge" style="background:var(--lime);">EMAIL + PDF ✓</span></div>
+              <div class="v-row"><span>HPS &amp; SKYLARK · Java/Angular</span><span class="v-badge" style="background:var(--lime);">EMAIL + PDF ✓</span></div>
+              <div class="v-row"><span>Circet, Cyclad, BTechnologie</span><span class="v-badge" style="background:var(--cyan);">EMAIL + PDF ✓</span></div>
+            </div>` },
+          { tc: "0:36–0:54", dur: 18, tag: "BILAN J8 · 189 POSTULÉ", sfx: "boom", sfxLbl: "💥 BOOM", shot: "Face cam + Dashboard", move: "Fixe + CTA clair", purpose: "Rétention & abonnements",
+            fr: "Bilan Jour 8 : 50 CANDIDATURES validées, 189 POSTULÉ au total et 233 CV PDF SUR MESURE. Abonne-toi pour voir les réponses des recruteurs demain !",
+            mix: "Bilan Jour 8 : 50 CANDIDATURES validées, 189 POSTULÉ total w 233 CV PDF SUR MESURE. Abonné bach tchouf jawabat dyal les recruteurs ghedda !",
+            visual: () => `<div class="anim-pop v-card" style="border-color:var(--lime);text-align:center;padding:16px;">
+              <div class="font-mono" style="font-size:11px;color:var(--lime);">BILAN JOURS 1 → 8</div>
+              <div class="v-big" style="color:var(--yellow);font-size:38px;">189 POSTULÉ · 233 PDF</div>
+              <div style="font-size:11px;color:var(--cyan);margin-top:4px;font-weight:700;">50/50 BOUCLÉ VIA PIVOT EMAIL DIRECT</div>
+            </div>` }
+        ]
       }
     ];
 
-    let curEp = 6, curScene = 0, lang = "fr", view = "script", playing = false, sfxAuto = true, voiceAuto = false, safeOn = false, recMode = false;
-    let timer = null, tick = null, livePostule = 139;
+    let curEp = 7, curScene = 0, lang = "fr", view = "script", playing = false, sfxAuto = true, voiceAuto = false, safeOn = false, recMode = false;
+    let timer = null, tick = null, livePostule = 189;
     let lastAudioUrl = null;
     const ttsCache = new Map();
     const $ = id => document.getElementById(id);

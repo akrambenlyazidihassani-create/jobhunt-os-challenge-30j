@@ -10,423 +10,610 @@
   "maxLinkedInPerDay": 15,
   "maxReKrutePerDay": 10,
   "maxMailPulsePerDay": 5,
-  "today": "2026-12-17",
+  "today": "2026-12-18",
   "countsToday": {
     "linkedin": 0,
-    "rekrute": 0,
+    "rekrute": 5,
     "mailpulse": 0,
-    "scans": 0
+    "scans": 20
   },
   "circuitBreaker": {
     "tripped": false,
     "reason": ""
   },
   "running": false,
-  "lastScanAt": "2026-12-15T21:23:09.288Z",
-  "nextScanAt": "2026-12-17T22:03:32.993Z",
+  "lastScanAt": "2026-12-18T18:24:51.805Z",
+  "nextScanAt": "2026-12-18T23:02:29.276Z",
   "logs": [
     {
-      "at": "2026-12-17T21:30:32.990Z",
+      "at": "2026-12-18T22:31:29.272Z",
       "level": "info",
       "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
     },
     {
-      "at": "2026-12-16T00:01:42.506Z",
+      "at": "2026-12-18T22:03:29.264Z",
       "level": "info",
       "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
     },
     {
-      "at": "2026-12-15T23:33:42.500Z",
+      "at": "2026-12-18T21:29:29.258Z",
       "level": "info",
       "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
     },
     {
-      "at": "2026-12-15T23:02:42.494Z",
+      "at": "2026-12-18T21:01:29.251Z",
       "level": "info",
       "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
     },
     {
-      "at": "2026-12-15T22:32:42.488Z",
+      "at": "2026-12-18T20:31:29.247Z",
       "level": "info",
       "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
     },
     {
-      "at": "2026-12-15T21:58:42.480Z",
+      "at": "2026-12-18T19:58:29.240Z",
       "level": "info",
       "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
     },
     {
-      "at": "2026-12-15T21:26:42.474Z",
+      "at": "2026-12-18T19:25:29.237Z",
       "level": "info",
-      "message": "Fil d’actualité (Récent) : 0 nouveau(x) post(s) RH IT (25 avec email au total)."
+      "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
     },
     {
-      "at": "2026-12-15T21:25:21.434Z",
+      "at": "2026-12-18T18:56:29.237Z",
       "level": "info",
-      "message": "Fin scan : 4 auto-postulée(s), 0 ajoutée(s) en file d’attente."
+      "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
     },
     {
-      "at": "2026-12-15T21:25:16.354Z",
+      "at": "2026-12-18T18:27:29.241Z",
       "level": "success",
-      "message": "[AUTO] ReKrute Postulé : Concepteur Développeur Fullstack (F/H) | Rabat (Maroc) (score 55)"
+      "message": "Fil d’actualité (Récent) : 4 nouveau(x) post(s) RH IT (37 avec email au total)."
     },
     {
-      "at": "2026-12-15T21:25:00.359Z",
-      "level": "success",
-      "message": "[AUTO] ReKrute Postulé : Ingénieur Agronome | Marrakech (Maroc) (score 40)"
-    },
-    {
-      "at": "2026-12-15T21:24:44.355Z",
-      "level": "success",
-      "message": "[AUTO] ReKrute Postulé : Ingénieur Système virtualisation et Cloud (F/H) | Rabat (Maroc) (score 52)"
-    },
-    {
-      "at": "2026-12-15T21:24:32.355Z",
-      "level": "success",
-      "message": "[AUTO] ReKrute Postulé : Technicien de Maintenance et Réseau Informatique | Casablanca (Maroc) (score 64)"
-    },
-    {
-      "at": "2026-12-15T21:24:10.913Z",
+      "at": "2026-12-18T18:26:25.597Z",
       "level": "info",
-      "message": "ReKrute IT : 28 offres analysées."
+      "message": "Fin scan : 0 auto-postulée(s), 1 ajoutée(s) en file d’attente."
     },
     {
-      "at": "2026-12-15T21:23:52.598Z",
+      "at": "2026-12-18T18:25:52.134Z",
+      "level": "info",
+      "message": "ReKrute IT : 29 offres analysées."
+    },
+    {
+      "at": "2026-12-18T18:25:37.998Z",
       "level": "info",
       "message": "LinkedIn (1h Easy Apply) : 5 offres trouvées."
     },
     {
-      "at": "2026-12-15T21:23:09.288Z",
+      "at": "2026-12-18T18:24:51.805Z",
       "level": "info",
-      "message": "Démarrage scan #2 (Manuel) — Mode autopilot_safe"
+      "message": "Démarrage scan #20 (Auto 30 min) — Mode autopilot_safe"
     },
     {
-      "at": "2026-12-15T21:14:44.111Z",
-      "level": "warn",
-      "message": "Chrome Bridge (3847) non connecté — aucun onglet détecté. Rechargez l’extension Chrome."
-    },
-    {
-      "at": "2026-12-15T21:14:42.117Z",
+      "at": "2026-12-18T17:52:51.820Z",
       "level": "info",
-      "message": "Démarrage scan #1 (Manuel) — Mode autopilot_safe"
+      "message": "Fil d’actualité (Récent) : 0 nouveau(x) post(s) RH IT (37 avec email au total)."
     },
     {
-      "at": "2026-12-14T22:46:51.431Z",
+      "at": "2026-12-18T17:51:49.201Z",
       "level": "info",
-      "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
+      "message": "Fin scan : 1 auto-postulée(s), 2 ajoutée(s) en file d’attente."
     },
     {
-      "at": "2026-12-14T22:19:51.422Z",
-      "level": "info",
-      "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
-    },
-    {
-      "at": "2026-12-14T21:47:51.409Z",
-      "level": "info",
-      "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
-    },
-    {
-      "at": "2026-12-14T21:19:51.400Z",
-      "level": "info",
-      "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
-    },
-    {
-      "at": "2026-12-14T20:48:51.389Z",
-      "level": "info",
-      "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
-    },
-    {
-      "at": "2026-12-14T20:20:51.380Z",
-      "level": "info",
-      "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
-    },
-    {
-      "at": "2026-12-14T19:46:51.373Z",
-      "level": "info",
-      "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
-    },
-    {
-      "at": "2026-12-14T19:13:51.367Z",
-      "level": "info",
-      "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
-    },
-    {
-      "at": "2026-12-14T18:42:51.343Z",
-      "level": "info",
-      "message": "Hors plage horaire Maroc (08h30–19h30) — scan reporté automatiquement."
-    },
-    {
-      "at": "2026-12-14T18:15:51.336Z",
+      "at": "2026-12-18T17:51:41.413Z",
       "level": "success",
-      "message": "Fil d’actualité (Récent) : 6 nouveau(x) post(s) RH IT (25 avec email au total)."
+      "message": "[AUTO] ReKrute Postulé : Ingénieur Observabilité Dynatrace | Rabat (Maroc) (score 40)"
     },
     {
-      "at": "2026-12-14T18:14:49.252Z",
+      "at": "2026-12-18T17:51:13.985Z",
       "level": "info",
-      "message": "Fin scan : 0 auto-postulée(s), 0 ajoutée(s) en file d’attente."
+      "message": "ReKrute IT : 19 offres analysées."
     },
     {
-      "at": "2026-12-14T18:14:30.096Z",
+      "at": "2026-12-18T17:50:57.054Z",
       "level": "info",
       "message": "LinkedIn (1h Easy Apply) : 5 offres trouvées."
     },
     {
-      "at": "2026-12-14T18:14:07.881Z",
+      "at": "2026-12-18T17:50:13.523Z",
       "level": "info",
-      "message": "Démarrage scan #17 (Auto 30 min) — Mode autopilot_safe"
+      "message": "Démarrage scan #19 (Auto 30 min) — Mode autopilot_safe"
     },
     {
-      "at": "2026-12-14T17:44:07.872Z",
+      "at": "2026-12-18T17:23:13.553Z",
       "level": "success",
-      "message": "Fil d’actualité (Récent) : 8 nouveau(x) post(s) RH IT (24 avec email au total)."
+      "message": "Fil d’actualité (Récent) : 1 nouveau(x) post(s) RH IT (37 avec email au total)."
     },
     {
-      "at": "2026-12-14T17:43:03.017Z",
+      "at": "2026-12-18T17:22:07.298Z",
       "level": "info",
-      "message": "Fin scan : 0 auto-postulée(s), 0 ajoutée(s) en file d’attente."
+      "message": "Fin scan : 0 auto-postulée(s), 2 ajoutée(s) en file d’attente."
     },
     {
-      "at": "2026-12-14T17:42:44.271Z",
-      "level": "info",
-      "message": "LinkedIn (1h Easy Apply) : 5 offres trouvées."
-    },
-    {
-      "at": "2026-12-14T17:42:22.863Z",
-      "level": "info",
-      "message": "Démarrage scan #16 (Auto 30 min) — Mode autopilot_safe"
-    },
-    {
-      "at": "2026-12-14T17:09:22.857Z",
-      "level": "success",
-      "message": "Fil d’actualité (Récent) : 6 nouveau(x) post(s) RH IT (24 avec email au total)."
-    },
-    {
-      "at": "2026-12-14T17:08:17.760Z",
-      "level": "info",
-      "message": "Fin scan : 0 auto-postulée(s), 0 ajoutée(s) en file d’attente."
-    },
-    {
-      "at": "2026-12-14T17:07:58.510Z",
-      "level": "info",
-      "message": "LinkedIn (1h Easy Apply) : 5 offres trouvées."
-    },
-    {
-      "at": "2026-12-14T17:07:36.651Z",
-      "level": "info",
-      "message": "Démarrage scan #15 (Auto 30 min) — Mode autopilot_safe"
-    },
-    {
-      "at": "2026-12-14T16:33:36.644Z",
-      "level": "success",
-      "message": "Fil d’actualité (Récent) : 7 nouveau(x) post(s) RH IT (23 avec email au total)."
-    },
-    {
-      "at": "2026-12-14T16:32:32.509Z",
-      "level": "info",
-      "message": "Fin scan : 0 auto-postulée(s), 0 ajoutée(s) en file d’attente."
-    },
-    {
-      "at": "2026-12-14T16:32:13.902Z",
-      "level": "info",
-      "message": "LinkedIn (1h Easy Apply) : 5 offres trouvées."
-    },
-    {
-      "at": "2026-12-14T16:31:51.832Z",
-      "level": "info",
-      "message": "Démarrage scan #14 (Auto 30 min) — Mode autopilot_safe"
-    },
-    {
-      "at": "2026-12-14T15:58:51.826Z",
-      "level": "success",
-      "message": "Fil d’actualité (Récent) : 5 nouveau(x) post(s) RH IT (20 avec email au total)."
-    },
-    {
-      "at": "2026-12-14T15:57:47.009Z",
-      "level": "info",
-      "message": "Fin scan : 0 auto-postulée(s), 0 ajoutée(s) en file d’attente."
-    },
-    {
-      "at": "2026-12-14T15:57:28.082Z",
-      "level": "info",
-      "message": "LinkedIn (1h Easy Apply) : 5 offres trouvées."
-    },
-    {
-      "at": "2026-12-14T15:57:06.394Z",
-      "level": "info",
-      "message": "Démarrage scan #13 (Auto 30 min) — Mode autopilot_safe"
-    },
-    {
-      "at": "2026-12-14T15:29:06.387Z",
-      "level": "success",
-      "message": "Fil d’actualité (Récent) : 10 nouveau(x) post(s) RH IT (18 avec email au total)."
-    },
-    {
-      "at": "2026-12-14T15:28:01.840Z",
-      "level": "info",
-      "message": "Fin scan : 0 auto-postulée(s), 0 ajoutée(s) en file d’attente."
-    },
-    {
-      "at": "2026-12-14T15:27:42.593Z",
-      "level": "info",
-      "message": "LinkedIn (1h Easy Apply) : 5 offres trouvées."
-    },
-    {
-      "at": "2026-12-14T15:26:59.135Z",
-      "level": "info",
-      "message": "Démarrage scan #12 (Auto 30 min) — Mode autopilot_safe"
-    },
-    {
-      "at": "2026-12-14T14:53:59.127Z",
-      "level": "success",
-      "message": "Fil d’actualité (Récent) : 3 nouveau(x) post(s) RH IT (15 avec email au total)."
-    },
-    {
-      "at": "2026-12-14T14:52:53.713Z",
-      "level": "info",
-      "message": "Fin scan : 4 auto-postulée(s), 1 ajoutée(s) en file d’attente."
-    },
-    {
-      "at": "2026-12-14T14:52:53.712Z",
-      "level": "success",
-      "message": "[AUTO] ReKrute Postulé : Ingénieur réseau - CUIVRE (F/H) | Rabat (Maroc) (score 52)"
-    },
-    {
-      "at": "2026-12-14T14:52:45.719Z",
-      "level": "success",
-      "message": "[AUTO] ReKrute Postulé : Responsable Système d’Information | Nouaceur (Maroc) (score 40)"
-    },
-    {
-      "at": "2026-12-14T14:52:33.392Z",
-      "level": "success",
-      "message": "[AUTO] ReKrute Postulé : Ingénieur d'études Eau potable et Assainissement | Salé, Technopolis (Maroc) (score 40)"
-    },
-    {
-      "at": "2026-12-14T14:52:25.757Z",
-      "level": "success",
-      "message": "[AUTO] ReKrute Postulé : Ingénieur Agronome/ Génie Rural | Salé (Technopolis) (Maroc) (score 40)"
-    },
-    {
-      "at": "2026-12-14T14:51:57.669Z",
-      "level": "info",
-      "message": "ReKrute IT : 28 offres analysées."
-    },
-    {
-      "at": "2026-12-14T14:51:42.187Z",
-      "level": "info",
-      "message": "LinkedIn (1h Easy Apply) : 5 offres trouvées."
-    },
-    {
-      "at": "2026-12-14T14:50:58.022Z",
-      "level": "info",
-      "message": "Démarrage scan #11 (Auto 30 min) — Mode autopilot_safe"
-    },
-    {
-      "at": "2026-12-14T14:20:58.016Z",
-      "level": "info",
-      "message": "Fil d’actualité (Récent) : 0 nouveau(x) post(s) RH IT (15 avec email au total)."
-    },
-    {
-      "at": "2026-12-14T14:20:12.637Z",
-      "level": "info",
-      "message": "Fin scan : 0 auto-postulée(s), 0 ajoutée(s) en file d’attente."
-    },
-    {
-      "at": "2026-12-14T14:20:12.636Z",
-      "level": "info",
-      "message": "ReKrute IT : 0 offres analysées."
-    },
-    {
-      "at": "2026-12-14T14:20:01.141Z",
-      "level": "info",
-      "message": "LinkedIn (1h Easy Apply) : 0 offres trouvées."
-    },
-    {
-      "at": "2026-12-14T14:19:47.744Z",
-      "level": "info",
-      "message": "Démarrage scan #10 (Auto 30 min) — Mode autopilot_safe"
-    },
-    {
-      "at": "2026-12-14T13:50:47.736Z",
-      "level": "info",
-      "message": "Fil d’actualité (Récent) : 0 nouveau(x) post(s) RH IT (15 avec email au total)."
-    },
-    {
-      "at": "2026-12-14T13:49:50.514Z",
-      "level": "info",
-      "message": "Fin scan : 0 auto-postulée(s), 0 ajoutée(s) en file d’attente."
-    },
-    {
-      "at": "2026-12-14T13:49:50.513Z",
-      "level": "info",
-      "message": "ReKrute IT : 0 offres analysées."
-    },
-    {
-      "at": "2026-12-14T13:49:14.047Z",
-      "level": "info",
-      "message": "LinkedIn (1h Easy Apply) : 0 offres trouvées."
-    },
-    {
-      "at": "2026-12-14T13:48:24.883Z",
-      "level": "info",
-      "message": "Démarrage scan #9 (Auto 30 min) — Mode autopilot_safe"
-    },
-    {
-      "at": "2026-12-14T13:19:24.876Z",
-      "level": "success",
-      "message": "Fil d’actualité (Récent) : 9 nouveau(x) post(s) RH IT (15 avec email au total)."
-    },
-    {
-      "at": "2026-12-14T13:18:19.372Z",
-      "level": "info",
-      "message": "Fin scan : 1 auto-postulée(s), 1 ajoutée(s) en file d’attente."
-    },
-    {
-      "at": "2026-12-14T13:18:05.487Z",
-      "level": "success",
-      "message": "[AUTO] ReKrute Postulé : Architecte Data, Cloud & Infrastructure ( H/F) | Rabat (Maroc) (score 64)"
-    },
-    {
-      "at": "2026-12-14T13:17:38.102Z",
-      "level": "info",
-      "message": "ReKrute IT : 28 offres analysées."
-    },
-    {
-      "at": "2026-12-14T13:17:23.406Z",
-      "level": "info",
-      "message": "LinkedIn (1h Easy Apply) : 5 offres trouvées."
-    },
-    {
-      "at": "2026-12-14T13:17:01.145Z",
-      "level": "info",
-      "message": "Démarrage scan #8 (Auto 30 min) — Mode autopilot_safe"
-    },
-    {
-      "at": "2026-12-14T12:44:01.138Z",
-      "level": "success",
-      "message": "Fil d’actualité (Récent) : 10 nouveau(x) post(s) RH IT (12 avec email au total)."
-    },
-    {
-      "at": "2026-12-14T12:42:56.245Z",
-      "level": "info",
-      "message": "Fin scan : 1 auto-postulée(s), 1 ajoutée(s) en file d’attente."
-    },
-    {
-      "at": "2026-12-14T12:42:38.986Z",
-      "level": "success",
-      "message": "[AUTO] ReKrute Postulé : Ingénieur automatisation QA et configuration (F/H) | Rabat (Maroc) (score 52)"
-    },
-    {
-      "at": "2026-12-14T12:42:06.781Z",
+      "at": "2026-12-18T17:21:31.343Z",
       "level": "info",
       "message": "ReKrute IT : 30 offres analysées."
     },
     {
-      "at": "2026-12-14T12:41:51.286Z",
+      "at": "2026-12-18T17:21:16.910Z",
       "level": "info",
       "message": "LinkedIn (1h Easy Apply) : 5 offres trouvées."
+    },
+    {
+      "at": "2026-12-18T17:20:47.635Z",
+      "level": "info",
+      "message": "Démarrage scan #18 (Auto 30 min) — Mode autopilot_safe"
+    },
+    {
+      "at": "2026-12-18T16:48:47.712Z",
+      "level": "info",
+      "message": "Fil d’actualité (Récent) : 0 nouveau(x) post(s) RH IT (37 avec email au total)."
+    },
+    {
+      "at": "2026-12-18T16:47:43.198Z",
+      "level": "info",
+      "message": "Fin scan : 0 auto-postulée(s), 2 ajoutée(s) en file d’attente."
+    },
+    {
+      "at": "2026-12-18T16:47:06.788Z",
+      "level": "info",
+      "message": "ReKrute IT : 30 offres analysées."
+    },
+    {
+      "at": "2026-12-18T16:46:51.822Z",
+      "level": "info",
+      "message": "LinkedIn (1h Easy Apply) : 5 offres trouvées."
+    },
+    {
+      "at": "2026-12-18T16:46:10.272Z",
+      "level": "info",
+      "message": "Démarrage scan #17 (Auto 30 min) — Mode autopilot_safe"
+    },
+    {
+      "at": "2026-12-18T16:16:10.419Z",
+      "level": "success",
+      "message": "Fil d’actualité (Récent) : 4 nouveau(x) post(s) RH IT (37 avec email au total)."
+    },
+    {
+      "at": "2026-12-18T16:15:06.402Z",
+      "level": "info",
+      "message": "Fin scan : 0 auto-postulée(s), 0 ajoutée(s) en file d’attente."
+    },
+    {
+      "at": "2026-12-18T16:14:28.970Z",
+      "level": "info",
+      "message": "ReKrute IT : 30 offres analysées."
+    },
+    {
+      "at": "2026-12-18T16:14:13.869Z",
+      "level": "info",
+      "message": "LinkedIn (1h Easy Apply) : 7 offres trouvées."
+    },
+    {
+      "at": "2026-12-18T16:13:24.940Z",
+      "level": "info",
+      "message": "Démarrage scan #16 (Auto 30 min) — Mode autopilot_safe"
+    },
+    {
+      "at": "2026-12-18T15:46:25.181Z",
+      "level": "success",
+      "message": "Fil d’actualité (Récent) : 4 nouveau(x) post(s) RH IT (36 avec email au total)."
+    },
+    {
+      "at": "2026-12-18T15:45:20.429Z",
+      "level": "info",
+      "message": "Fin scan : 0 auto-postulée(s), 2 ajoutée(s) en file d’attente."
+    },
+    {
+      "at": "2026-12-18T15:44:43.734Z",
+      "level": "info",
+      "message": "ReKrute IT : 20 offres analysées."
+    },
+    {
+      "at": "2026-12-18T15:44:27.953Z",
+      "level": "info",
+      "message": "LinkedIn (1h Easy Apply) : 5 offres trouvées."
+    },
+    {
+      "at": "2026-12-18T15:44:06.423Z",
+      "level": "info",
+      "message": "Démarrage scan #15 (Auto 30 min) — Mode autopilot_safe"
+    },
+    {
+      "at": "2026-12-18T15:13:06.569Z",
+      "level": "info",
+      "message": "Fil d’actualité (Récent) : 0 nouveau(x) post(s) RH IT (35 avec email au total)."
+    },
+    {
+      "at": "2026-12-18T15:12:01.728Z",
+      "level": "info",
+      "message": "Fin scan : 0 auto-postulée(s), 2 ajoutée(s) en file d’attente."
+    },
+    {
+      "at": "2026-12-18T15:11:25.022Z",
+      "level": "info",
+      "message": "ReKrute IT : 28 offres analysées."
+    },
+    {
+      "at": "2026-12-18T15:11:10.671Z",
+      "level": "info",
+      "message": "LinkedIn (1h Easy Apply) : 5 offres trouvées."
+    },
+    {
+      "at": "2026-12-18T15:10:40.247Z",
+      "level": "info",
+      "message": "Démarrage scan #14 (Auto 30 min) — Mode autopilot_safe"
+    },
+    {
+      "at": "2026-12-18T14:37:40.241Z",
+      "level": "info",
+      "message": "Fil d’actualité (Récent) : 0 nouveau(x) post(s) RH IT (35 avec email au total)."
+    },
+    {
+      "at": "2026-12-18T14:36:34.886Z",
+      "level": "info",
+      "message": "Fin scan : 0 auto-postulée(s), 2 ajoutée(s) en file d’attente."
+    },
+    {
+      "at": "2026-12-18T14:36:03.275Z",
+      "level": "info",
+      "message": "ReKrute IT : 19 offres analysées."
+    },
+    {
+      "at": "2026-12-18T14:35:48.495Z",
+      "level": "info",
+      "message": "LinkedIn (1h Easy Apply) : 5 offres trouvées."
+    },
+    {
+      "at": "2026-12-18T14:35:26.656Z",
+      "level": "info",
+      "message": "Démarrage scan #13 (Auto 30 min) — Mode autopilot_safe"
+    },
+    {
+      "at": "2026-12-18T14:05:26.647Z",
+      "level": "info",
+      "message": "Fil d’actualité (Récent) : 0 nouveau(x) post(s) RH IT (35 avec email au total)."
+    },
+    {
+      "at": "2026-12-18T14:04:21.583Z",
+      "level": "info",
+      "message": "Fin scan : 0 auto-postulée(s), 2 ajoutée(s) en file d’attente."
+    },
+    {
+      "at": "2026-12-18T14:03:42.643Z",
+      "level": "info",
+      "message": "ReKrute IT : 28 offres analysées."
+    },
+    {
+      "at": "2026-12-18T14:03:27.987Z",
+      "level": "info",
+      "message": "LinkedIn (1h Easy Apply) : 5 offres trouvées."
+    },
+    {
+      "at": "2026-12-18T14:02:42.123Z",
+      "level": "info",
+      "message": "Démarrage scan #12 (Auto 30 min) — Mode autopilot_safe"
+    },
+    {
+      "at": "2026-12-18T13:28:42.116Z",
+      "level": "info",
+      "message": "Fil d’actualité (Récent) : 0 nouveau(x) post(s) RH IT (35 avec email au total)."
+    },
+    {
+      "at": "2026-12-18T13:27:39.425Z",
+      "level": "info",
+      "message": "Fin scan : 0 auto-postulée(s), 2 ajoutée(s) en file d’attente."
+    },
+    {
+      "at": "2026-12-18T13:27:02.455Z",
+      "level": "info",
+      "message": "ReKrute IT : 28 offres analysées."
+    },
+    {
+      "at": "2026-12-18T13:26:47.992Z",
+      "level": "info",
+      "message": "LinkedIn (1h Easy Apply) : 5 offres trouvées."
+    },
+    {
+      "at": "2026-12-18T13:26:26.583Z",
+      "level": "info",
+      "message": "Démarrage scan #11 (Auto 30 min) — Mode autopilot_safe"
+    },
+    {
+      "at": "2026-12-18T12:57:26.574Z",
+      "level": "info",
+      "message": "Fil d’actualité (Récent) : 0 nouveau(x) post(s) RH IT (35 avec email au total)."
+    },
+    {
+      "at": "2026-12-18T12:56:22.084Z",
+      "level": "info",
+      "message": "Fin scan : 0 auto-postulée(s), 0 ajoutée(s) en file d’attente."
+    },
+    {
+      "at": "2026-12-18T12:55:57.616Z",
+      "level": "info",
+      "message": "ReKrute IT : 19 offres analysées."
+    },
+    {
+      "at": "2026-12-18T12:55:43.168Z",
+      "level": "info",
+      "message": "LinkedIn (1h Easy Apply) : 5 offres trouvées."
+    },
+    {
+      "at": "2026-12-18T12:55:22.127Z",
+      "level": "info",
+      "message": "Démarrage scan #10 (Auto 30 min) — Mode autopilot_safe"
+    },
+    {
+      "at": "2026-12-18T12:28:22.114Z",
+      "level": "success",
+      "message": "Fil d’actualité (Récent) : 6 nouveau(x) post(s) RH IT (35 avec email au total)."
+    },
+    {
+      "at": "2026-12-18T12:27:17.515Z",
+      "level": "info",
+      "message": "Fin scan : 0 auto-postulée(s), 0 ajoutée(s) en file d’attente."
+    },
+    {
+      "at": "2026-12-18T12:26:48.078Z",
+      "level": "info",
+      "message": "ReKrute IT : 28 offres analysées."
+    },
+    {
+      "at": "2026-12-18T12:26:33.466Z",
+      "level": "info",
+      "message": "LinkedIn (1h Easy Apply) : 5 offres trouvées."
+    },
+    {
+      "at": "2026-12-18T12:26:12.072Z",
+      "level": "info",
+      "message": "Démarrage scan #9 (Auto 30 min) — Mode autopilot_safe"
+    },
+    {
+      "at": "2026-12-18T11:59:12.063Z",
+      "level": "success",
+      "message": "Fil d’actualité (Récent) : 6 nouveau(x) post(s) RH IT (34 avec email au total)."
+    },
+    {
+      "at": "2026-12-18T11:58:07.136Z",
+      "level": "info",
+      "message": "Fin scan : 0 auto-postulée(s), 0 ajoutée(s) en file d’attente."
+    },
+    {
+      "at": "2026-12-18T11:57:38.506Z",
+      "level": "info",
+      "message": "ReKrute IT : 28 offres analysées."
+    },
+    {
+      "at": "2026-12-18T11:57:23.034Z",
+      "level": "info",
+      "message": "LinkedIn (1h Easy Apply) : 5 offres trouvées."
+    },
+    {
+      "at": "2026-12-18T11:56:52.582Z",
+      "level": "info",
+      "message": "Démarrage scan #8 (Auto 30 min) — Mode autopilot_safe"
+    },
+    {
+      "at": "2026-12-18T11:28:52.573Z",
+      "level": "info",
+      "message": "Fil d’actualité (Récent) : 0 nouveau(x) post(s) RH IT (33 avec email au total)."
+    },
+    {
+      "at": "2026-12-18T11:27:48.151Z",
+      "level": "info",
+      "message": "Fin scan : 0 auto-postulée(s), 0 ajoutée(s) en file d’attente."
+    },
+    {
+      "at": "2026-12-18T11:27:24.053Z",
+      "level": "info",
+      "message": "ReKrute IT : 19 offres analysées."
+    },
+    {
+      "at": "2026-12-18T11:27:08.610Z",
+      "level": "info",
+      "message": "LinkedIn (1h Easy Apply) : 5 offres trouvées."
+    },
+    {
+      "at": "2026-12-18T11:26:27.269Z",
+      "level": "info",
+      "message": "Démarrage scan #7 (Auto 30 min) — Mode autopilot_safe"
+    },
+    {
+      "at": "2026-12-18T10:55:27.260Z",
+      "level": "success",
+      "message": "Fil d’actualité (Récent) : 5 nouveau(x) post(s) RH IT (33 avec email au total)."
     }
   ],
   "queue": [
+    {
+      "id": "189765",
+      "key": "rk:189765",
+      "source": "ReKrute",
+      "title": "Ingénieur Etudes Techniques et Méthodes | Casablanca (Maroc)",
+      "company": "ReKrute IT",
+      "city": "Maroc",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-etudes-techniques-et-methodes-recrutement-somagec-casablanca-189765.html",
+      "score": 55,
+      "reason": "Questions recruteur sur ReKrute"
+    },
+    {
+      "id": "189765",
+      "key": "rk:189765",
+      "source": "ReKrute",
+      "title": "Ingénieur Etudes Techniques et Méthodes | Casablanca (Maroc)",
+      "company": "ReKrute IT",
+      "city": "Maroc",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-etudes-techniques-et-methodes-recrutement-somagec-casablanca-189765.html",
+      "score": 55,
+      "reason": "Questions recruteur sur ReKrute"
+    },
+    {
+      "id": "189766",
+      "key": "rk:189766",
+      "source": "ReKrute",
+      "title": "Ingénieur Planning (H/F) | Casablanca (Maroc)",
+      "company": "ReKrute IT",
+      "city": "Maroc",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-planning-hf-recrutement-somagec-casablanca-189766.html",
+      "score": 40,
+      "reason": "Questions recruteur sur ReKrute"
+    },
+    {
+      "id": "189765",
+      "key": "rk:189765",
+      "source": "ReKrute",
+      "title": "Ingénieur Etudes Techniques et Méthodes | Casablanca (Maroc)",
+      "company": "ReKrute IT",
+      "city": "Maroc",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-etudes-techniques-et-methodes-recrutement-somagec-casablanca-189765.html",
+      "score": 55,
+      "reason": "Questions recruteur sur ReKrute"
+    },
+    {
+      "id": "189766",
+      "key": "rk:189766",
+      "source": "ReKrute",
+      "title": "Ingénieur Planning (H/F) | Casablanca (Maroc)",
+      "company": "ReKrute IT",
+      "city": "Maroc",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-planning-hf-recrutement-somagec-casablanca-189766.html",
+      "score": 40,
+      "reason": "Questions recruteur sur ReKrute"
+    },
+    {
+      "id": "189765",
+      "key": "rk:189765",
+      "source": "ReKrute",
+      "title": "Ingénieur Etudes Techniques et Méthodes | Casablanca (Maroc)",
+      "company": "ReKrute IT",
+      "city": "Maroc",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-etudes-techniques-et-methodes-recrutement-somagec-casablanca-189765.html",
+      "score": 55,
+      "reason": "Questions recruteur sur ReKrute"
+    },
+    {
+      "id": "189766",
+      "key": "rk:189766",
+      "source": "ReKrute",
+      "title": "Ingénieur Planning (H/F) | Casablanca (Maroc)",
+      "company": "ReKrute IT",
+      "city": "Maroc",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-planning-hf-recrutement-somagec-casablanca-189766.html",
+      "score": 40,
+      "reason": "Questions recruteur sur ReKrute"
+    },
+    {
+      "id": "189765",
+      "key": "rk:189765",
+      "source": "ReKrute",
+      "title": "Ingénieur Etudes Techniques et Méthodes | Casablanca (Maroc)",
+      "company": "ReKrute IT",
+      "city": "Maroc",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-etudes-techniques-et-methodes-recrutement-somagec-casablanca-189765.html",
+      "score": 55,
+      "reason": "Questions recruteur sur ReKrute"
+    },
+    {
+      "id": "189766",
+      "key": "rk:189766",
+      "source": "ReKrute",
+      "title": "Ingénieur Planning (H/F) | Casablanca (Maroc)",
+      "company": "ReKrute IT",
+      "city": "Maroc",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-planning-hf-recrutement-somagec-casablanca-189766.html",
+      "score": 40,
+      "reason": "Questions recruteur sur ReKrute"
+    },
+    {
+      "id": "189765",
+      "key": "rk:189765",
+      "source": "ReKrute",
+      "title": "Ingénieur Etudes Techniques et Méthodes | Casablanca (Maroc)",
+      "company": "ReKrute IT",
+      "city": "Maroc",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-etudes-techniques-et-methodes-recrutement-somagec-casablanca-189765.html",
+      "score": 55,
+      "reason": "Questions recruteur sur ReKrute"
+    },
+    {
+      "id": "189766",
+      "key": "rk:189766",
+      "source": "ReKrute",
+      "title": "Ingénieur Planning (H/F) | Casablanca (Maroc)",
+      "company": "ReKrute IT",
+      "city": "Maroc",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-planning-hf-recrutement-somagec-casablanca-189766.html",
+      "score": 40,
+      "reason": "Questions recruteur sur ReKrute"
+    },
+    {
+      "id": "189765",
+      "key": "rk:189765",
+      "source": "ReKrute",
+      "title": "Ingénieur Etudes Techniques et Méthodes | Casablanca (Maroc)",
+      "company": "ReKrute IT",
+      "city": "Maroc",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-etudes-techniques-et-methodes-recrutement-somagec-casablanca-189765.html",
+      "score": 55,
+      "reason": "Questions recruteur sur ReKrute"
+    },
+    {
+      "id": "189766",
+      "key": "rk:189766",
+      "source": "ReKrute",
+      "title": "Ingénieur Planning (H/F) | Casablanca (Maroc)",
+      "company": "ReKrute IT",
+      "city": "Maroc",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-planning-hf-recrutement-somagec-casablanca-189766.html",
+      "score": 40,
+      "reason": "Questions recruteur sur ReKrute"
+    },
+    {
+      "id": "189765",
+      "key": "rk:189765",
+      "source": "ReKrute",
+      "title": "Ingénieur Etudes Techniques et Méthodes | Casablanca (Maroc)",
+      "company": "ReKrute IT",
+      "city": "Maroc",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-etudes-techniques-et-methodes-recrutement-somagec-casablanca-189765.html",
+      "score": 55,
+      "reason": "Questions recruteur sur ReKrute"
+    },
+    {
+      "id": "189766",
+      "key": "rk:189766",
+      "source": "ReKrute",
+      "title": "Ingénieur Planning (H/F) | Casablanca (Maroc)",
+      "company": "ReKrute IT",
+      "city": "Maroc",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-planning-hf-recrutement-somagec-casablanca-189766.html",
+      "score": 40,
+      "reason": "Questions recruteur sur ReKrute"
+    },
+    {
+      "id": "189765",
+      "key": "rk:189765",
+      "source": "ReKrute",
+      "title": "Ingénieur Etudes Techniques et Méthodes | Casablanca (Maroc)",
+      "company": "ReKrute IT",
+      "city": "Maroc",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-etudes-techniques-et-methodes-recrutement-somagec-casablanca-189765.html",
+      "score": 55,
+      "reason": "Questions recruteur sur ReKrute"
+    },
+    {
+      "id": "189766",
+      "key": "rk:189766",
+      "source": "ReKrute",
+      "title": "Ingénieur Planning (H/F) | Casablanca (Maroc)",
+      "company": "ReKrute IT",
+      "city": "Maroc",
+      "url": "https://www.rekrute.com/offre-emploi-ingenieur-planning-hf-recrutement-somagec-casablanca-189766.html",
+      "score": 40,
+      "reason": "Questions recruteur sur ReKrute"
+    },
     {
       "id": "189523",
       "key": "rk:189523",

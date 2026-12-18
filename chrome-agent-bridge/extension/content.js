@@ -97,6 +97,7 @@
       '[role="link"]',
       '[role="textbox"]',
       '[contenteditable="true"]',
+      'tr[role="row"]',
     ].join(',');
 
     // Clear old tags
